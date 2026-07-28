@@ -4,12 +4,6 @@
 
 显示来源验证状态；具体书目和可信度说明以规范来源清单为准。
 
-## African Textiles (`SRC-000010`)
-
-John Picton；John Mack；验证状态：待核验。
-
-- [约鲁巴人靛蓝染织（àdìrẹ）中的颜色文化线索](../records/peoples/REC-000008.md)（`REC-000008`；调研中）
-
 ## al-Qurʾān（阿拉伯语正文；Sahih International 英译供核对） (`SRC-000012`)
 
 《古兰经》；验证状态：已整理。
@@ -28,11 +22,11 @@ Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 
 - [阿兹特克（墨西加）抄本中的颜料与用色](../records/peoples/REC-000019.md)（`REC-000019`；已整理）
 
-## Black: The History of a Color (`SRC-000009`)
+## Black (`SRC-000030`)
 
-Michel Pastoureau；验证状态：待核验。
+Wikipedia contributors；验证状态：已整理。
 
-- [中世纪至近代早期西欧黑色社会评价的演化](../records/evolution/REC-000009.md)（`REC-000009`；调研中）
+- [中世纪至近代早期西欧黑色社会评价的演化](../records/evolution/REC-000009.md)（`REC-000009`；已整理）
 
 ## Cochineal Red: The Art History of a Color (`SRC-000016`)
 
@@ -57,6 +51,12 @@ Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 Maria C. Gomez（World History Encyclopedia）；验证状态：已整理。
 
 - [玛雅蓝（Maya Blue）与祭祀语境的关联](../records/peoples/REC-000013.md)（`REC-000013`；已整理）
+
+## Origin of and Visual Semiotics in Yoruba Textile of Adire (`SRC-000031`)
+
+Margaret Olugbemisola Areo；Razaq Olatunde Rom Kalilu；验证状态：已整理。
+
+- [约鲁巴人靛蓝染织（àdìrẹ）中的颜色文化线索](../records/peoples/REC-000008.md)（`REC-000008`；已整理）
 
 ## Prince Shotoku（World History Encyclopedia 条目） (`SRC-000025`)
 
@@ -101,6 +101,12 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 
 - [日本律令位阶色与平安襲色目中的颜色认知](../records/places/REC-000006.md)（`REC-000006`；已整理）
 
+## 《同春堂集》卷23“市场”之“方色旗”注释 (`SRC-000032`)
+
+宋浚吉（《同春堂集》）；韩国古典综合数据库（ITKC）注释；验证状态：已整理。
+
+- [朝鲜五方色（오방색）体系中的颜色认知](../records/places/REC-000018.md)（`REC-000018`；已整理）
+
 ## 《周礼注疏·考工记》“画缋之事” (`SRC-000001`)
 
 郑玄（注）；贾公彦（疏）；验证状态：已整理。
@@ -120,9 +126,3 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 
 - [中国五色体系从先秦到汉代的演化](../records/evolution/REC-000003.md)（`REC-000003`；已整理）
 - [中国先秦至汉代五色体系中的颜色认知](../records/places/REC-000001.md)（`REC-000001`；已整理）
-
-## 한국 전통 색채의 표준화를 위한 색상제안 - 조선 상류 사회의 생활 속에 나타난 오방색과 오간색의 실제 사용 행태를 중심으로 -；Proposal of Colors for Standardization of the Traditional Colors of Korea - Focusing on the actual use of Obangsaek (five primary colors) and Ogansaek (five secondary colors) in the upper class society of the Joseon Dynasty - (`SRC-000018`)
-
-정민희（郑敏姬）；한효정（韩孝贞）；윤세환（尹世焕）；验证状态：待核验。
-
-- [朝鲜五方色（오방색）体系中的颜色认知](../records/places/REC-000018.md)（`REC-000018`；调研中）
