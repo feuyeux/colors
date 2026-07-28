@@ -78,6 +78,12 @@ Adolf Kaegi（译）；验证状态：已整理。
 
 - [古典印度梵语 varṇa：颜色与社会分类的语义交叠](../records/places/REC-000015.md)（`REC-000015`；已整理）
 
+## Ὀδύσσεια（Odyssey）与 Ἰλιάς（Iliad）希腊语原文 (`SRC-000019`)
+
+Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 perseus-grc2）；验证状态：已整理。
+
+- [古希腊荷马史诗颜色词的语义特征争论](../records/places/REC-000007.md)（`REC-000007`；调研中）
+
 ## 《令义解》卷5《衣服令》 (`SRC-000007`)
 
 清原夏野等（《令义解》；所收《养老板令·衣服令》）；验证状态：已整理。
