@@ -1,0 +1,1949 @@
+
+ 
+ 
+ 
+ Maya Religion - World History Encyclopedia 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.worldhistory.org#organization","brand":"World History Encyclopedia","legalName":"World History Publishing Ltd","name":"World History Encyclopedia","url":"https://www.worldhistory.org","sameAs":["https://en.wikipedia.org/wiki/World_History_Encyclopedia","https://www.wikidata.org/wiki/Q54817642","https://www.wikidata.org/wiki/Property:P9000"],"image":"https://www.worldhistory.org/template/images/header/whe-logo-954x231px.png","duns":"218445829","address":{"@type":"PostalAddress","addressCountry":"United Kingdom","addressLocality":"Godalming","addressRegion":"Surrey","postalCode":"GU7 1HE","streetAddress":"Brook House, Mint Street"},"logo":{"@type":"ImageObject","url":"https://www.worldhistory.org/template/images/header/whe-logo-318x77px.png","width":318,"height":77}},{"@type":"WebSite","@id":"https://www.worldhistory.org#website","url":"https://www.worldhistory.org","potentialAction":{"@type":"SearchAction","target":"https://www.worldhistory.org/search/?q={search_term_string}","query-input":"required name=search_term_string"},"publisher":"https://www.worldhistory.org#organization","name":"World History Encyclopedia"},{"@type":"WebPage","@id":"https://www.worldhistory.org/Maya_Religion/#webpage","publisher":"https://www.worldhistory.org#organization","headline":"Maya Religion - World History Encyclopedia","inLanguage":{"@type":"Language","name":"English","alternateName":"en"},"url":"https://www.worldhistory.org/Maya_Religion/","isFamilyFriendly":true,"isAccessibleForFree":true,"isPartOf":"https://www.worldhistory.org#website"},{"@id":"https://www.worldhistory.org/Maya_Religion/#scholarlyarticle","@type":"ScholarlyArticle","about":[{"@type":"DefinedTerm","name":"Maya religion","description":"beliefs of the ancient Maya people","sameAs":"https://www.wikidata.org/wiki/Q1921707"},{"@type":"CreativeWork","name":"Popol Vuh","description":"A foundational Maya text associated with highland Maya traditions in Guatemala, containing creation narratives, prophecies, myths, and historical material."},{"@type":"Thing","name":"Ancient Period","url":"https://www.worldhistory.org/index/period/2/ancient/","sameAs":"https://www.wikidata.org/wiki/Q41493"},{"@type":"Thing","name":"Medieval Period","url":"https://www.worldhistory.org/index/period/3/medieval/","sameAs":"https://www.wikidata.org/wiki/Q12554"},{"@type":"Place","name":"Americas","url":"https://www.worldhistory.org/index/regions/2/americas/","sameAs":"https://www.wikidata.org/wiki/Q828"}],"author":{"@type":"Person","@id":"https://www.worldhistory.org/user/gomezcrystal14/#person","name":"Maria C. Gomez","url":"https://www.worldhistory.org/user/gomezcrystal14/","image":"https://www.worldhistory.orghttps://lh3.googleusercontent.com/-XdUIqdMkCWA/AAAAAAAAAAI/AAAAAAAAAAA/4252rscbv5M/photo.jpg","description":"I'm a content writer at Gainesville Coins and I'm lucky enough to be able to write about the things I'm passionate about, which are archaeology and most other anthropological subjects. I will also be graduating with my degree in Anthropology August 2015. "},"citation":[{"@type":"Book","name":"Maya Worldviews at Conquest","author":{"@type":"Person","name":"Anonymous"},"isbn":"0870819453","datePublished":"2009","publisher":{"@type":"Organization","name":"University Press of Colorado"}},{"@type":"Book","name":"Maya History and Religion","author":{"@type":"Person","name":"J. Eric S. Thompson"},"isbn":"0806122471","datePublished":"1970","publisher":{"@type":"Organization","name":"University of Oklahoma Press"}},{"@type":"Book","name":"Empires of the Maya","author":{"@type":"Person","name":"Rubalcaba, J."},"isbn":"1604131551","datePublished":"2009","publisher":{"@type":"Organization","name":"Chelsea House Pub (L)"}}],"copyrightNotice":"By: Maria C. Gomez - CC BY-NC-SA - This license lets others remix, tweak, and build upon this content non-commercially, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creditText":"Maria C. Gomez (World History Encyclopedia, https://www.worldhistory.org, CC BY-NC-SA)","dateModified":"2022-10-12T06:14:17+0000","datePublished":"2015-07-29T20:05:27+0000","description":"Maya religious beliefs are formed on the notion that virtually everything in the world contains k'uh, or sacredness. K'uh and k'uhul, similar terms which are used to explain the spirituality of all...","headline":"Maya Religion","image":["https://www.worldhistory.org/uploads/images/16507.jpg","https://www.worldhistory.org/img/c/p/1600x900/16507.jpg","https://www.worldhistory.org/img/c/p/1200x900/16507.jpg","https://www.worldhistory.org/img/r/p/1500x1500/16507.jpg"],"inLanguage":{"@type":"Language","name":"English","alternateName":"en"},"isAccessibleForFree":true,"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","keywords":"Chacchoben,Chilam Balam,Copan,El Tajin,Kukulcan,Maya Civilization,Maya Religion,Mayan Pantheon,Palenque,Popol Vuh,Tikal,Tulum,Uxmal,Xibalba,Yaxchilan","license":"https://creativecommons.org/licenses/by-nc-sa/4.0/","mainEntity":{"@id":"https://www.worldhistory.org/Maya_Religion/#primary-subject","@type":["DefinedTerm","DefinedTerm"],"description":"beliefs of the ancient Maya people","name":"Maya religion","sameAs":"https://www.wikidata.org/wiki/Q1921707"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.worldhistory.org/Maya_Religion/#webpage"},"mentions":[{"@type":"LandmarksOrHistoricalBuildings","name":"Chacchoben","description":"mayan site in Quintana Roo, Mexico","sameAs":"https://www.wikidata.org/wiki/Q928886"},{"@type":"LandmarksOrHistoricalBuildings","name":"Copán","description":"archaeological site of the Maya civilization","sameAs":"https://www.wikidata.org/wiki/Q214827"},{"@type":"LandmarksOrHistoricalBuildings","name":"Tajín Veracruz","description":"archaeological site in Mexico","sameAs":"https://www.wikidata.org/wiki/Q753895"},{"@type":"DefinedTerm","name":"Kukulkan","description":"serpent deity in Mesoamerican mythology","sameAs":"https://www.wikidata.org/wiki/Q768072"},{"@type":"Organization","name":"Maya civilization","description":"Mesoamerican former civilization","sameAs":"https://www.wikidata.org/wiki/Q28567"},{"@type":"DefinedTerm","name":"Maya religion","description":"beliefs of the ancient Maya people","sameAs":"https://www.wikidata.org/wiki/Q1921707"},{"@type":"LandmarksOrHistoricalBuildings","name":"Palenqué","description":"former city state in Central America in present-day southern Mexico","sameAs":"https://www.wikidata.org/wiki/Q181427"},{"@type":"LandmarksOrHistoricalBuildings","name":"Tikal","description":"ruins of major ancient Maya city","sameAs":"https://www.wikidata.org/wiki/Q181172"},{"@type":"Place","name":"Tulum","description":"city of Quintana Roo State, Mexico","sameAs":"https://www.wikidata.org/wiki/Q277408"},{"@type":"LandmarksOrHistoricalBuildings","name":"Uxmal","description":"Pre-Columbian Maya city in Yucatan","sameAs":"https://www.wikidata.org/wiki/Q213232"},{"@type":"DefinedTerm","name":"Xibalba","description":"Mayan underworld","sameAs":"https://www.wikidata.org/wiki/Q1129970"},{"@type":"LandmarksOrHistoricalBuildings","name":"Yaxchilan","description":"pre-Columbian archaeological site","sameAs":"https://www.wikidata.org/wiki/Q662263"}],"publisher":"https://www.worldhistory.org#organization","publishingPrinciples":"https://www.worldhistory.org/static/editorial-policy/","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1","article"]},"url":"https://www.worldhistory.org/Maya_Religion/"},{"@type":"BreadcrumbList","@id":"https://www.worldhistory.org/Maya_Religion/#breadcrumblist","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.worldhistory.org"},{"@type":"ListItem","position":2,"name":"Ancient Period","item":"https://www.worldhistory.org/index/period/2/ancient/"},{"@type":"ListItem","position":3,"name":"Americas","item":"https://www.worldhistory.org/index/regions/2/americas/"},{"@type":"ListItem","position":4,"name":"Maya Religion","item":"https://www.worldhistory.org/Maya_Religion/"}]}]}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!--
+	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Maya Religion 
+ Maria C. Gomez 
+ Maya religious beliefs are formed on the notion that virtually everything in the world contains k'uh, or sacredness. K'uh and k'uhul, similar terms which are used to explain the spirituality of all... 
+ 1438200327 
+ 
+ 
+	 
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ if ('serviceWorker' in navigator) {
+ window.addEventListener('load', () => {
+ navigator.serviceWorker.register('/sw.js?v=1784718104')
+ .then((reg) => console.log('Service Worker registered!', reg))
+ .catch((err) => console.log('Service Worker registration failed:', err));
+ });
+ }
+ 
+ 
+ 
+ window.AHE = {};
+ AHE.domain = 'worldhistory.org';
+ AHE.lastDeploy = '1784718104';
+ AHE.ayEntityID = 'rBndncCqbjkzwhcPC';
+ AHE.memberSettings = [];
+ AHE.userSettings = [];
+ window.idleQueue = [];
+ const coreScriptsLoadedEvent = new Event('coreScriptsReady');
+ 
+ 
+ //# allFunctionsCalledOnLoad
+function async_load_js(script_url,cbfunc,defer){if(defer==undefined)defer=true;var s=document.createElement('script');s.src=script_url;if(defer){s.defer=true}else s.async=true;s.importance='low';s.fetchpriority='low';var x=document.getElementsByTagName('script')[0];x.parentNode.append(s);if(cbfunc)s.addEventListener('load',function(e){cbfunc(e)},{once:true});if(cbfunc)s.addEventListener('error',function(e){cbfunc(e)},{once:true})}
+function sync_load_css(href,id){const link=document.createElement('link');link.rel='stylesheet';link.type='text/css';link.href=href;link.fetchPriority='high';if(id)link.id=id;document.head.appendChild(link);return link}
+function scheduleIdleQueue(){if(window.idleQueue.length>0)if(window.isRequestIdleCallbackScheduled){return}else{window.isRequestIdleCallbackScheduled=true;if('requestIdleCallback'in window){requestIdleCallback(processIdleQueue,{timeout:2e3})}else processIdleQueue()}}
+function processIdleQueue(deadline){window.isRequestIdleCallbackScheduled=false;if(typeof deadline==='undefined')deadline={timeRemaining:function(){return Number.MAX_VALUE}};while((deadline.timeRemaining()>0||deadline.didTimeout)&&window.idleQueue.length>0)try{var queueFunc=window.idleQueue.shift();queueFunc()}catch(e){console.error('Error processing idle Queue:',e,queueFunc)};scheduleIdleQueue()}
+function jsQueue(func){window.idleQueue.push(func);if(window.pageIsReady)if(document.readyState=='complete'||document.readyState=='loaded'||document.readyState=='interactive')scheduleIdleQueue()}
+function getUrlParameter(url,name){if(typeof name=='undefined'){name=url;url=window.location.href};if(typeof name!='undefined'){name=name.replace(/[\[]/,'\\[').replace(/[\]]/,'\\]');var regex=new RegExp('[\\?&]'+name+'=([^&#]*)'),results=regex.exec(url);return results===null?'':decodeURIComponent(results[1].replace(/\+/g,' '))}else return null}
+function get_media_layout(){var width=document.documentElement.clientWidth;if(width<768){return"mobile"}else if(width<992){return"tablet"}else if(width<1200){return"desktop-narrow"}else return"desktop-wide"}
+function getCookie(c_name){var i,x,y,ARRcookies=document.cookie.split(";");for(i=0;i<ARRcookies.length;i++){x=ARRcookies[i].substr(0,ARRcookies[i].indexOf("="));y=ARRcookies[i].substr(ARRcookies[i].indexOf("=")+1);x=x.replace(/^\s+|\s+$/g,"");if(x==c_name)return unescape(y)}}
+function jsonStore(key,value,deleteMe){if(deleteMe){localStorage.removeItem(key);return null}else if(value){return localStorage.setItem(key,JSON.stringify(value))}else return JSON.parse(localStorage.getItem(key))}
+function jsonStoreDelete(key){localStorage.removeItem(key)}
+function unixTimestamp(){return Math.round(Date.now()/1e3)}
+function onPrimaryDomain(){return window.location.hostname.includes(AHE.domain)} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ var url_parts = window.location.href.split("/");
+ var is_member = 0;
+ var subdomain = url_parts[2].split(".")[0];
+ var currentURL = window.location.href;
+ var ipCountry = ipCountry || "xx";
+ 
+ 
+ 
+ var requiredScripts = document.querySelectorAll('.requiredJS');
+ var loadedScripts = 0;
+ const scriptsReady = new Promise((resolve,reject) => {
+ "load error".split(" ").forEach(function(et){
+ let eventType = et;
+ requiredScripts.forEach(function(elem) {
+ elem.addEventListener(eventType,function() {
+ loadedScripts++;
+ if (loadedScripts == requiredScripts.length) {
+ console.log('scriptsReady');
+ dispatchEvent(coreScriptsLoadedEvent);
+ document.coreScriptsReady = true;
+ resolve('scriptsLoaded');
+ }
+ },false);
+ });
+ });
+ });
+ const ipScriptReady = new Promise((resolve,reject) => {
+ "load error".split(" ").forEach(function(et){
+ document.querySelector('.ipJS').addEventListener(et,function(elem) {
+ console.log('ipScriptReady');
+ document.ipReady = true;
+ resolve('ipScriptReady');
+ clearTimeout(ipScriptTimeout);
+ },false);
+ });
+ let ipScriptTimeout = setTimeout(()=>{
+ console.warn('IP Script Timeout');
+ resolve('ipScriptReady');
+ },10000);
+ });
+ const pageReady = new Promise((resolve,reject) => {
+ document.addEventListener("DOMContentLoaded", function() {
+ scriptsReady.then(function() {
+ setTimeout(function() {
+ window.pageIsReady = true;
+ resolve('pageReady');
+ },50);
+ })
+ });
+ });
+ const privacyReady = new Promise((resolve,reject) => {
+ pageReady.then(()=>{
+ if (AHE.isEU) {
+ AHE.tcfConsentResolved = false;
+ // CMP Listener Loop
+ let cmpListenerInvterval = setInterval(()=>{
+ if (typeof window.__cmp == 'function') {
+ AHE.consentStatus = __cmp('consentStatus');
+ AHE.consentData = __cmp('getCMPData');
+ if (typeof AHE.consentStatus == 'object' && AHE.consentStatus.userChoiceExists == true) {
+ /*
+ Purpose 1 - Store and/or access information on a device
+ Purpose 2 - Select basic ads
+ Purpose 3 - Create a personalized ads profile
+ Purpose 4 - Select personalized ads
+ Purpose 5 - Create a personalized content profile
+ Purpose 6 - Select personalized content
+ Purpose 7 - Measure ad performance
+ Purpose 8 - Measure content performance
+ Purpose 9 - Apply market research to generate audience insights
+ Purpose 10 - Develop and improve products
+ */
+ if (AHE.consentData.gdprApplies === true) {
+ // EU Privacy Rules
+ AHE.usPrivacyString = '1---';
+ if (typeof AHE.consentData.purposeConsents == 'object' && typeof AHE.consentData.purposeConsents[1] == 'boolean') {
+ let purposes = AHE.consentData.purposeConsents;
+ AHE.privacyAdConsent = (purposes[2] && purposes[3] && purposes[4] && purposes[7]) || false;
+ AHE.privacyContentConsent = (purposes[5] && purposes[6] && purposes[8]) || false;
+ AHE.privacyAnalyticsConsent = (purposes[8]) || false;
+ AHE.tcfConsentResolved = true;
+ } else if (AHE.consentStatus.userChoiceExists) {
+ AHE.privacyAdConsent = false;
+ AHE.privacyContentConsent = false;
+ AHE.privacyAnalyticsConsent = false;
+ AHE.tcfConsentResolved = true;
+ }
+ } else if (AHE.consentData.gdprApplies === false) {
+ AHE.privacyAdConsent = true;
+ AHE.privacyContentConsent = true;
+ AHE.privacyAnalyticsConsent = true;
+ AHE.tcfConsentResolved = true;
+ }
+ }
+ }
+ if (AHE.tcfConsentResolved) {
+ clearInterval(cmpListenerInvterval);
+ console.log('Privacy consent (region | advertising | content | analytics):','EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ },100);
+ // Fallback timeout
+ setTimeout(()=>{
+ if (!AHE.tcfConsentResolved) {
+ AHE.privacyAdConsent = false;
+ AHE.privacyContentConsent = false;
+ AHE.privacyAnalyticsConsent = false;
+ AHE.tcfConsentResolved = true;
+ clearInterval(cmpListenerInvterval);
+ console.warn('Privacy consent TIMEOUT (region | advertising | content | analytics):','EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ },10000);
+ } else {
+ // No Privacy Rules
+ AHE.privacyAdConsent = true;
+ AHE.privacyContentConsent = true;
+ AHE.privacyAnalyticsConsent = true;
+ console.log('Privacy consent (region | advertising | content | analytics):','non-EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ });
+ });
+ function userInteractionDetected(timeoutMs = 0) {
+ return new Promise((resolve) => {
+ let resolved = false;
+ const interactions = ['mousemove', 'scroll', 'touchstart', 'keydown', 'click'];
+ const onInteraction = () => {
+ if (resolved) return;
+ resolved = true;
+ if (document.visibilityState === 'hidden') return;
+ interactions.forEach(event => {
+ window.removeEventListener(event, onInteraction, { passive: true });
+ });
+ console.log('Human interaction detected.');
+ resolve('interaction');
+ };
+ interactions.forEach(event => {
+ window.addEventListener(event, onInteraction, { passive: true, once: true });
+ });
+ if (timeoutMs > 0) {
+ setTimeout(() => {
+ if (!resolved) {
+ resolved = true;
+ interactions.forEach(event => {
+ window.removeEventListener(event, onInteraction);
+ });
+ console.warn('Human interaction timeout.');
+ resolve('timeout');
+ }
+ }, timeoutMs);
+ }
+ });
+ }
+ const deferredLoadedEvent = new Event('deferredLoaded');
+ const deferredReady = new Promise((resolve,reject) => {
+ document.addEventListener('deferredLoaded',function(elem) {
+ resolve('deferredReady');
+ })
+ });
+ 
+ 
+ 
+ var tag = "Maya_Religion";
+ var tags_json = ["Chacchoben","Chilam_Balam","Copan","El_Tajin","Kukulcan","Maya_Civilization","Maya_Religion","Mayan_Pantheon","Palenque","Popol_Vuh","Tikal","Tulum","Uxmal","Xibalba","Yaxchilan"];
+ var media_layout = get_media_layout();
+ var euCountries = ["at", "be", "bg", "cy", "cz", "de", "dk", "ee", "es", "fi", "fr", "gb", "gr", "hr", "hu", "ie", "it", "is", "lt", "lu", "lv", "mt", "nl", "pl", "pt", "ro", "se", "si", "sk"];
+ var USDGBP = 0.75078;
+ var EURGBP = 0.85412;
+ var is_admin = 0;
+ var ci_title = "Maya Religion";
+ var forced_country = getUrlParameter(window.location.href,"country");
+ // A/B Testing
+ let abParameter = getUrlParameter(window.location.href,"ab");
+ if (['a','b','c'].includes(abParameter)) {
+ console.log('Set A/B test to ' + abParameter)
+ AHE.ab = abParameter;
+ } else if (getCookie('ahe_ab_group') == 'a' || getCookie('ahe_ab_group') == 'b') {
+ AHE.ab = getCookie('ahe_ab_group');
+ } else if (Math.random() >= 0.5) {
+ AHE.ab = 'a';
+ } else {
+ AHE.ab = 'b';
+ }
+ console.log('A/B group: ',AHE.ab);
+ // Core Definitions
+ AHE.in_app = false;
+ AHE.contentLang = 'en';
+ AHE.siteName = 'World History Encyclopedia';
+ AHE.ci_id = "1-13348";
+ AHE.ci_uid = "1-13348-en";
+ AHE.ci_type_id = 1;
+ AHE.ci_type = 'Definition';
+ AHE.ci_author = 'gomezcrystal14';
+ AHE.ci_author_id = '4098';
+ AHE.ci_translator_id = '';
+ AHE.ci_lang = 'en';
+ AHE.lang_rtl = 0;
+ AHE.ci_trans = 0;
+ AHE.ci_translator = '';
+ AHE.contentKeywords = ["Chacchoben","Chilam Balam","Copan","El Tajin","Kukulcan","Maya Civilization","Maya Religion","Mayan Pantheon","Palenque","Popol Vuh","Tikal","Tulum","Uxmal","Xibalba","Yaxchilan"];
+ AHE.contentKeywords.push('History');
+ AHE.contentTitle = ci_title;
+ AHE.contentUrl = 'https://www.worldhistory.org/Maya_Religion/';
+ AHE.canonicalPath = '/Maya_Religion/';
+ AHE.userLoggedin = 0;
+ AHE.userActivityTimeout = 120;
+ AHE.categories = {"ci_subject_ids":[6],"ci_region_ids":[2],"ci_period_ids":[2,3],"ci_categories":[80]};
+ AHE.categoriesHuman = {"ci_subject_ids":["ReligionMythology"],"ci_region_ids":["Americas"],"ci_period_ids":["Ancient","Medieval"],"ci_categories":["Featured"]};
+ AHE.media_layout = media_layout;
+ AHE.username = false;
+ AHE.is_admin = is_admin;
+ AHE.is_member = AHE.is_member || 0;
+ AHE.is_donor = getCookie('is_donor') ? getCookie('is_donor') * 1 : 0;
+ AHE.is_editor = 0;
+ AHE.is_app_user = AHE.is_app_user || 0;
+ AHE.search_term = null;
+ AHE.cmpLinkMoved = false;
+ AHE.isEU = false;
+ AHE.isUS = false;
+ AHE.deviceType = (AHE.media_layout == 'mobile' || AHE.media_layout == 'tablet') ? 'mobile' : 'desktop';
+ AHE.idHashSha1 = null || getCookie('esh1') || getUrlParameter(window.location.href, 'es1') || null;
+ AHE.idHashSha256 = null || getCookie('esh') || getUrlParameter(window.location.href, 'esh') || null;
+ AHE.idHashSha256Clean = null || getCookie('esh-clean') || null;
+ AHE.idHashMd5 = null || getCookie('emd') || getUrlParameter(window.location.href, 'emd') || null;
+ AHE.imageErrors = [];
+ AHE.visitCount = Math.max(1, (getCookie("visitCount") || 0) * 1);
+ AHE.pageViewCount = Math.max(1, (getCookie("pageViewCount") || 0) * 1);
+ AHE.articleReadCount = (getCookie('articleReadCount') || 0) * 1;
+ AHE.interestEmailOptIn = getCookie('interest_email_opt_in');
+ AHE.interestGroup = getCookie('interestGroup') || null;
+ AHE.mcLists = getCookie('mcLists');
+ AHE.feedbackThanks = 'Thank you for your feedback!';
+ AHE.membershipPrices = {"co":{"price":12000,"cursymb":"COP","curticker":"COP","curname":"Colombian Pesos","monthly":"price_1Lbl7t2UunIs5vtkpUk1JnvM","annual":"price_1Lbl7t2UunIs5vtkPcVXm37P"},"ph":{"price":140,"cursymb":"PHP","curticker":"PHP","curname":"Philippine Pisos","monthly":"price_1Lbl7t2UunIs5vtkEoLUtx27","annual":"price_1Lbl7t2UunIs5vtkOYQa1lvS"},"in":{"price":150,"cursymb":"\u20b9","curticker":"INR","curname":"Indian Rupees","monthly":"price_1Lbl7t2UunIs5vtkDIggQ5Kk","annual":"price_1Lbl7t2UunIs5vtkdFQe2TOl"},"ca":{"price":6,"cursymb":"CA$","curticker":"CAD","curname":"Canadian Dollars","monthly":"price_1Lbl7t2UunIs5vtk3h0ZzsHk","annual":"price_1Lbl7t2UunIs5vtk8R6BfmDY"},"ar":{"price":300,"cursymb":"ARS","curticker":"ARS","curname":"Argentine Pesos","monthly":"price_1Lbl7t2UunIs5vtkSgP1i7ry","annual":"price_1Lbl7t2UunIs5vtkmn9cSOWz"},"mx":{"price":60,"cursymb":"MX$","curticker":"MXN","curname":"Mexican Pesos","monthly":"price_1Lbl7t2UunIs5vtkJuSy5Bu9","annual":"price_1Lbl7t2UunIs5vtkWWocq1D9"},"au":{"price":6.5,"cursymb":"A$","curticker":"AUD","curname":"Australian Dollars","monthly":"price_1Lbl7t2UunIs5vtkdjUrjeVm","annual":"price_1Lbl7t2UunIs5vtkdDShq92X"},"eu":{"price":4,"cursymb":"\u20ac","curticker":"EUR","curname":"Euros","monthly":"price_1Lbl7t2UunIs5vtkE9eS0s1w","annual":"price_1Lbl7u2UunIs5vtkaWNWJlaJ"},"gb":{"price":3.5,"cursymb":"\u00a3","curticker":"GBP","curname":"British Pounds","monthly":"price_1Lbl7u2UunIs5vtkJP6XWDj7","annual":"price_1Lbl7u2UunIs5vtkWMIAjA35"},"us":{"price":5,"cursymb":"$","curticker":"USD","curname":"US Dollars","monthly":"price_1Lbl7u2UunIs5vtkNDtNDiIi","annual":"price_1Lbl7u2UunIs5vtkYAGjycku"}};
+ AHE.userEngagement = 'none';
+ AHE.userEngagementLevel = 0;
+ AHE.userDevice = {};
+ AHE.userID = '';
+ AHE.isHumanVerified = getCookie('whe_hv') || 0;
+ AHE.isBot = navigator.webdriver || /bot|crawl|spider|googleother|google-extended|apis-google|mediapartners|baidu|bing|msn|teoma|slurp|yandex|anthropic|claude|chatgpt|cohere|perplexity|oai/i.test(navigator.userAgent);
+ AHE.IPv4 = null;
+ AHE.IPv6 = null;
+ AHE.cfTurnstileKey = '0x4AAAAAAAAwX90u0VMXFYiR';
+ AHE.popupShown = null;
+ AHE.cacheBuster = ()=> { return Math.round(Math.random()*10000000)};
+ AHE.acq_referrer = getCookie('acq_referrer') || (document.referrer ? URL.parse(document.referrer).hostname : '(direct)') || '(direct)';
+ AHE.acq_source = getCookie('acq_source') || getUrlParameter(window.location.href,'utm_source') || '(none)';
+ AHE.acq_medium = getCookie('acq_medium') || getUrlParameter(window.location.href,'utm_medium') || '(none)';
+ AHE.acq_campaign = getCookie('acq_campaign') || getUrlParameter(window.location.href,'utm_campaign') || '(none)';
+ AHE.flagLanguages = {"af":{"ci_lang":"af","ci_count":81,"lang_name":"Afrikaans","lang_flag":"za.svg"},"sq":{"ci_lang":"sq","ci_count":7,"lang_name":"Albanian","lang_flag":"al.svg"},"be":{"ci_lang":"be","ci_count":2,"lang_name":"Belarusian","lang_flag":"by.svg"},"bg":{"ci_lang":"bg","ci_count":14,"lang_name":"Bulgarian","lang_flag":"bg.svg"},"zh":{"ci_lang":"zh","ci_count":335,"lang_name":"Chinese","lang_flag":"cn.svg"},"hr":{"ci_lang":"hr","ci_count":5,"lang_name":"Croatian","lang_flag":"hr.svg"},"cs":{"ci_lang":"cs","ci_count":9,"lang_name":"Czech","lang_flag":"cz.svg"},"nl":{"ci_lang":"nl","ci_count":191,"lang_name":"Dutch","lang_flag":"nl.svg"},"fr":{"ci_lang":"fr","ci_count":4679,"lang_name":"French","lang_flag":"fr.svg"},"de":{"ci_lang":"de","ci_count":256,"lang_name":"German","lang_flag":"de.svg"},"el":{"ci_lang":"el","ci_count":209,"lang_name":"Greek","lang_flag":"gr.svg"},"he":{"ci_lang":"he","ci_count":7,"lang_name":"Hebrew","lang_flag":"il.svg"},"hi":{"ci_lang":"hi","ci_count":11,"lang_name":"Hindi","lang_flag":"in.svg"},"hu":{"ci_lang":"hu","ci_count":12,"lang_name":"Hungarian","lang_flag":"hu.svg"},"id":{"ci_lang":"id","ci_count":134,"lang_name":"Indonesian","lang_flag":"id.svg"},"it":{"ci_lang":"it","ci_count":699,"lang_name":"Italian","lang_flag":"it.svg"},"ja":{"ci_lang":"ja","ci_count":7,"lang_name":"Japanese","lang_flag":"jp.svg"},"ko":{"ci_lang":"ko","ci_count":9,"lang_name":"Korean","lang_flag":"kr.svg"},"ms":{"ci_lang":"ms","ci_count":63,"lang_name":"Malay","lang_flag":"my.svg"},"ml":{"ci_lang":"ml","ci_count":2,"lang_name":"Malayalam","lang_flag":"in.svg"},"no":{"ci_lang":"no","ci_count":3,"lang_name":"Norwegian","lang_flag":"no.svg"},"nb":{"ci_lang":"nb","ci_count":1,"lang_name":"Norwegian Bokm\u00e5l","lang_flag":"no.svg"},"fa":{"ci_lang":"fa","ci_count":241,"lang_name":"Persian","lang_flag":"ir.svg"},"pl":{"ci_lang":"pl","ci_count":79,"lang_name":"Polish","lang_flag":"pl.svg"},"pt":{"ci_lang":"pt","ci_count":2074,"lang_name":"Portuguese","lang_flag":"pt.svg"},"ro":{"ci_lang":"ro","ci_count":40,"lang_name":"Romanian","lang_flag":"ro.svg"},"ru":{"ci_lang":"ru","ci_count":85,"lang_name":"Russian","lang_flag":"ru.svg"},"sr":{"ci_lang":"sr","ci_count":68,"lang_name":"Serbian","lang_flag":"rs.svg"},"es":{"ci_lang":"es","ci_count":3169,"lang_name":"Spanish","lang_flag":"es.svg"},"sv":{"ci_lang":"sv","ci_count":15,"lang_name":"Swedish","lang_flag":"se.svg"},"tl":{"ci_lang":"tl","ci_count":1,"lang_name":"Tagalog","lang_flag":"ph.svg"},"tr":{"ci_lang":"tr","ci_count":1343,"lang_name":"Turkish","lang_flag":"tr.svg"},"uk":{"ci_lang":"uk","ci_count":50,"lang_name":"Ukrainian","lang_flag":"ua.svg"}};
+ AHE.minLangHomeForward = 300; // Minimum number of published translated articles to forward the homepage
+ AHE.knownUser = +(AHE.idHashMd5 != null && AHE.idHashMd5.length > 0);
+ AHE.aiSearchDisabled = AHE.aiSearchDisabled || getCookie('aiSearchDisabled') || false;
+ AHE.aiChatDisabled = AHE.aiChatDisabled || getCookie('aiChatDisabled') || false;
+ // User UUID
+ AHE.userUUID = jsonStore('userUUID');
+ if (!AHE.userUUID) {
+ if (typeof crypto == 'object' && typeof crypto.randomUUID == 'function') {
+ AHE.userUUID = crypto.randomUUID();
+ } else {
+ AHE.userUUID = Date.now() + "-" + (Math.round(10e15 * Math.random()) + 10e15);
+ }
+ jsonStore('userUUID',AHE.userUUID);
+ }
+ scriptsReady.then(()=>{
+ if (AHE.userUUID) setCookie('userUUID',AHE.userUUID,365);
+ });
+ // Referrer Cleanup
+ try {
+ if (typeof AHE.acq_referrer == 'string') {
+ if (AHE.acq_referrer.includes(window.location.hostname)) AHE.acq_referrer = '(direct)';
+ AHE.acq_referrer = AHE.acq_referrer.replace('www.','');
+ } else {
+ AHE.acq_referrer = '(direct)';
+ }
+ } catch (e) {
+ console.error('Error cleaning up acq_referrer!');
+ }
+ // JS-dependent definitions
+ scriptsReady.then(function() {
+ // Acquisition Cookies
+ if (AHE.acq_referrer) setCookie('acq_referrer',AHE.acq_referrer,365);
+ if (AHE.acq_source) setCookie('acq_source',AHE.acq_source,365);
+ if (AHE.acq_medium) setCookie('acq_medium',AHE.acq_medium,365);
+ if (AHE.acq_campaign) setCookie('acq_campaign',AHE.acq_campaign,365);
+ window.userLastActivity = Math.floor(Date.now() / 1000);
+ AHE.privacyAdConsent = AHE.privacyAdConsent || getCookie('privacyAdConsent') || false;
+ AHE.privacyContentConsent = AHE.privacyContentConsent || getCookie('privacyContentConsent') || false;
+ AHE.privacyAnalyticsConsent = AHE.privacyAnalyticsConsent || getCookie('privacyAnalyticsConsent') || false;
+ // Store A/B Test Cookie
+ setCookie('ahe_ab_group',AHE.ab);
+ // IP Information
+ if (typeof clientIP == 'string') {
+ if (clientIP.includes(':')) {
+ AHE.IPv6 = clientIP;
+ } else if (clientIP.includes('.')) {
+ AHE.IPv4 = clientIP;
+ }
+ }
+ // Engagement Categories
+ if (AHE.pageViewCount >= 15 && AHE.articleReadCount >= 3 && AHE.visitCount >= 4) {
+ AHE.userEngagement = 'veryhigh';
+ AHE.userEngagementLevel = 4;
+ } else if (AHE.pageViewCount >= 7 && AHE.articleReadCount >= 2 && AHE.visitCount >= 3) {
+ AHE.userEngagement = 'high';
+ AHE.userEngagementLevel = 3;
+ } else if (AHE.pageViewCount >= 3 && AHE.visitCount >= 2) {
+ AHE.userEngagement = 'medium';
+ AHE.userEngagementLevel = 2;
+ } else if (AHE.pageViewCount >= 2) {
+ AHE.userEngagement = 'low';
+ AHE.userEngagementLevel = 1;
+ } else {
+ AHE.userEngagement = 'none';
+ AHE.userEngagementLevel = 0;
+ }
+ if (typeof AHE.mcLists == 'string') {
+ AHE.mcLists = AHE.mcLists.split(',');
+ } else {
+ AHE.mcLists = [];
+ }
+ // Country-Specific JS
+ adminLog("IP Country: " + ipCountry);
+ if (forced_country) {
+ console.log("ipCountry override: " + forced_country);
+ ipCountry = forced_country;
+ }
+ AHE.ipCountry = ipCountry;
+ if (euCountries.includes(ipCountry)) {
+ // EU User
+ AHE.isEU = true;
+ } else if (ipCountry === 'us') {
+ // US User
+ AHE.isUS = true;
+ } else {
+ // Other Country
+ }
+ // Inline JS (if any)
+ 
+ });
+ 
+ 
+ 
+ const house_ads = {
+ "ad_728x90": " ",
+ "ad_300x600": " ",
+ "ad_300x250": " ",
+ "ad_320x50": " "
+};
+ const no_ads_countries = [
+ 'RU', // Russia
+ 'IR', // Iran
+ 'KP', // North Korea
+ 'SD', // Sudan
+ 'CU', // Cuba
+ 'SY', // Syria
+ 'CI', // Ivory Coast
+ ];
+ 
+ 
+ 
+ ipScriptReady.then(()=>{
+ if (AHE.is_member) {
+ // Has Membership, Remove Ads
+ console.log('Membership detected!');
+ pageReady.then(()=>{
+ handleMemberLayout();
+ });
+ } else {
+ // No Membership, Show Ads
+ if (no_ads_countries.includes(ipCountry.toUpperCase())) {
+ // Show House Ads
+ pageReady.then(()=>{
+ show_house_ads();
+ });
+ } else {
+ // Raptive Tag
+ (function(w, d) {
+ w.adthrive = w.adthrive || {};
+ w.adthrive.cmd = w.
+ adthrive.cmd || [];
+ w.adthrive.plugin = 'adthrive-ads-manual';
+ w.adthrive.host = 'ads.adthrive.com';var s = d.createElement('script');
+ s.async = true;
+ s.fetchPriority = 'high';
+ s.importance = 'high';
+ s.referrerpolicy='no-referrer-when-downgrade';
+ s.src = 'https://' + w.adthrive.host + '/sites/65a6e420255ef424515e267b/ads.min.js?referrer=' + w.encodeURIComponent(w.location.href) + '&cb=' + (Math.floor(Math.random() * 100) + 1);
+ var n = d.getElementsByTagName('script')[0];
+ n.parentNode.insertBefore(s, n);
+ })(window, document);
+ // Raptive Targeting
+ try {
+ window.adthrive.cmd.push(function() { window.adthrive.siteAds.targeting.push( {key: 'at_custom_1', value: (AHE.interestGroup || 'unknown')} ); });
+ window.adthrive.cmd.push(function() { window.adthrive.siteAds.targeting.push( {key: 'at_custom_2', value: (AHE.contentLang || 'en')} ); });
+ console.log('Raptive interest group & language set:',(AHE.interestGroup || 'unknown'),(AHE.contentLang || 'en'));
+ } catch (e) {
+ console.warn('Error setting Raptive user group!',e);
+ }
+ }
+ }
+ });
+ 
+ 
+ 
+ @font-face {font-family:Karla;font-style:normal;font-weight:400;src:url(/cf-fonts/s/karla/5.2.8/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Karla;font-style:normal;font-weight:400;src:url(/cf-fonts/s/karla/5.2.8/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Karla;font-style:normal;font-weight:700;src:url(/cf-fonts/s/karla/5.2.8/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Karla;font-style:normal;font-weight:700;src:url(/cf-fonts/s/karla/5.2.8/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:normal;font-weight:400;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin-ext/400/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:normal;font-weight:400;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:italic;font-weight:400;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin/400/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:italic;font-weight:400;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin-ext/400/italic.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:normal;font-weight:700;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin-ext/700/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Libre Baskerville;font-style:normal;font-weight:700;src:url(/cf-fonts/s/libre-baskerville/5.2.10/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(function(){
+ wheAnalyticsPageview();
+ });
+ 
+ 
+ 
+ 
+ 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ pageReady.then(()=>{
+ jsQueue(()=>{
+ // Consent Mode Defaults
+ if (AHE.isEU) {
+ if (AHE.is_member) {
+ gtag('consent', 'default', {
+ 'ad_storage': 'denied',
+ 'ad_user_data': 'denied',
+ 'ad_personalization': 'denied'
+ });
+ } else {
+ gtag('consent', 'default', {
+ 'ad_storage': 'denied',
+ 'ad_user_data': 'denied',
+ 'ad_personalization': 'denied',
+ 'wait_for_update': 2000
+ });
+ }
+ } else {
+ gtag('consent', 'default', {
+ 'wait_for_update': 2000
+ });
+ }
+ async_load_js('/js/ga4.js?v=1784718104');
+ });
+ });
+ 
+ 
+ 
+ jsQueue(()=> {
+ async_load_js('/js/deferred-min.js?v=1784718104',false,true);
+ });
+ 
+ 
+ 
+ window.addEventListener('load', () => {
+ processIdleQueue();
+ });
+ 
+ 
+ 
+ -->
+ 
+ /*
+ pageReady.then(()=>{
+ if (!AHE.idHashMd5) {
+ let gsi_client = document.querySelector('#gsi_client_script');
+ gsi_client.setAttribute('src',gsi_client.getAttribute('data-src'));
+ }
+ });
+ */
+ 
+ 
+ 
+ 
+ 
+ if (getUrlParameter('in_app')) {
+ AHE.in_app = true;
+ AHE.popupShown = true; // prevent any popups
+ document.querySelector('html').classList.add('in_app');
+ pageReady.then(()=>{
+ setInternalLinksParameter('in_app',1);
+ });
+ }
+ 
+ 
+<div id="g_id_onload"
+ data-client_id="47797240189-ap60m10cb3bgtcsh0fuep87gi13fmsro.apps.googleusercontent.com"
+ data-context="signin"
+ data-login_uri="https://www.worldhistory.org/google_oauth_2.php"
+ data-itp_support="true">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .c{fill:#fff;}.d{fill:#b52600;}.e{fill:#231f20;} 
+ 
+ 
+ 
+ 
+ 
+ 
+ &#x276F; 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $(".ci_type_filter_checkbox").change(function(e) {
+ var ci_types_list = [];
+ $(".ci_type_filter_checkbox").each(function() {
+ if (this.checked) {
+ ci_types_list.push(this.value);
+ }
+ });
+ var ci_types_string = ci_types_list.join(',');
+ console.log("CI types selected: " + ci_types_string);
+ $("#ci_types_filter").val(ci_types_string);
+ });
+ });
+ 
+ 
+ .media_search_type_filters {
+ clear: both;
+ position: relative;
+ margin-bottom: 1em;
+ }
+ .search_checkbox input[type=checkbox] {
+ position: relative;
+ top: -1px;
+ }
+ .half_column {
+ display: inline-block;
+ width: 300px;
+ }
+ 
+ 
+ 
+ Facebook 
+ 
+ 
+ 
+ 
+ 
+ Community 
+ Forum 
+ 
+ 
+ Membership 
+ No ads 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ History AI 
+ 
+ 
+ Encyclopedia 
+ 
+ Index 
+ Timeline 
+ Maps 
+ Our Books 
+ Book Reviews 
+ Translations 
+ Magazine 
+ 
+ 
+ 
+ Education 
+ 
+ Teaching Materials 
+ Link Database 
+ Quizzes 
+ Primary Sources 
+ Collections 
+ School Subscription 
+ 
+ 
+ 
+ Media 
+ 
+ Media Library 
+ History Lectures 
+ Audio Articles 
+ Podcast 
+ Youtube Channel 
+ 
+ 
+ 
+ Contribute 
+ 
+ Submissions 
+ Needed Content 
+ Style Guide 
+ Terms & Conditions 
+ Volunteer 
+ Community Forum 
+ 
+ 
+ 
+ Support Us 
+ 
+ Membership 
+ Donate 
+ Supporters 
+ In Memoriam 
+ Shop 
+ 
+ 
+ 
+ About 
+ 
+ About 
+ Our Team 
+ Blog 
+ Editorial Policy 
+ Annual Reports 
+ Contact 
+ 
+ 
+ 
+ Login 
+ 
+ Login 
+ Register 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Membership 
+ Donate 
+ Free Mobile App 
+ 
+ 
+ 
+ 
+ 
+ Maya Religion 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ function darkMode() {
+ document.querySelector('html').classList.add('dark');
+ document.querySelector('#header_ahe_logo').innerHTML = ' ';
+ AHE.darkMode = true;
+ }
+ function lightMode() {
+ document.querySelector('html').classList.remove('dark');
+ document.querySelector('#header_ahe_logo').innerHTML = ' ';
+ AHE.darkMode = false;
+ }
+ if (localStorage.getItem('darkMode') == 'dark' || getUrlParameter('dark_mode')) {
+ darkMode();
+ if (getUrlParameter('in_app')) {
+ pageReady.then(()=>{
+ setInternalLinksParameter('dark_mode',1);
+ });
+ }
+ }
+ 
+ 
+ 
+ 
+ Contents 
+ 
+ 
+ 
+ 
+ .pre_article_buttons {
+ .outline_button {
+ .material-symbols-outlined.selected {
+ display: none;
+ }
+ }
+ .outline_button.selected {
+ .material-symbols-outlined.selected {
+ display: inline-block;
+ }
+ .material-symbols-outlined.not-selected {
+ display: none;
+ }
+ }
+ .outline_button .material-symbols-outlined {
+ display: inline-block;
+ font-size: 17px;
+ width: 17px;
+ height: 17px;
+ position: relative;
+ top: 4px;
+ left: -6px;
+ margin-right: -4px;
+ overflow: hidden;
+ }
+ .outline_button.selected .material-symbols-outlined {
+ font-variation-settings: 'FILL' 1;
+ }
+ }
+ 
+ bookmark_add bookmark_added Save Article 
+ 
+ AHE.ciSavedMessageHeadline = "Saved to Your Library";
+ AHE.ciSavedMessageBody = "You can now find this content on the My Library page in your account.";
+ 
+ library_add library_add_check Subscribe to Topic 
+ person_add person_check Subscribe to Author 
+ print Print 
+ picture_as_pdf PDF 
+ 
+ pageReady.then(()=>{
+ if (!AHE.media_layout.includes('desktop')) {
+ $('.pre_article_buttons .pdf_button').remove();
+ }
+ });
+ function printButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('print_button','clicked',AHE.canonicalPath);
+ window.print();
+ });
+ }
+ function pdfButtonClicked() {
+ pageReady.then(()=>{
+ ahe_dialogue('/template/files/print-to-pdf-dialogue.php?v='+AHE.lastDeploy,400,null,'PDF')
+ });
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ by Maria C. Gomez 
+ 
+published on 29 July 2015 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $('.ci_info .ci_trans_icon img').on('click',()=>{
+ ahe_dialogue('#translation_header',300,null,"",()=>{
+ $('.ci_info .ci_trans_icon img').clone().appendTo('#ahe_dialogue_popup #ahe_dialogue_headline b');
+ });
+ });
+ });
+ 
+ 
+ 
+ 
+ -->
+ This text is available in other languages: 
+ French Portuguese Spanish 
+ 
+ 
+ 
+ .pre_article_buttons {
+ .outline_button {
+ .material-symbols-outlined.selected {
+ display: none;
+ }
+ }
+ .outline_button.selected {
+ .material-symbols-outlined.selected {
+ display: inline-block;
+ }
+ .material-symbols-outlined.not-selected {
+ display: none;
+ }
+ }
+ .outline_button .material-symbols-outlined {
+ display: inline-block;
+ font-size: 17px;
+ width: 17px;
+ height: 17px;
+ position: relative;
+ top: 4px;
+ left: -6px;
+ margin-right: -4px;
+ overflow: hidden;
+ }
+ .outline_button.selected .material-symbols-outlined {
+ font-variation-settings: 'FILL' 1;
+ }
+ }
+ 
+ bookmark_add bookmark_added Save Article 
+ 
+ AHE.ciSavedMessageHeadline = "Saved to Your Library";
+ AHE.ciSavedMessageBody = "You can now find this content on the My Library page in your account.";
+ 
+ library_add library_add_check Subscribe to Topic 
+ person_add person_check Subscribe to Author 
+ headphones Audio Version 
+ 
+ function audioButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('audio_button','clicked',AHE.canonicalPath);
+ let audioButton = $('.pre_article_buttons .outline_button.audio_button');
+ if (audioButton.hasClass('selected')) {
+ $('#audio-outer-wrapper').fadeOut();
+ } else {
+ $('#audio-outer-wrapper').fadeIn();
+ }
+ audioButton.toggleClass('selected');
+ });
+ }
+ 
+ print Print 
+ picture_as_pdf PDF 
+ 
+ pageReady.then(()=>{
+ if (!AHE.media_layout.includes('desktop')) {
+ $('.pre_article_buttons .pdf_button').remove();
+ }
+ });
+ function printButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('print_button','clicked',AHE.canonicalPath);
+ window.print();
+ });
+ }
+ function pdfButtonClicked() {
+ pageReady.then(()=>{
+ ahe_dialogue('/template/files/print-to-pdf-dialogue.php?v='+AHE.lastDeploy,400,null,'PDF')
+ });
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ #audio-outer-wrapper {
+ height: 130px;
+ width: 100%;
+ margin: 1em 0em;
+ }
+ #audio-frame-contents {
+ background-image: url("/template/images/loading-audio-3.png");
+ background-size: contain;
+ background-repeat: no-repeat;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ Maya Temple Ritual 
+ Amplitude Studios (Copyright) 
+ 
+ 
+ 
+ Maya religious beliefs are formed on the notion that virtually everything in the world contains k'uh, or sacredness. K'uh and k'uhul, similar terms which are used to explain the spirituality of all inanimate and animate things, describe the most divine life force of existence. Maya belief establishes the creation and sanctity of human beings, the earth, and all things sacred. This divine sanctity can be translated into Maya creation myths as well. 
+
+ The Maya Creation Myth 
+
+ Before explaining the Maya creation myths, it is important to understand the difference between the two sources that the Maya creation stories have been found in. These sources include the Popol Vuh and the Books of Chilam Balam . The Popol Vuh is associated with the highland Maya of what is today Guatemala. It contains text about human creation, prophecies, and traditional myths and histories. The Books of Chilam Balam are normally associated with the lowland Maya of the Yucatán area of Mexico. There are several books of Chilam Balam which are named for the area in which they were written. The most famous and influential books include the books of Chumayel, Tizimin, Mani, Kaua, Ixil, Tusik, and Codex Pérez. The books are written by a Jaguar priest, a literal translation for Chilam Balam. These books date to colonial Spanish times, circa 1500s CE, and there is a clear influence of Spanish colonialism on the creation stories of the Chilam Balam . 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ For the Maya the creation of the earth is said to have been a deed of Huracán, the wind and sky god . The sky and earth connected, which left no space for any beings or vegetation to grow. In order to make space, a Ceiba tree was planted. The tree grew roots in all the levels of the underworld and its branches grew into the upper world. The tree trunk grew to leave space on earth for animals, plants, and humans. According to Maya belief, animals and plants were extant before humans. The gods were not satisfied with only the animals because they could not speak to honor them. From there, humans were made in order to honor the gods. 
+ 
+ 
+ 
+ YouTube 
+ Follow us on YouTube! 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ The Many Epochs of the Maya 
+
+ According to Maya texts, thus far, there have been three creations. Two of these creations have ended or, in other words, the creatures have been destroyed. There are many variations of the three creations. Some have been influenced by Christianity , however, the basic events of the creations are detailed in the following explanation from the Popol Vuh of the highland Maya. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Built from Mud 
+
+ The first creation saw the people who were made of mud. The mud people were not the most productive as many were not able to think in the capacity that modern-day humans do and, according to Maya sacred texts, these men “spoke but had no mind.” They could not move because they were made of mud and they also were not technically mortal. The gods were not happy with their first creation, so they destroyed the mud people with water. 
+
+ Built from Wood 
+
+ For the second creation, the deities made men from wood and women from reeds. These people could function as humans do, but had no souls and did not honor the gods. They were also immortal. When they died, they only remained dead for three days and would rise from the dead. The destruction of the tree men and reed women was caused by an inundation of boiling hot water. The few who may have survived this apocalypse are thought to have become the monkeys that exist today. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Built from Maize 
+
+ The third creation saw the birth of modern-day humans. These humans are made of white and yellow maize dough and the blood of the gods. The first humans were four men and four women. These men and women were deemed too wise by the gods. The Maya deities believed these intelligent humans were a threat to their authority and almost destroyed them as well. However, Heart of Heaven (also known as Huracán, but in the creation story he is the Heart of Heaven, Heart of Earth, or Heart of Sky) clouded their minds and eyes so that they would become less wise. 
+
+ The most important concept to understand about Maya religious belief is that time and the creation of humans are thought to be cyclical. 
+
+ The different Maya groups believe in a variety of creation myths. The most important concept to understand about Maya religious belief is that time and the creation of humans are thought to be cyclical. This means that some Maya believe that contemporary humans will be destroyed and another creation is imminent. However, this does not necessarily equate to the popularized notions that the Maya believed in an “end of the world” event. Belief in the end of humanity isn't the end of the world, it is the end of an era and, perhaps, the beginning of a new epoch of the gods. 
+
+ The gods destroyed the different versions of “humans” because they either could not or would not worship their creators. This is a crucial consideration for the gods. They could not afford to have creations which were unworthy and incapable of providing sustenance to the gods. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Major Maya Gods & Goddesses 
+
+ Typically, Maya gods are fluid and have diverse personalities. This sometimes makes it difficult to distinguish one god from another. However, it may be simpler to keep in mind that although the Maya deities are numerous, the most consequential gods sometimes morph with the less notable gods and share characteristics of both deities. The incorporation of connectivity in Maya culture , not surprisingly, applies to Maya deities as well. Some deities even have conflicting personality traits. 
+
+ The multiplicity of the deities' personalities are furthered by their appearance. Many gods are an amalgamation of a human and particular animal. They are also associated with different cardinal directions and an individual god's importance can vary depending on historical context. This fluidity is precisely why scholars refer to some Maya deities with the letters of the Latin alphabet . 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Yum Caax 
+ SJu (CC BY-SA) 
+ 
+ 
+ 
+
+ Itzam Ná & Ix Chebel Yax 
+
+ Itzam Ná is the god attributed to creation. Not much is known about him and the same can be said of his counterpart, Ix Chebel Yax. Itzam Ná is often depicted as a squinty-eyed, long-nosed old man or sometimes even an iguana. Ix Chebel Yax was the wife of Itzam Ná and is also depicted as an iguana. Both she and Itzam Ná are considered to be high in the hierarchy of gods. The spelling of their names can vary, as can the spellings of many Maya names can. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Huracán 
+
+ Huracán, another significant Maya god, is often referred to as the Heart of Heaven, Heart of Sky, or Heart of Earth. While there is not much direct evidence about Huracán being the supreme creator god, the Popol Vuh does imply in one of its prayers that Huracán is a “giver of life.” The same prayer also refers to Huracán as the Heart of Heaven and Earth, which also suggests his importance as a creator. Due to the fluidity of Maya gods, it's not vital to make an absolutely clear distinction between the creator gods. Having said that, however, Huracán is typically associated with the Quiché Maya of Guatemala. The Quiché believe that Huracán formed the earth and created it for humans. He, too, formed people by making them out of maize dough and is lord of fire, storms, and wind. 
+
+ K'inich Ajaw 
+
+ K'inich Ajaw (pronounced Ah-how), sometimes known as God G or Kinich Ahau, is the “Sun-faced Lord.” K'inich Ajaw is typically portrayed as rising or being born in the East and aging as the sun sets. This fierce sun deity would then turn into a jaguar and become a war advisor in the underworld. The sun deities are both worshipped and feared because, while they offer the life-giving properties of the sun, they can sometimes provide too much sun and cause a drought. 
+
+ Hun H'unahpu 
+
+ The maize god, Hun H'unahpu, is perhaps the most important of the celestial beings as well. Also referred to as God E, Hun H'unahpu is considered to be the creator of modern humans by the lowland Yucatec Maya. This is because his maize and blood are what made humanity possible. He is a symbol of life and fertility and is portrayed as a young, long-haired man. 
+
+ Chak 
+
+ Chak, the seeming counterpart of K'inich Ajaw, is the rain god or God B. Chak is both part human and part reptile and he is usually shown with a lightning bolt, a serpent, or an axe. This fearsome god sometimes is shown painted in blue and with snake-like whiskers protruding from his face. The Maya believe that Chak lived in caves where he would make lightning, thunder, and clouds. Chak, too, was both feared and worshipped. He brought the needed rains for the people, but also produced floods, threatening lightning, and behaved much like a wild storm. He also demanded blood sacrifices in payment for the rains that he provided. 
+
+ K'awil 
+
+ God K, or K'awil, is the keeper of the scepter. He is predominantly the protector of the royal line and is known for being linked to lightning as well. He is usually pictured with a piercing of a smoking torch or a grisly axe blade. In addition to his frightful piercings, he also has a snake as one foot and an upturned snout for the other. K'awil is credited with discovering cocoa and maize after striking a mountain with one of his lightning bolts. 
+
+ Kisim 
+
+ Kisim, or God A, is known as the “flatulent one.” Don't let the humorous name fool you, though. This deity is a terrifying god of death and decay. Kisim has been portrayed as a veritable decomposing skeleton or zombie. Sometimes, Kisim was accompanied by an owl. In Maya belief, owls are messengers of the underworld. 
+ Love History? 
+ Sign up for our free weekly email newsletter! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Ix Chel 
+
+ God O, or Ix Chel, is the goddess of rainbows. While rainbows may symbolize goodwill in western culture, Ix Chel should not be confused as a god of goodwill. The Maya actually believe that rainbows are the “flatulence of demons,” and bring bad luck and disease. Ix Chel also represents these things because of her association with rainbows. In her typical form, Ix Chel is a fanged, clawed, and dilapidated crone. However, in conjunction with the duplicity of Maya beings, Ix Chel also has a more benevolent form. She occasionally represents fertility and childbirth and, in these contexts, she is pictured as youthful and beautiful. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Pakal the Great & Xibalba 
+ Marcellina Rodriguez (Copyright) 
+ 
+ 
+ 
+
+ The Hero Twins 
+
+ Finally, the legend of the Hero Twins entails the adventures of two brothers, Xbalanque and Hunahpu, through the underworld. The legend, chronicled in the Popol Vuh , begins with the conception of the brother-gods. The Twins' father was the god Hun H'unahpu. Hun H'unahpu and his brother were lured to the underworld to be sacrificed through decapitation. However, because Hun H'unahpu was immortal, his decapitated head survived and turned into a fruit on a tree. Hun H'unahpu's fruit head spit into the hand of the goddess Xquic, who ultimately gave birth to Xbalanque and Hunahpu, the Hero Twins. 
+
+ The twins faced many challenges, but the most epic story is of their journey through Xibalba (pronounced Shee-bahl-bah), the Maya underworld. 
+
+ The twins were summoned to the underworld after playing a raucous and loud ballgame above the heads of the lords of Xibalba. The lords challenged the twins many times, but through wit and cunning, the twins were able to best the lords of Xibalba. Xbalanque and Hunahpu grew tired of the endless challenges and devised a way to escape the underworld. They disguised themselves as travelers and entertained the underworld gods with tricks and games. The lords were so impressed with their trick of bringing a person back to life after they were sacrificed that they asked the twins to sacrifice them and bring them back to life. However, instead of bringing the gods back to life, the twins left them dead and made the underworld a place for the wretched. The Hero Twins and the lords of Xibalba now reside in the night sky as stars. Kings were thought to follow the trials of the Hero Twins after their death and make their journey to the heavens or upper world. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ There are many more celestial beings, but the aforementioned are those which occur most frequently. They can come in many forms and their multiplicity is a pillar of the connective ideals of Maya religion . 
+
+ Heaven, Hell, & The Cardinal Directions 
+
+ Contrary to contemporary western ideas of heaven and hell, the Maya believed in different levels of these realms. There are three main areas to distinguish from one another, however. The Maya understand supernatural levels not as heaven and hell, but as the upper world, middle world, and underworld. 
+
+ The upper world consists of thirteen levels, the middle world is one level, and the underworld is nine levels. The Ceiba tree is believed to grow through all of the realms, from the highest level of the upper world to the lowest level of the underworld. The Ceiba tree is vital to understanding the importance of the cardinal directions in the Maya world. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Maya Urn with Jaguar Figure & Skulls 
+ Walters Art Museum (CC BY-SA) 
+ 
+ 
+ 
+
+ Maya deities, in particular, are linked to the cardinal directions. While we are familiar with the four cardinal directions, the Maya understood that there were five elements to the cardinal directions, the four directions and the center. Arguably, the most meaningful cardinal direction to the Maya is the east. The east is where the sun rises and it is associated with birth because of the Maya belief that the sun is born daily from the east. 
+
+ These principles were also part of Maya daily life. Homes were designed to reflect the cardinal directions and the Ceiba tree. The Maya even built hearths at the center of their homes in order to represent the Ceiba-tree center of the cardinal directions. 
+
+ Maya Rituals 
+
+ The Maya participated in various religious rituals. Not all of these were related to human sacrifice, although sacrifice was a common practice in religious ceremonies. Contrary to popular belief, ritual sacrifice was not restricted to the gruesome death of a poor captive. While this did happen in the Maya world on a few occasions, it was a relatively rare occurrence. By far the most common sacrifice ritual was bloodletting. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ By far the most common Maya sacrifice ritual was bloodletting. 
+
+ Bloodletting 
+
+ Bloodletting is precisely as it sounds, the spilling of blood as a practice of sacrifice. In the case of the Maya, bloodletting was constrained to the royal line. The gods demanded blood because of the initial creation where the gods spilled their blood in order to give life to humanity. Also, but not as often, bloodletting was performed in order to communicate with ancestors. 
+
+ The practice of bloodletting marked significant dates in the Maya world. Royals participating in the practice would spend, sometimes, days performing purification rituals in order to prepare for bloodletting. Both men and women of royal lineages were expected to perform these rituals. Maya kings and queens would participate in varying forms of bloodletting, even making sacred tools to perform the ritual. Blood was usually taken from different parts of the body with specialized tools designed to produce more blood and perhaps more pain as well. The tools were typically made of stingray spines and adorned with different glyphs to show their religious significance. One frightful instance of sacrifice noted by Rubalcaba described how women, typically royal women, would use a thorned rope to pierce their tongue and draw blood to scatter over Maya icons. Men, on the other hand, would do the same, except on the penis rather than the tongue. 
+
+ The practice of bloodletting would often serve to commemorate and sanctify important events such as births, ascents to the throne, and anniversaries. On the other hand, human sacrifice was reserved for the greatest Maya events. 
+
+ Human Sacrifice 
+
+ While wars were usually fought for reasons other than religion, when wars did occur, religion would become involved. Oftentimes, shamans or priests would help plan war strategies. A war priest was called a nacom . The Maya would often combine aspects of warfare and religion. Typically, this was in the form of taking prisoners for sacrifice. 
+
+ Sacrifices were important in keeping the gods satisfied and were also vital in ensuring a military victory. When a king or queen would ascend to the throne and a political prisoner had been captured, they would commemorate the life-altering event with a human sacrifice. Typically, these prisoners would be royals or elites of an enemy state. The most high-up royals were saved for the sole purpose of recreating events from the Popol Vuh . 
+
+ These sacrifices were performed in many ways, but there were three methods that were most common. The first method was through decapitation. The next method was the popularized method of removing the heart from the living person. The final, most popular, method was to throw a living person into a cenote , or natural well, as an offering to the gods. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Presentation of Captives to a Maya Ruler 
+ FA2010 (CC BY-SA) 
+ 
+ 
+ 
+
+ Other Offerings & Rituals 
+
+ While the most prevalent ritual associated to the ancient Maya is the practice of sacrifice, they also performed other kinds of rituals. Not all Maya offerings were so bloody and gruesome. While they may not seem quite logical to westerners, the alternative offerings do provide interesting ways to communicate with and satisfy the deities. 
+
+ One rather startling and overlooked means of communication with the gods involved lowering children into cenotes . Children were placed in the wells in order for them to speak to the god or gods. After a few hours of being in the well, the children would be retrieved so that the message from the deities could be heard. Of course, the Maya also participated in offering to the gods precious items such as jade, gold , masks, shells, carved human bone, and ceremonial or sacred tools. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Marriage was another religious ritual and a cause for celebration. Maya marriages were typically arranged marriages within the same social class. Age at the time of marriage varied, but experts speculate that the marriage age was related to population growth and decline. When the Maya population declined, youths would marry at a younger age. Couples would be matched at a very young age, sometimes even when they were infants. 
+
+ Marriages were performed by priests at the bridal home. Priests would burn incense to bring a fortuitous marriage and then a feast or other type of celebration would ensue. If the marriage was not deemed successful by either husband or wife, the couple could “divorce.” There is no known ritual for divorce, but it is intriguing that divorce was, more or less, an acceptable action. 
+
+ Dance is another overlooked ritual. Dance rituals were performed to communicate with the gods. The dances would feature lavish costumes which depicted the visages of divinities. Often the Maya would wear or include ornaments such as staffs, spears, rattles, scepters, and even live snakes as dance aids. The Maya believed that by dressing and acting as a god, they would be overtaken by the god's spirit and therefore would be able to communicate with him or her. 
+
+ The ancient Maya maintained a complex religion. The multifaceted gods and rituals have even persisted in today's Maya culture, however syncretized they have become. Their ideologies of creation, sacrifice, sacredness, and multiplicity are key to understanding the Maya religion. 
+ 
+ 
+ Did you like this definition? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ library_add library_add_check Subscribe to Topic 
+ Related Content 
+ Books 
+ Cite This Work 
+ License 
+ 
+ 
+ Editorial Review This human-authored article has been reviewed by our editorial team before publication to ensure accuracy, reliability and adherence to academic standards in accordance with our editorial policy . 
+ 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+ 
+ .map_container.il {
+ border: none;
+ }
+ .map_container h3 {
+ text-align: center;
+ }
+ 
+ Bibliography 
+ 
+ 
+ Anonymous. Maya Worldviews at Conquest. University Press of Colorado, 2009. 
+ 
+ 
+ J. Eric S. Thompson. Maya History and Religion. University of Oklahoma Press, 1970. 
+ 
+ 
+ Rubalcaba, J. Empires of the Maya. Chelsea House Pub (L), 2009. 
+ 
+ 
+ 
+ World History Encyclopedia is an Amazon Associate and earns a commission on qualifying book purchases. 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $("ul.bibliography").sortList();
+ });
+ 
+ 
+ 
+ Subscribe to this author 
+ About the Author 
+ 
+ 
+ 
+ 
+ 
+ 
+ Maria C. Gomez 
+ 
+ 
+ I'm a content writer at Gainesville Coins and I'm lucky enough to be able to write about the things I'm passionate about, which are archaeology and most other anthropological subjects. I will also be graduating with my degree in Anthropology August 2015. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Translations 
+ French Portuguese Spanish We want people all over the world to learn about history. Help us and translate this definition into another language! 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Content 
+ 
+ Filters: 
+ All &nbsp; 
+ Definitions 37 
+ Articles 20 
+ Images 34 
+ Videos 6 
+ Collections 2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Article 
+ 
+ The Mayan Pantheon: The Many Gods of the Maya 
+ 
+ 
+ The pantheon of the Maya is a vast collection of deities worshipped... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Popol Vuh 
+ 
+ 
+ The Popol Vuh is the story of creation according to the Quiche... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ K'inich Yax K'uk' Mo 
+ 
+ 
+ Yax K'uk' Mo' (pronounced `Yash Kook Mo') was the founder and first... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Xibalba 
+ 
+ 
+ Xibalba (Shee-bal-ba) was the name the K'iche Maya gave to the... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Maya Civilization 
+ 
+ 
+ The Maya are an indigenous people of Mexico and Central America... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Kukulcan - The Feathered-Serpent God of Mesoamerica 
+ 
+ 
+ Kukulcan (pron. Koo-kool-kan) is the name of a feathered serpent... 
+ 
+ 
+ 
+ 
+ 1 2 
+ 3 
+ 4 
+ 5 
+ 6 
+ 7 
+ 8 
+ 9 
+ 10 
+ Next &rsaquo; 
+ Last &raquo; 
+ 
+ 
+ 
+ 
+ 
+ 
+ var wrapper_selector_prefix = '#ci_related_wrapper ';
+ var pag = 1;
+ var cit = "0";
+ var cist = "";
+
+ function handle_related_pagination_click() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper .pagination a").off().one("click",function(e) {
+ e.preventDefault();
+ var newpage = $(this).attr("data-page");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=maya+religion+chacchoben+chilam+balam+copan+el+tajin+kukulcan+maya+civilization+maya+religion+mayan+pantheon+palenque+popol+vuh+tikal+tulum+uxmal+xibalba+yaxchilan&caching=1&ci_id=1-13348&filter=%7B%22exclude_ci_ids%22%3A%221-13348%22%7D&cit=" + cit + "&lim=6&pag=" + newpage + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ if (document.getElementById('ci_related_type_list')) {
+ var eTop = $(wrapper_selector_prefix + '#ci_related_type_list').offset().top;
+ } else if (document.getElementById('ci_related_content_outer_wrapper')) {
+ var eTop = $(wrapper_selector_prefix + '#ci_related_content_outer_wrapper').offset().top;
+ }
+ if (eTop > 0) {
+ $(window).scrollTop(eTop);
+ }
+ updateBrowserURL(cit,newpage,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ }
+
+ function updateBrowserURL(cit,page,cist) {
+ let urlComponents = [];
+ let url = '';
+ if (cit) {
+ urlComponents.push('type:'+cit);
+ }
+ if (page) {
+ urlComponents.push('page:'+page);
+ }
+ if (cist) {
+ urlComponents.push('subtype:'+cist);
+ }
+ url = '#ci_related_filters=' + urlComponents.join('&');
+ window.location = url;
+ }
+
+ function applyBrowserURLFilters() {
+ if (window.location.hash) {
+ let filters = window.location.hash.match(/ci_related_filters=type:([0-9]+)&page:([0-9]+)(&subtype:([0-9]+))?/);
+ if (filters) {
+ let type = filters[1] ?? 0;
+ let page = filters[2] ?? 0;
+ let subtype = filters[4] ?? 0;
+ if (type || page || subtype) {
+ console.log('Applying filters!');
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=maya+religion+chacchoben+chilam+balam+copan+el+tajin+kukulcan+maya+civilization+maya+religion+mayan+pantheon+palenque+popol+vuh+tikal+tulum+uxmal+xibalba+yaxchilan&caching=1&ci_id=1-13348&filter=%7B%22exclude_ci_ids%22%3A%221-13348%22%7D&cit=" + type + "&lim=6&pag=" + page + "&ci_subtype_ids=" + subtype,function() {
+ jsQueue(()=>{
+ // Change UI selection
+ $(wrapper_selector_prefix + ".ci_rel_type").removeClass("selected");
+ $(wrapper_selector_prefix + '.ci_type_'+type).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector").removeClass("selected");
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector[data-subtype-id=2]").addClass("selected");
+ });
+ jsQueue(()=>{
+ handle_related_pagination_click();
+ });
+ });
+ }
+ }
+ }
+ }
+
+ jsQueue(()=>{
+ applyBrowserURLFilters();
+ });
+
+ jsQueue(()=>{
+ handle_related_pagination_click();
+ $(wrapper_selector_prefix + ".ci_rel_type").click(function() {
+ cit = $(this).attr('data-ci-type-id');
+ $(wrapper_selector_prefix + "#ci_related_type_current_selection").html(null);
+ $(this).clone().appendTo("#ci_related_type_current_selection");
+ $(wrapper_selector_prefix + ".ci_rel_type").removeClass("selected");
+ $(this).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=maya+religion+chacchoben+chilam+balam+copan+el+tajin+kukulcan+maya+civilization+maya+religion+mayan+pantheon+palenque+popol+vuh+tikal+tulum+uxmal+xibalba+yaxchilan&caching=1&ci_id=1-13348&filter=%7B%22exclude_ci_ids%22%3A%221-13348%22%7D&cit=" + cit + "&lim=6&pag=" + pag + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ updateBrowserURL(cit,pag,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ $(wrapper_selector_prefix + '.ci_subtype_selectors .outline_button.selector').click(function() {
+ cist = $(this).attr('data-subtype-id');
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector").removeClass("selected");
+ $(this).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=maya+religion+chacchoben+chilam+balam+copan+el+tajin+kukulcan+maya+civilization+maya+religion+mayan+pantheon+palenque+popol+vuh+tikal+tulum+uxmal+xibalba+yaxchilan&caching=1&ci_id=1-13348&filter=%7B%22exclude_ci_ids%22%3A%221-13348%22%7D&cit=" + cit + "&lim=6&pag=" + pag + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ updateBrowserURL(cit,pag,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ });
+ 
+ 
+ 
+ 
+ 
+ Free for the World, Supported by You 
+ 
+ World History Encyclopedia is a non-profit organization. Please support free history education for millions of learners worldwide for only $5 per month by becoming a member. Thank you!
+ 
+ 
+ World History Encyclopedia is a non-profit organization. Please support free history education for millions of learners worldwide for only $5 per month by becoming a member. Thank you!
+ 
+ Become a Member &nbsp;
+ Donate 
+ 
+ 
+ 
+ var membership_below_block_bg = '/template/images/membership-below-block-bg-princess.jpg';
+ pageReady.then(()=>{
+ if (AHE.ab == 'b') {
+ $('.membership_below_notice .member-button').attr('href',$('.membership_below_notice .member-button').attr('href').replace('below-content-a','below-content-b'));
+ $('.membership_below_notice .donate-button').attr('href',$('.membership_below_notice .donate-button').attr('href').replace('below_content_a','below_content_b'));
+ $('.membership_below_notice p.a').hide();
+ $('.membership_below_notice p.b').show();
+ // A/B Testing Code Below
+ // A/B Testing Code End
+ }
+ observedElementInView('.membership_below_notice',function() {
+ $('.membership_below_notice').attr("style","background-image: url('"+membership_below_block_bg+"');");
+ });
+ observedElementInView('.membership_below_notice',()=>{
+ ga4Event('membership-below-block-viewed','version-' + AHE.ab);
+ },0,true);
+ $('.membership_below_notice .member-button').click(function(e) {
+ e.preventDefault();
+ var targetUrl = this.href;
+ console.log("Link clicked: " + targetUrl);
+ window.setTimeout(function() {
+ console.log("Google Analytics timeout!");
+ top.window.location.href = targetUrl;
+ },2000);
+ ga4Event('membership-below-block-clicked','version-' + AHE.ab,targetUrl,()=>{
+ top.window.location.href = targetUrl;
+ });
+ });
+ $('.membership_below_notice .donate-button').click(function(e) {
+ e.preventDefault();
+ var targetUrl = this.href;
+ console.log("Link clicked: " + targetUrl);
+ window.setTimeout(function() {
+ console.log("Google Analytics timeout!");
+ top.window.location.href = targetUrl;
+ },2000);
+ ga4Event('membership-below-block-clicked','version-' + AHE.ab,targetUrl,()=>{
+ top.window.location.href = targetUrl;
+ });
+ });
+ $('.membership_below_notice .mem_monthly_price').html(getMembershipPriceMonthly());
+ });
+ 
+ 
+ .membership_below_notice p.b {
+ display: none;
+ }
+ @media (max-width: 768px) {
+ .membership-below-block-wrapper {
+ margin-left: -15px;
+ margin-right: -15px;
+ }
+ }
+ 
+ 	 
+ Add External Link 
+		 External Links 
+ 
+ 
+ 
+ The Maya myth of the morning star 
+ 
+ 
+ ed.ted.com 
+ 		 
+	 
+ 
+ Cite This Work 
+ 
+ APA Style 
+ 
+ 
+ Gomez, M. C. (2015, July 29). Maya Religion. World History Encyclopedia . https://www.worldhistory.org/Maya_Religion/ 
+ 
+ 
+ 
+ Chicago Style 
+ 
+ 
+ Gomez, Maria C.. "Maya Religion." World History Encyclopedia , July 29, 2015. https://www.worldhistory.org/Maya_Religion/ . 
+ 
+ 
+ 
+ MLA Style 
+ 
+ 
+ Gomez, Maria C.. "Maya Religion." World History Encyclopedia , 29 Jul 2015, https://www.worldhistory.org/Maya_Religion/ . 
+ 
+ 
+ 
+ 
+ License & Copyright 
+ 
+Submitted by Maria C. Gomez , published on 29 July 2015. The copyright holder has published this content under the following license: Creative Commons Attribution-NonCommercial-ShareAlike . This license lets others remix, tweak, and build upon this content non-commercially, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included. Please note that content linked from this page may have different licensing terms. 
+ 
+ For commercial licensing enquiries, please contact our licensing agency Wright's Media. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Newsletter 
+ 
+ 
+ 
+ History delivered to you once a week: 
+ 
+ 
+ 
+ 
+ Are you a...? 
+ 
+ History Enthusiast 
+ Teacher 
+ Student 
+ Librarian 
+ Scholar 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $('#mc_embed_signup input[name=tag-selector]').change(function() {
+ var tags = [$(this).val(),$('.default_tags').val()].join(',');
+ $('#mc_embed_signup input[name=tags]').val(tags);
+ console.log($('#mc_embed_signup input[name=tags]').val());
+ });
+ if (AHE.interestGroup) {
+ $('#mc_embed_signup input[name=tag-selector]').each(function() {
+ if ($(this).attr('data-slug') == AHE.interestGroup) {
+ $(this).prop('checked',true);
+ $(this).trigger('change');
+ }
+ });
+ }
+ });
+ 
+ 
+ 
+ &nbsp; 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Remove Ads 
+ 
+ 
+ World History Encyclopedia is a non-profit organization publishing free history content that has been carefully researched and reviewed.
+ If you liked this content, please consider donating at www.worldhistory.org/donate/ .
+ To remove this message from printouts, you can become a supporting member at www.worldhistory.org/membership/ .
+ Thank you for supporting our work!
+ 
+ 
+ 
+ 
+ 
+ 
+ Numerous educational institutions recommend us, including Oxford University .
+ We have been reviewed for educational use by Common Sense Education , Internet Scout (University of Wisconsin) , Merlot (California State University) , OER Commons , the School Library Journal and Teach Magazine .
+ Please note that some of these recommendations are listed under our former name, Ancient History Encyclopedia.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Our Mission 
+ Our mission is to engage people with cultural heritage and to improve history education worldwide.
+ 
+ 
+ Mobile App 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About &bull; 
+ Contact &bull; 
+ Newsletter &bull; 
+ Feedback &bull; 
+ Blog &bull; 
+ Editorial Policy &bull; 
+ Privacy Policy &bull; 
+ Terms of Use &bull; 
+ Partners &bull; 
+ Supporters &bull; 
+ Sponsorship &bull; -->
+ Settings 
+ 
+ 
+ 
+ Facebook 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ World History Foundation is a 501(c)3 charity registered in the United States. 
+ World History Publishing is a non-profit organization registered in the United Kingdom. 
+ World History Foundation is a non-profit organization registered in Québec, Canada.
+ 
+ <!--
+ 
+ We care about our planet! We contribute a share of our revenue to remove carbon from the atmosphere.
+ 
+ -->
+ 
+ Some Rights Reserved (2009-2026) under Creative Commons Attribution-NonCommercial-ShareAlike license unless otherwise noted.
+ 
+ 
+ The World History Encyclopedia logo is a registered trademark .
+ 
+ 
+ 
+ 
+ 
+ Featured Partner 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ if (!getCookie('newsletter_subscriber')) {
+ !function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/c3168e59d8bfba7986977db46/104380b83e1f4901beac071f2.js");
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+ 
+ document.querySelectorAll('img, picture').forEach(function(imgItem) {
+ imgItem.addEventListener('error',function(e) {
+ AHE.imageErrors.push(this.src);
+ });
+ });
+ 
+ 
+{"@context":"https://schema.org","@graph":[{"@id":"https://www.worldhistory.org/image/16507/maya-temple-ritual/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/16507/maya-temple-ritual/","caption":"Artist's impression of a Maya priest performing a temple ritual. Created by Amplitude Studios for the video game Humankind.","contentUrl":"https://www.worldhistory.org/uploads/images/16507.jpg","copyrightNotice":"Amplitude Studios - Copyright - You cannot use, copy, distribute, or modify this item without explicit permission from the author.","creator":{"@type":"Person","name":"Amplitude Studios"},"creditText":"Amplitude Studios / Amplitude Studios","dateModified":"2026-03-24T14:05:34+0000","datePublished":"2022-10-12T06:13:37+0000","encodingFormat":"image/jpeg","headline":"Maya Temple Ritual","height":4000,"isAccessibleForFree":true,"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","license":"http://en.wikipedia.org/wiki/Copyright","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/16507/maya-temple-ritual/","width":2880},{"@id":"https://www.worldhistory.org/image/3833/yum-caax/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3833/yum-caax/","caption":"Yum Caax, a Maya god of maize. Modern relief inspired by a Maya hieroglyph. (Teplice Botanical Gardens, Czech Republic)","contentUrl":"https://www.worldhistory.org/uploads/images/3833.jpg","copyrightNotice":"SJu - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Person","name":"SJu"},"creditText":"SJu / World History Encyclopedia","dateModified":"2026-07-25T20:04:22+0000","datePublished":"2015-04-22T08:39:17+0000","encodingFormat":"image/jpeg","headline":"Yum Caax","height":3264,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"https://commons.wikimedia.org/wiki/File:Teplice,_sklen%C3%ADk_Tropicana,_reli%C3%A9f_nad_vstupem.jpg"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3833/yum-caax/","width":2448},{"@id":"https://www.worldhistory.org/image/3202/pakal-the-great--xibalba/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3202/pakal-the-great--xibalba/","caption":"A reproduction of the sarcophagus lid of the Maya ruler of Palenque, King Pakal the Great, also known as K'inich Janaab' Pacal (23 March 603 CE - 31 March 683 CE). In this detail the king is falling into the terrible jaws of the Maya underworld, Xibalba.","contentUrl":"https://www.worldhistory.org/uploads/images/3202.jpg","copyrightNotice":"Marcellina Rodriguez - Copyright - You cannot use, copy, distribute, or modify this item without explicit permission from the author.","creator":{"@type":"Person","name":"Marcellina Rodriguez"},"creditText":"Marcellina Rodriguez / Flickr","dateModified":"2026-07-25T20:04:22+0000","datePublished":"2014-10-26T10:59:26+0000","encodingFormat":"image/jpeg","headline":"Pakal the Great & Xibalba","height":2448,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"https://www.flickr.com/photos/marcellinar/4387694472/"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","license":"http://en.wikipedia.org/wiki/Copyright","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3202/pakal-the-great--xibalba/","width":3124},{"@id":"https://www.worldhistory.org/image/3172/maya-urn-with-jaguar-figure--skulls/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3172/maya-urn-with-jaguar-figure--skulls/","caption":"A polychrome urn with a jaguar figure and skulls. Classic Maya, 600-900 CE, Guatemala. (Walters Art Museum, Baltimore)","contentUrl":"https://www.worldhistory.org/uploads/images/3172.jpg","copyrightNotice":"Walters Art Museum - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Organization","name":"Walters Art Museum"},"creditText":"Walters Art Museum / World History Encyclopedia","dateModified":"2026-07-25T20:04:22+0000","datePublished":"2014-10-20T07:37:04+0000","encodingFormat":"image/jpeg","headline":"Maya Urn with Jaguar Figure & Skulls","height":1800,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"https://commons.wikimedia.org/wiki/File:Mayan_-_Polychrome_Figural_Urn_with_Jaguars_and_Skulls_-_Walters_482818.jpg"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3172/maya-urn-with-jaguar-figure--skulls/","width":1788},{"@id":"https://www.worldhistory.org/image/758/presentation-of-captives-to-a-maya-ruler/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/758/presentation-of-captives-to-a-maya-ruler/","caption":"This carved limestone relief, dated 23 August 783 CE, depicts three scribes being presented as prisoners to a Maya ruler. The captives are identified as scribes by the stick-bundle the first one holds (the traditional implements of scribes) and by their headdresses. Scribes were highly prized as prisoners as they were the ones who recorded the great deeds of the ruler. When a ruler was defeated the fingers of his scribes were broken. The fact that the piece is signed by the artist suggests the importance of the event depicted, the status of the artist, or both, as Maya art is rarely signed. The relief is presently in the Kimbell Art Museum, Fort Worth, Texas.","contentUrl":"https://www.worldhistory.org/uploads/images/758.jpg","copyrightNotice":"FA2010 - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Person","name":"FA2010"},"creditText":"FA2010 / World History Encyclopedia","dateModified":"2026-03-24T14:06:43+0000","datePublished":"2012-07-08T21:39:19+0000","encodingFormat":"image/jpeg","headline":"Presentation of Captives to a Maya Ruler","height":791,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"http://en.wikipedia.org/wiki/Maya_society"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Maya_Religion/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/758/presentation-of-captives-to-a-maya-ruler/","width":600}]}
+ 
+ 
+ 
+ !function(){"use strict";function e(e){const t=e.match(/((?=([a-z0-9._!#$%+^&*()[\] -]+))\2@[a-z0-9._-]+\.[a-z0-9._-]+)/gi);return t?t[0]:""}function t(t){return e(a(t.toLowerCase()))}function a(e){return e.replace(/\s/g,"")}async function n(e){const t={sha256Hash:"",sha1Hash:""};if(!("msCrypto"in window)&&"https:"===location.protocol&&"crypto"in window&&"TextEncoder"in window){const a=(new TextEncoder).encode(e),[n,c]=await Promise.all([s("SHA-256",a),s("SHA-1",a)]);t.sha256Hash=n,t.sha1Hash=c}return t}async function s(e,t){const a=await crypto.subtle.digest(e,t);return Array.from(new Uint8Array(a)).map(e=>("00"+e.toString(16)).slice(-2)).join("")}function c(e){let t=!0;return Object.keys(e).forEach(a=>{0===e[a].length&&(t=!1)}),t}function i(e,t,a){e.splice(t,1);const n="?"+e.join("&")+a.hash;history.replaceState(null,"",n)}var o={checkEmail:e,validateEmail:t,trimInput:a,hashEmail:n,hasHashes:c,removeEmailAndReplaceHistory:i,detectEmails:async function(){const e=new URL(window.location.href),a=Array.from(e.searchParams.entries()).map(e=>`${e[0]}=${e[1]}`);let s,o;const r=["adt_eih","sh_kit"];if(a.forEach((e,t)=>{const a=decodeURIComponent(e),[n,c]=a.split("=");if("adt_ei"===n&&(s={value:c,index:t,emsrc:"url"}),r.includes(n)){o={value:c,index:t,emsrc:"sh_kit"===n?"urlhck":"urlh"}}}),s)t(s.value)&&n(s.value).then(e=>{if(c(e)){const t={value:e,created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(t)),localStorage.setItem("adt_emsrc",s.emsrc)}});else if(o){const e={value:{sha256Hash:o.value,sha1Hash:""},created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(e)),localStorage.setItem("adt_emsrc",o.emsrc)}s&&i(a,s.index,e),o&&i(a,o.index,e)},cb:"adthrive"};const{detectEmails:r,cb:l}=o;r()}();
+ 
+ 
+ 
+ 
+ pageReady.then(()=>{
+ window.adthrive = window.adthrive || {};
+ window.adthrive.cmd = window.adthrive.cmd || [];
+ if (AHE.idHashSha256 && AHE.domain) {
+ window.adthrive.cmd.push(function () {
+ let idHash = AHE.idHashSha256;
+ if (AHE.idHashSha256Clean) {
+ idHash = AHE.idHashSha256Clean;
+ }
+ window.adthrive.identityApi({
+ source: AHE.domain,
+ sha256: idHash
+ }, ({ success, data }) => {
+ if (success) {
+ // Identity API success!
+ console.log(`Raptive Identity API success: ${data.message}`)
+ } else {
+ // Identity API error, check message
+ console.error(`Error calling Raptive identity API: ${data.message}`)
+ }
+ })
+ });
+ }
+ });
+ 
+ 
+ 
+ const localisedStrings = {"ciSavedMessageHeadline":"Saved to Your Library","ciSavedMessageBody":"You can now find this content on the My Library page in your account.","authorSubscribedMessageHeadline":"Subscribed to Author","authorSubscribedMessageBody":"You will now receive email notifications when new content is published by this author. You can manage your subscriptions on the Email Notifications page in your account.","topicSubscribedMessageHeadline":"Subscribed to Topic","topicSubscribedMessageBody":"You will now receive email notifications when new content is published on this topic. You can manage your subscriptions on the Email Notifications page in your account.","errorHeadline":"Error","errorMessageBody":"Unfortunately we ran into an error."}
+; 
+ (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a2234f79ec50ebe9',t:'MTc4NTIzNTY5NQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); 
+ 

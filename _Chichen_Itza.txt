@@ -1,0 +1,1869 @@
+
+ 
+ 
+ 
+ Chichen Itza - World History Encyclopedia 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.worldhistory.org#organization","brand":"World History Encyclopedia","legalName":"World History Publishing Ltd","name":"World History Encyclopedia","url":"https://www.worldhistory.org","sameAs":["https://en.wikipedia.org/wiki/World_History_Encyclopedia","https://www.wikidata.org/wiki/Q54817642","https://www.wikidata.org/wiki/Property:P9000"],"image":"https://www.worldhistory.org/template/images/header/whe-logo-954x231px.png","duns":"218445829","address":{"@type":"PostalAddress","addressCountry":"United Kingdom","addressLocality":"Godalming","addressRegion":"Surrey","postalCode":"GU7 1HE","streetAddress":"Brook House, Mint Street"},"logo":{"@type":"ImageObject","url":"https://www.worldhistory.org/template/images/header/whe-logo-318x77px.png","width":318,"height":77}},{"@type":"WebSite","@id":"https://www.worldhistory.org#website","url":"https://www.worldhistory.org","potentialAction":{"@type":"SearchAction","target":"https://www.worldhistory.org/search/?q={search_term_string}","query-input":"required name=search_term_string"},"publisher":"https://www.worldhistory.org#organization","name":"World History Encyclopedia"},{"@type":"WebPage","@id":"https://www.worldhistory.org/Chichen_Itza/#webpage","publisher":"https://www.worldhistory.org#organization","headline":"Chichen Itza - World History Encyclopedia","inLanguage":{"@type":"Language","name":"English","alternateName":"en"},"url":"https://www.worldhistory.org/Chichen_Itza/","isFamilyFriendly":true,"isAccessibleForFree":true,"isPartOf":"https://www.worldhistory.org#website"},{"@id":"https://www.worldhistory.org/Chichen_Itza/#scholarlyarticle","@type":"ScholarlyArticle","about":[{"@type":"Place","name":"Chichen Itza","description":"pre-Columbian Maya city in Mexico","sameAs":"https://www.wikidata.org/wiki/Q5859"},{"@type":"Thing","name":"Toltec civilization","description":"A Mesoamerican civilization that significantly influenced the later architectural and artistic development of Chichen Itza."},{"@type":"Thing","name":"Ancient Period","url":"https://www.worldhistory.org/index/period/2/ancient/","sameAs":"https://www.wikidata.org/wiki/Q41493"},{"@type":"Thing","name":"Medieval Period","url":"https://www.worldhistory.org/index/period/3/medieval/","sameAs":"https://www.wikidata.org/wiki/Q12554"},{"@type":"Place","name":"Americas","url":"https://www.worldhistory.org/index/regions/2/americas/","sameAs":"https://www.wikidata.org/wiki/Q828"}],"author":{"@type":"Person","@id":"https://www.worldhistory.org/user/markzcartwright/#person","name":"Mark Cartwright","url":"https://www.worldhistory.org/user/markzcartwright/","image":"https://www.worldhistory.org/uploads/profile_photos/150-markzcartwright.JPG","description":"Mark is WHE’s Publishing Director and has an MA in Political Philosophy (University of York). He is a full-time researcher, writer, historian and editor. Special interests include art, architecture and discovering the ideas that all civilizations share.","jobTitle":"Publishing Director","worksFor":"https://www.worldhistory.org#organization"},"citation":[{"@type":"Book","name":"Mesoamerican Mythology","author":{"@type":"Person","name":"Almere Read, K"},"isbn":"0195149092","datePublished":"2002","publisher":{"@type":"Organization","name":"Oxford University Press"}},{"@type":"Book","name":"Mexico","author":{"@type":"Person","name":"Coe, M.D"},"isbn":"0500290768","datePublished":"2013","publisher":{"@type":"Organization","name":"Thames &amp; Hudson"}},{"@type":"Book","name":"The Art and Architecture of Ancient America, Third Edition","author":{"@type":"Person","name":"Kubler, G"},"isbn":"0300053258","datePublished":"1984","publisher":{"@type":"Organization","name":"Yale University Press"}},{"@type":"Book","name":"The Art of Mesoamerica","author":{"@type":"Person","name":"Miller, M.E"},"isbn":"0500204144","datePublished":"2012","publisher":{"@type":"Organization","name":"Thames &amp; Hudson"}},{"@type":"Book","name":"The Oxford Handbook of Mesoamerican Archaeology","author":{"@type":"Person","name":"Nichols, D.L"},"isbn":"0195390938","datePublished":"2012","publisher":{"@type":"Organization","name":"Oxford University Press"}},{"@type":"Book","name":"The Illustrated Encyclopedia of the Aztec &amp; Maya&amp; Central America - Including The Aztec...","author":{"@type":"Person","name":"Phillips, C"},"isbn":"0754817296","datePublished":"2007","publisher":{"@type":"Organization","name":"Lorenz Books"}}],"copyrightNotice":"By: Mark Cartwright - CC BY-NC-SA - This license lets others remix, tweak, and build upon this content non-commercially, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creditText":"Mark Cartwright (World History Encyclopedia, https://www.worldhistory.org, CC BY-NC-SA)","dateModified":"2026-07-27T08:24:22+0000","datePublished":"2014-09-26T05:07:09+0000","description":"Chichen Itza, located at the northern tip of the Yucatán Peninsula of modern Mexico, was a Maya city which was later significantly influenced by the Toltec civilization. Flourishing between c. 750 and...","headline":"Chichen Itza","image":["https://www.worldhistory.org/uploads/images/3048.jpg","https://www.worldhistory.org/img/c/p/1600x900/3048.jpg","https://www.worldhistory.org/img/c/p/1200x900/3048.jpg","https://www.worldhistory.org/img/r/p/1500x1500/3048.jpg"],"inLanguage":{"@type":"Language","name":"English","alternateName":"en"},"isAccessibleForFree":true,"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Chichen_Itza/#webpage","keywords":"Chichen Itza,Kukulcan,Maya Architecture,Maya Civilization,Tlahuizcalpantecuhtli,Toltec Civilization,UNESCO","license":"https://creativecommons.org/licenses/by-nc-sa/4.0/","mainEntity":{"@id":"https://www.worldhistory.org/Chichen_Itza/#primary-subject","@type":["Place","DefinedTerm"],"description":"pre-Columbian Maya city in Mexico","name":"Chichen Itza","sameAs":"https://www.wikidata.org/wiki/Q5859"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.worldhistory.org/Chichen_Itza/#webpage"},"mentions":[{"@type":"Place","name":"Chichen Itza","description":"pre-Columbian Maya city in Mexico","sameAs":"https://www.wikidata.org/wiki/Q5859"},{"@type":"DefinedTerm","name":"Kukulkan","description":"serpent deity in Mesoamerican mythology","sameAs":"https://www.wikidata.org/wiki/Q768072"},{"@type":"DefinedTerm","name":"Maya architecture","description":"architecture style","sameAs":"https://www.wikidata.org/wiki/Q2005167"},{"@type":"DefinedTerm","name":"Maya civilization","description":"Mesoamerican former civilization","sameAs":"https://www.wikidata.org/wiki/Q28567"},{"@type":"DefinedTerm","name":"Tlahuizcalpantecuhtli","description":"deity","sameAs":"https://www.wikidata.org/wiki/Q1467781"}],"publisher":"https://www.worldhistory.org#organization","publishingPrinciples":"https://www.worldhistory.org/static/editorial-policy/","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1","article"]},"url":"https://www.worldhistory.org/Chichen_Itza/"},{"@type":"BreadcrumbList","@id":"https://www.worldhistory.org/Chichen_Itza/#breadcrumblist","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.worldhistory.org"},{"@type":"ListItem","position":2,"name":"Ancient Period","item":"https://www.worldhistory.org/index/period/2/ancient/"},{"@type":"ListItem","position":3,"name":"Americas","item":"https://www.worldhistory.org/index/regions/2/americas/"},{"@type":"ListItem","position":4,"name":"Chichen Itza","item":"https://www.worldhistory.org/Chichen_Itza/"}]}]}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <!--
+	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Chichen Itza 
+ Mark Cartwright 
+ Chichen Itza, located at the northern tip of the Yucatán Peninsula of modern Mexico, was a Maya city which was later significantly influenced by the Toltec civilization. Flourishing between c. 750 and... 
+ 1411708029 
+ 
+ 
+	 
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ if ('serviceWorker' in navigator) {
+ window.addEventListener('load', () => {
+ navigator.serviceWorker.register('/sw.js?v=1784718104')
+ .then((reg) => console.log('Service Worker registered!', reg))
+ .catch((err) => console.log('Service Worker registration failed:', err));
+ });
+ }
+ 
+ 
+ 
+ window.AHE = {};
+ AHE.domain = 'worldhistory.org';
+ AHE.lastDeploy = '1784718104';
+ AHE.ayEntityID = 'rBndncCqbjkzwhcPC';
+ AHE.memberSettings = [];
+ AHE.userSettings = [];
+ window.idleQueue = [];
+ const coreScriptsLoadedEvent = new Event('coreScriptsReady');
+ 
+ 
+ //# allFunctionsCalledOnLoad
+function async_load_js(script_url,cbfunc,defer){if(defer==undefined)defer=true;var s=document.createElement('script');s.src=script_url;if(defer){s.defer=true}else s.async=true;s.importance='low';s.fetchpriority='low';var x=document.getElementsByTagName('script')[0];x.parentNode.append(s);if(cbfunc)s.addEventListener('load',function(e){cbfunc(e)},{once:true});if(cbfunc)s.addEventListener('error',function(e){cbfunc(e)},{once:true})}
+function sync_load_css(href,id){const link=document.createElement('link');link.rel='stylesheet';link.type='text/css';link.href=href;link.fetchPriority='high';if(id)link.id=id;document.head.appendChild(link);return link}
+function scheduleIdleQueue(){if(window.idleQueue.length>0)if(window.isRequestIdleCallbackScheduled){return}else{window.isRequestIdleCallbackScheduled=true;if('requestIdleCallback'in window){requestIdleCallback(processIdleQueue,{timeout:2e3})}else processIdleQueue()}}
+function processIdleQueue(deadline){window.isRequestIdleCallbackScheduled=false;if(typeof deadline==='undefined')deadline={timeRemaining:function(){return Number.MAX_VALUE}};while((deadline.timeRemaining()>0||deadline.didTimeout)&&window.idleQueue.length>0)try{var queueFunc=window.idleQueue.shift();queueFunc()}catch(e){console.error('Error processing idle Queue:',e,queueFunc)};scheduleIdleQueue()}
+function jsQueue(func){window.idleQueue.push(func);if(window.pageIsReady)if(document.readyState=='complete'||document.readyState=='loaded'||document.readyState=='interactive')scheduleIdleQueue()}
+function getUrlParameter(url,name){if(typeof name=='undefined'){name=url;url=window.location.href};if(typeof name!='undefined'){name=name.replace(/[\[]/,'\\[').replace(/[\]]/,'\\]');var regex=new RegExp('[\\?&]'+name+'=([^&#]*)'),results=regex.exec(url);return results===null?'':decodeURIComponent(results[1].replace(/\+/g,' '))}else return null}
+function get_media_layout(){var width=document.documentElement.clientWidth;if(width<768){return"mobile"}else if(width<992){return"tablet"}else if(width<1200){return"desktop-narrow"}else return"desktop-wide"}
+function getCookie(c_name){var i,x,y,ARRcookies=document.cookie.split(";");for(i=0;i<ARRcookies.length;i++){x=ARRcookies[i].substr(0,ARRcookies[i].indexOf("="));y=ARRcookies[i].substr(ARRcookies[i].indexOf("=")+1);x=x.replace(/^\s+|\s+$/g,"");if(x==c_name)return unescape(y)}}
+function jsonStore(key,value,deleteMe){if(deleteMe){localStorage.removeItem(key);return null}else if(value){return localStorage.setItem(key,JSON.stringify(value))}else return JSON.parse(localStorage.getItem(key))}
+function jsonStoreDelete(key){localStorage.removeItem(key)}
+function unixTimestamp(){return Math.round(Date.now()/1e3)}
+function onPrimaryDomain(){return window.location.hostname.includes(AHE.domain)} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ var url_parts = window.location.href.split("/");
+ var is_member = 0;
+ var subdomain = url_parts[2].split(".")[0];
+ var currentURL = window.location.href;
+ var ipCountry = ipCountry || "xx";
+ 
+ 
+ 
+ var requiredScripts = document.querySelectorAll('.requiredJS');
+ var loadedScripts = 0;
+ const scriptsReady = new Promise((resolve,reject) => {
+ "load error".split(" ").forEach(function(et){
+ let eventType = et;
+ requiredScripts.forEach(function(elem) {
+ elem.addEventListener(eventType,function() {
+ loadedScripts++;
+ if (loadedScripts == requiredScripts.length) {
+ console.log('scriptsReady');
+ dispatchEvent(coreScriptsLoadedEvent);
+ document.coreScriptsReady = true;
+ resolve('scriptsLoaded');
+ }
+ },false);
+ });
+ });
+ });
+ const ipScriptReady = new Promise((resolve,reject) => {
+ "load error".split(" ").forEach(function(et){
+ document.querySelector('.ipJS').addEventListener(et,function(elem) {
+ console.log('ipScriptReady');
+ document.ipReady = true;
+ resolve('ipScriptReady');
+ clearTimeout(ipScriptTimeout);
+ },false);
+ });
+ let ipScriptTimeout = setTimeout(()=>{
+ console.warn('IP Script Timeout');
+ resolve('ipScriptReady');
+ },10000);
+ });
+ const pageReady = new Promise((resolve,reject) => {
+ document.addEventListener("DOMContentLoaded", function() {
+ scriptsReady.then(function() {
+ setTimeout(function() {
+ window.pageIsReady = true;
+ resolve('pageReady');
+ },50);
+ })
+ });
+ });
+ const privacyReady = new Promise((resolve,reject) => {
+ pageReady.then(()=>{
+ if (AHE.isEU) {
+ AHE.tcfConsentResolved = false;
+ // CMP Listener Loop
+ let cmpListenerInvterval = setInterval(()=>{
+ if (typeof window.__cmp == 'function') {
+ AHE.consentStatus = __cmp('consentStatus');
+ AHE.consentData = __cmp('getCMPData');
+ if (typeof AHE.consentStatus == 'object' && AHE.consentStatus.userChoiceExists == true) {
+ /*
+ Purpose 1 - Store and/or access information on a device
+ Purpose 2 - Select basic ads
+ Purpose 3 - Create a personalized ads profile
+ Purpose 4 - Select personalized ads
+ Purpose 5 - Create a personalized content profile
+ Purpose 6 - Select personalized content
+ Purpose 7 - Measure ad performance
+ Purpose 8 - Measure content performance
+ Purpose 9 - Apply market research to generate audience insights
+ Purpose 10 - Develop and improve products
+ */
+ if (AHE.consentData.gdprApplies === true) {
+ // EU Privacy Rules
+ AHE.usPrivacyString = '1---';
+ if (typeof AHE.consentData.purposeConsents == 'object' && typeof AHE.consentData.purposeConsents[1] == 'boolean') {
+ let purposes = AHE.consentData.purposeConsents;
+ AHE.privacyAdConsent = (purposes[2] && purposes[3] && purposes[4] && purposes[7]) || false;
+ AHE.privacyContentConsent = (purposes[5] && purposes[6] && purposes[8]) || false;
+ AHE.privacyAnalyticsConsent = (purposes[8]) || false;
+ AHE.tcfConsentResolved = true;
+ } else if (AHE.consentStatus.userChoiceExists) {
+ AHE.privacyAdConsent = false;
+ AHE.privacyContentConsent = false;
+ AHE.privacyAnalyticsConsent = false;
+ AHE.tcfConsentResolved = true;
+ }
+ } else if (AHE.consentData.gdprApplies === false) {
+ AHE.privacyAdConsent = true;
+ AHE.privacyContentConsent = true;
+ AHE.privacyAnalyticsConsent = true;
+ AHE.tcfConsentResolved = true;
+ }
+ }
+ }
+ if (AHE.tcfConsentResolved) {
+ clearInterval(cmpListenerInvterval);
+ console.log('Privacy consent (region | advertising | content | analytics):','EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ },100);
+ // Fallback timeout
+ setTimeout(()=>{
+ if (!AHE.tcfConsentResolved) {
+ AHE.privacyAdConsent = false;
+ AHE.privacyContentConsent = false;
+ AHE.privacyAnalyticsConsent = false;
+ AHE.tcfConsentResolved = true;
+ clearInterval(cmpListenerInvterval);
+ console.warn('Privacy consent TIMEOUT (region | advertising | content | analytics):','EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ },10000);
+ } else {
+ // No Privacy Rules
+ AHE.privacyAdConsent = true;
+ AHE.privacyContentConsent = true;
+ AHE.privacyAnalyticsConsent = true;
+ console.log('Privacy consent (region | advertising | content | analytics):','non-EU (' + ipCountry + ')',AHE.privacyAdConsent,AHE.privacyContentConsent,AHE.privacyAnalyticsConsent);
+ resolve('privacyReady');
+ }
+ });
+ });
+ function userInteractionDetected(timeoutMs = 0) {
+ return new Promise((resolve) => {
+ let resolved = false;
+ const interactions = ['mousemove', 'scroll', 'touchstart', 'keydown', 'click'];
+ const onInteraction = () => {
+ if (resolved) return;
+ resolved = true;
+ if (document.visibilityState === 'hidden') return;
+ interactions.forEach(event => {
+ window.removeEventListener(event, onInteraction, { passive: true });
+ });
+ console.log('Human interaction detected.');
+ resolve('interaction');
+ };
+ interactions.forEach(event => {
+ window.addEventListener(event, onInteraction, { passive: true, once: true });
+ });
+ if (timeoutMs > 0) {
+ setTimeout(() => {
+ if (!resolved) {
+ resolved = true;
+ interactions.forEach(event => {
+ window.removeEventListener(event, onInteraction);
+ });
+ console.warn('Human interaction timeout.');
+ resolve('timeout');
+ }
+ }, timeoutMs);
+ }
+ });
+ }
+ const deferredLoadedEvent = new Event('deferredLoaded');
+ const deferredReady = new Promise((resolve,reject) => {
+ document.addEventListener('deferredLoaded',function(elem) {
+ resolve('deferredReady');
+ })
+ });
+ 
+ 
+ 
+ var tag = "Chichen_Itza";
+ var tags_json = ["Chichen_Itza","Kukulcan","Maya_Architecture","Maya_Civilization","Tlahuizcalpantecuhtli","Toltec_Civilization","UNESCO"];
+ var media_layout = get_media_layout();
+ var euCountries = ["at", "be", "bg", "cy", "cz", "de", "dk", "ee", "es", "fi", "fr", "gb", "gr", "hr", "hu", "ie", "it", "is", "lt", "lu", "lv", "mt", "nl", "pl", "pt", "ro", "se", "si", "sk"];
+ var USDGBP = 0.7483;
+ var EURGBP = 0.85412;
+ var is_admin = 0;
+ var ci_title = "Chichen Itza";
+ var forced_country = getUrlParameter(window.location.href,"country");
+ // A/B Testing
+ let abParameter = getUrlParameter(window.location.href,"ab");
+ if (['a','b','c'].includes(abParameter)) {
+ console.log('Set A/B test to ' + abParameter)
+ AHE.ab = abParameter;
+ } else if (getCookie('ahe_ab_group') == 'a' || getCookie('ahe_ab_group') == 'b') {
+ AHE.ab = getCookie('ahe_ab_group');
+ } else if (Math.random() >= 0.5) {
+ AHE.ab = 'a';
+ } else {
+ AHE.ab = 'b';
+ }
+ console.log('A/B group: ',AHE.ab);
+ // Core Definitions
+ AHE.in_app = false;
+ AHE.contentLang = 'en';
+ AHE.siteName = 'World History Encyclopedia';
+ AHE.ci_id = "1-11160";
+ AHE.ci_uid = "1-11160-en";
+ AHE.ci_type_id = 1;
+ AHE.ci_type = 'Definition';
+ AHE.ci_author = 'markzcartwright';
+ AHE.ci_author_id = '6337';
+ AHE.ci_translator_id = '';
+ AHE.ci_lang = 'en';
+ AHE.lang_rtl = 0;
+ AHE.ci_trans = 0;
+ AHE.ci_translator = '';
+ AHE.contentKeywords = ["Chichen Itza","Kukulcan","Maya Architecture","Maya Civilization","Tlahuizcalpantecuhtli","Toltec Civilization","UNESCO"];
+ AHE.contentKeywords.push('History');
+ AHE.contentTitle = ci_title;
+ AHE.contentUrl = 'https://www.worldhistory.org/Chichen_Itza/';
+ AHE.canonicalPath = '/Chichen_Itza/';
+ AHE.userLoggedin = 0;
+ AHE.userActivityTimeout = 120;
+ AHE.categories = {"ci_subject_ids":[8],"ci_region_ids":[2],"ci_period_ids":[2,3],"ci_categories":[80]};
+ AHE.categoriesHuman = {"ci_subject_ids":["Places"],"ci_region_ids":["Americas"],"ci_period_ids":["Ancient","Medieval"],"ci_categories":["Featured"]};
+ AHE.media_layout = media_layout;
+ AHE.username = false;
+ AHE.is_admin = is_admin;
+ AHE.is_member = AHE.is_member || 0;
+ AHE.is_donor = getCookie('is_donor') ? getCookie('is_donor') * 1 : 0;
+ AHE.is_editor = 0;
+ AHE.is_app_user = AHE.is_app_user || 0;
+ AHE.search_term = null;
+ AHE.cmpLinkMoved = false;
+ AHE.isEU = false;
+ AHE.isUS = false;
+ AHE.deviceType = (AHE.media_layout == 'mobile' || AHE.media_layout == 'tablet') ? 'mobile' : 'desktop';
+ AHE.idHashSha1 = null || getCookie('esh1') || getUrlParameter(window.location.href, 'es1') || null;
+ AHE.idHashSha256 = null || getCookie('esh') || getUrlParameter(window.location.href, 'esh') || null;
+ AHE.idHashSha256Clean = null || getCookie('esh-clean') || null;
+ AHE.idHashMd5 = null || getCookie('emd') || getUrlParameter(window.location.href, 'emd') || null;
+ AHE.imageErrors = [];
+ AHE.visitCount = Math.max(1, (getCookie("visitCount") || 0) * 1);
+ AHE.pageViewCount = Math.max(1, (getCookie("pageViewCount") || 0) * 1);
+ AHE.articleReadCount = (getCookie('articleReadCount') || 0) * 1;
+ AHE.interestEmailOptIn = getCookie('interest_email_opt_in');
+ AHE.interestGroup = getCookie('interestGroup') || null;
+ AHE.mcLists = getCookie('mcLists');
+ AHE.feedbackThanks = 'Thank you for your feedback!';
+ AHE.membershipPrices = {"co":{"price":12000,"cursymb":"COP","curticker":"COP","curname":"Colombian Pesos","monthly":"price_1Lbl7t2UunIs5vtkpUk1JnvM","annual":"price_1Lbl7t2UunIs5vtkPcVXm37P"},"ph":{"price":140,"cursymb":"PHP","curticker":"PHP","curname":"Philippine Pisos","monthly":"price_1Lbl7t2UunIs5vtkEoLUtx27","annual":"price_1Lbl7t2UunIs5vtkOYQa1lvS"},"in":{"price":150,"cursymb":"\u20b9","curticker":"INR","curname":"Indian Rupees","monthly":"price_1Lbl7t2UunIs5vtkDIggQ5Kk","annual":"price_1Lbl7t2UunIs5vtkdFQe2TOl"},"ca":{"price":6,"cursymb":"CA$","curticker":"CAD","curname":"Canadian Dollars","monthly":"price_1Lbl7t2UunIs5vtk3h0ZzsHk","annual":"price_1Lbl7t2UunIs5vtk8R6BfmDY"},"ar":{"price":300,"cursymb":"ARS","curticker":"ARS","curname":"Argentine Pesos","monthly":"price_1Lbl7t2UunIs5vtkSgP1i7ry","annual":"price_1Lbl7t2UunIs5vtkmn9cSOWz"},"mx":{"price":60,"cursymb":"MX$","curticker":"MXN","curname":"Mexican Pesos","monthly":"price_1Lbl7t2UunIs5vtkJuSy5Bu9","annual":"price_1Lbl7t2UunIs5vtkWWocq1D9"},"au":{"price":6.5,"cursymb":"A$","curticker":"AUD","curname":"Australian Dollars","monthly":"price_1Lbl7t2UunIs5vtkdjUrjeVm","annual":"price_1Lbl7t2UunIs5vtkdDShq92X"},"eu":{"price":4,"cursymb":"\u20ac","curticker":"EUR","curname":"Euros","monthly":"price_1Lbl7t2UunIs5vtkE9eS0s1w","annual":"price_1Lbl7u2UunIs5vtkaWNWJlaJ"},"gb":{"price":3.5,"cursymb":"\u00a3","curticker":"GBP","curname":"British Pounds","monthly":"price_1Lbl7u2UunIs5vtkJP6XWDj7","annual":"price_1Lbl7u2UunIs5vtkWMIAjA35"},"us":{"price":5,"cursymb":"$","curticker":"USD","curname":"US Dollars","monthly":"price_1Lbl7u2UunIs5vtkNDtNDiIi","annual":"price_1Lbl7u2UunIs5vtkYAGjycku"}};
+ AHE.userEngagement = 'none';
+ AHE.userEngagementLevel = 0;
+ AHE.userDevice = {};
+ AHE.userID = '';
+ AHE.isHumanVerified = getCookie('whe_hv') || 0;
+ AHE.isBot = navigator.webdriver || /bot|crawl|spider|googleother|google-extended|apis-google|mediapartners|baidu|bing|msn|teoma|slurp|yandex|anthropic|claude|chatgpt|cohere|perplexity|oai/i.test(navigator.userAgent);
+ AHE.IPv4 = null;
+ AHE.IPv6 = null;
+ AHE.cfTurnstileKey = '0x4AAAAAAAAwX90u0VMXFYiR';
+ AHE.popupShown = null;
+ AHE.cacheBuster = ()=> { return Math.round(Math.random()*10000000)};
+ AHE.acq_referrer = getCookie('acq_referrer') || (document.referrer ? URL.parse(document.referrer).hostname : '(direct)') || '(direct)';
+ AHE.acq_source = getCookie('acq_source') || getUrlParameter(window.location.href,'utm_source') || '(none)';
+ AHE.acq_medium = getCookie('acq_medium') || getUrlParameter(window.location.href,'utm_medium') || '(none)';
+ AHE.acq_campaign = getCookie('acq_campaign') || getUrlParameter(window.location.href,'utm_campaign') || '(none)';
+ AHE.flagLanguages = {"af":{"ci_lang":"af","ci_count":81,"lang_name":"Afrikaans","lang_flag":"za.svg"},"sq":{"ci_lang":"sq","ci_count":7,"lang_name":"Albanian","lang_flag":"al.svg"},"be":{"ci_lang":"be","ci_count":2,"lang_name":"Belarusian","lang_flag":"by.svg"},"bg":{"ci_lang":"bg","ci_count":14,"lang_name":"Bulgarian","lang_flag":"bg.svg"},"zh":{"ci_lang":"zh","ci_count":335,"lang_name":"Chinese","lang_flag":"cn.svg"},"hr":{"ci_lang":"hr","ci_count":5,"lang_name":"Croatian","lang_flag":"hr.svg"},"cs":{"ci_lang":"cs","ci_count":9,"lang_name":"Czech","lang_flag":"cz.svg"},"nl":{"ci_lang":"nl","ci_count":191,"lang_name":"Dutch","lang_flag":"nl.svg"},"fr":{"ci_lang":"fr","ci_count":4681,"lang_name":"French","lang_flag":"fr.svg"},"de":{"ci_lang":"de","ci_count":256,"lang_name":"German","lang_flag":"de.svg"},"el":{"ci_lang":"el","ci_count":209,"lang_name":"Greek","lang_flag":"gr.svg"},"he":{"ci_lang":"he","ci_count":7,"lang_name":"Hebrew","lang_flag":"il.svg"},"hi":{"ci_lang":"hi","ci_count":11,"lang_name":"Hindi","lang_flag":"in.svg"},"hu":{"ci_lang":"hu","ci_count":12,"lang_name":"Hungarian","lang_flag":"hu.svg"},"id":{"ci_lang":"id","ci_count":134,"lang_name":"Indonesian","lang_flag":"id.svg"},"it":{"ci_lang":"it","ci_count":699,"lang_name":"Italian","lang_flag":"it.svg"},"ja":{"ci_lang":"ja","ci_count":7,"lang_name":"Japanese","lang_flag":"jp.svg"},"ko":{"ci_lang":"ko","ci_count":9,"lang_name":"Korean","lang_flag":"kr.svg"},"ms":{"ci_lang":"ms","ci_count":63,"lang_name":"Malay","lang_flag":"my.svg"},"ml":{"ci_lang":"ml","ci_count":2,"lang_name":"Malayalam","lang_flag":"in.svg"},"no":{"ci_lang":"no","ci_count":3,"lang_name":"Norwegian","lang_flag":"no.svg"},"nb":{"ci_lang":"nb","ci_count":1,"lang_name":"Norwegian Bokm\u00e5l","lang_flag":"no.svg"},"fa":{"ci_lang":"fa","ci_count":241,"lang_name":"Persian","lang_flag":"ir.svg"},"pl":{"ci_lang":"pl","ci_count":79,"lang_name":"Polish","lang_flag":"pl.svg"},"pt":{"ci_lang":"pt","ci_count":2080,"lang_name":"Portuguese","lang_flag":"pt.svg"},"ro":{"ci_lang":"ro","ci_count":40,"lang_name":"Romanian","lang_flag":"ro.svg"},"ru":{"ci_lang":"ru","ci_count":85,"lang_name":"Russian","lang_flag":"ru.svg"},"sr":{"ci_lang":"sr","ci_count":68,"lang_name":"Serbian","lang_flag":"rs.svg"},"es":{"ci_lang":"es","ci_count":3171,"lang_name":"Spanish","lang_flag":"es.svg"},"sv":{"ci_lang":"sv","ci_count":15,"lang_name":"Swedish","lang_flag":"se.svg"},"tl":{"ci_lang":"tl","ci_count":1,"lang_name":"Tagalog","lang_flag":"ph.svg"},"tr":{"ci_lang":"tr","ci_count":1343,"lang_name":"Turkish","lang_flag":"tr.svg"},"uk":{"ci_lang":"uk","ci_count":50,"lang_name":"Ukrainian","lang_flag":"ua.svg"}};
+ AHE.minLangHomeForward = 300; // Minimum number of published translated articles to forward the homepage
+ AHE.knownUser = +(AHE.idHashMd5 != null && AHE.idHashMd5.length > 0);
+ AHE.aiSearchDisabled = AHE.aiSearchDisabled || getCookie('aiSearchDisabled') || false;
+ AHE.aiChatDisabled = AHE.aiChatDisabled || getCookie('aiChatDisabled') || false;
+ // User UUID
+ AHE.userUUID = jsonStore('userUUID');
+ if (!AHE.userUUID) {
+ if (typeof crypto == 'object' && typeof crypto.randomUUID == 'function') {
+ AHE.userUUID = crypto.randomUUID();
+ } else {
+ AHE.userUUID = Date.now() + "-" + (Math.round(10e15 * Math.random()) + 10e15);
+ }
+ jsonStore('userUUID',AHE.userUUID);
+ }
+ scriptsReady.then(()=>{
+ if (AHE.userUUID) setCookie('userUUID',AHE.userUUID,365);
+ });
+ // Referrer Cleanup
+ try {
+ if (typeof AHE.acq_referrer == 'string') {
+ if (AHE.acq_referrer.includes(window.location.hostname)) AHE.acq_referrer = '(direct)';
+ AHE.acq_referrer = AHE.acq_referrer.replace('www.','');
+ } else {
+ AHE.acq_referrer = '(direct)';
+ }
+ } catch (e) {
+ console.error('Error cleaning up acq_referrer!');
+ }
+ // JS-dependent definitions
+ scriptsReady.then(function() {
+ // Acquisition Cookies
+ if (AHE.acq_referrer) setCookie('acq_referrer',AHE.acq_referrer,365);
+ if (AHE.acq_source) setCookie('acq_source',AHE.acq_source,365);
+ if (AHE.acq_medium) setCookie('acq_medium',AHE.acq_medium,365);
+ if (AHE.acq_campaign) setCookie('acq_campaign',AHE.acq_campaign,365);
+ window.userLastActivity = Math.floor(Date.now() / 1000);
+ AHE.privacyAdConsent = AHE.privacyAdConsent || getCookie('privacyAdConsent') || false;
+ AHE.privacyContentConsent = AHE.privacyContentConsent || getCookie('privacyContentConsent') || false;
+ AHE.privacyAnalyticsConsent = AHE.privacyAnalyticsConsent || getCookie('privacyAnalyticsConsent') || false;
+ // Store A/B Test Cookie
+ setCookie('ahe_ab_group',AHE.ab);
+ // IP Information
+ if (typeof clientIP == 'string') {
+ if (clientIP.includes(':')) {
+ AHE.IPv6 = clientIP;
+ } else if (clientIP.includes('.')) {
+ AHE.IPv4 = clientIP;
+ }
+ }
+ // Engagement Categories
+ if (AHE.pageViewCount >= 15 && AHE.articleReadCount >= 3 && AHE.visitCount >= 4) {
+ AHE.userEngagement = 'veryhigh';
+ AHE.userEngagementLevel = 4;
+ } else if (AHE.pageViewCount >= 7 && AHE.articleReadCount >= 2 && AHE.visitCount >= 3) {
+ AHE.userEngagement = 'high';
+ AHE.userEngagementLevel = 3;
+ } else if (AHE.pageViewCount >= 3 && AHE.visitCount >= 2) {
+ AHE.userEngagement = 'medium';
+ AHE.userEngagementLevel = 2;
+ } else if (AHE.pageViewCount >= 2) {
+ AHE.userEngagement = 'low';
+ AHE.userEngagementLevel = 1;
+ } else {
+ AHE.userEngagement = 'none';
+ AHE.userEngagementLevel = 0;
+ }
+ if (typeof AHE.mcLists == 'string') {
+ AHE.mcLists = AHE.mcLists.split(',');
+ } else {
+ AHE.mcLists = [];
+ }
+ // Country-Specific JS
+ adminLog("IP Country: " + ipCountry);
+ if (forced_country) {
+ console.log("ipCountry override: " + forced_country);
+ ipCountry = forced_country;
+ }
+ AHE.ipCountry = ipCountry;
+ if (euCountries.includes(ipCountry)) {
+ // EU User
+ AHE.isEU = true;
+ } else if (ipCountry === 'us') {
+ // US User
+ AHE.isUS = true;
+ } else {
+ // Other Country
+ }
+ // Inline JS (if any)
+ 
+ });
+ 
+ 
+ 
+ const house_ads = {
+ "ad_728x90": " ",
+ "ad_300x600": " ",
+ "ad_300x250": " ",
+ "ad_320x50": " "
+};
+ const no_ads_countries = [
+ 'RU', // Russia
+ 'IR', // Iran
+ 'KP', // North Korea
+ 'SD', // Sudan
+ 'CU', // Cuba
+ 'SY', // Syria
+ 'CI', // Ivory Coast
+ ];
+ 
+ 
+ 
+ ipScriptReady.then(()=>{
+ if (AHE.is_member) {
+ // Has Membership, Remove Ads
+ console.log('Membership detected!');
+ pageReady.then(()=>{
+ handleMemberLayout();
+ });
+ } else {
+ // No Membership, Show Ads
+ if (no_ads_countries.includes(ipCountry.toUpperCase())) {
+ // Show House Ads
+ pageReady.then(()=>{
+ show_house_ads();
+ });
+ } else {
+ // Raptive Tag
+ (function(w, d) {
+ w.adthrive = w.adthrive || {};
+ w.adthrive.cmd = w.
+ adthrive.cmd || [];
+ w.adthrive.plugin = 'adthrive-ads-manual';
+ w.adthrive.host = 'ads.adthrive.com';var s = d.createElement('script');
+ s.async = true;
+ s.fetchPriority = 'high';
+ s.importance = 'high';
+ s.referrerpolicy='no-referrer-when-downgrade';
+ s.src = 'https://' + w.adthrive.host + '/sites/65a6e420255ef424515e267b/ads.min.js?referrer=' + w.encodeURIComponent(w.location.href) + '&cb=' + (Math.floor(Math.random() * 100) + 1);
+ var n = d.getElementsByTagName('script')[0];
+ n.parentNode.insertBefore(s, n);
+ })(window, document);
+ // Raptive Targeting
+ try {
+ window.adthrive.cmd.push(function() { window.adthrive.siteAds.targeting.push( {key: 'at_custom_1', value: (AHE.interestGroup || 'unknown')} ); });
+ window.adthrive.cmd.push(function() { window.adthrive.siteAds.targeting.push( {key: 'at_custom_2', value: (AHE.contentLang || 'en')} ); });
+ console.log('Raptive interest group & language set:',(AHE.interestGroup || 'unknown'),(AHE.contentLang || 'en'));
+ } catch (e) {
+ console.warn('Error setting Raptive user group!',e);
+ }
+ }
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(function(){
+ wheAnalyticsPageview();
+ });
+ 
+ 
+ 
+ 
+ 
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ pageReady.then(()=>{
+ jsQueue(()=>{
+ // Consent Mode Defaults
+ if (AHE.isEU) {
+ if (AHE.is_member) {
+ gtag('consent', 'default', {
+ 'ad_storage': 'denied',
+ 'ad_user_data': 'denied',
+ 'ad_personalization': 'denied'
+ });
+ } else {
+ gtag('consent', 'default', {
+ 'ad_storage': 'denied',
+ 'ad_user_data': 'denied',
+ 'ad_personalization': 'denied',
+ 'wait_for_update': 2000
+ });
+ }
+ } else {
+ gtag('consent', 'default', {
+ 'wait_for_update': 2000
+ });
+ }
+ async_load_js('/js/ga4.js?v=1784718104');
+ });
+ });
+ 
+ 
+ 
+ jsQueue(()=> {
+ async_load_js('/js/deferred-min.js?v=1784718104',false,true);
+ });
+ 
+ 
+ 
+ window.addEventListener('load', () => {
+ processIdleQueue();
+ });
+ 
+ 
+ 
+ -->
+ 
+ /*
+ pageReady.then(()=>{
+ if (!AHE.idHashMd5) {
+ let gsi_client = document.querySelector('#gsi_client_script');
+ gsi_client.setAttribute('src',gsi_client.getAttribute('data-src'));
+ }
+ });
+ */
+ 
+ 
+ 
+ 
+ 
+ if (getUrlParameter('in_app')) {
+ AHE.in_app = true;
+ AHE.popupShown = true; // prevent any popups
+ document.querySelector('html').classList.add('in_app');
+ pageReady.then(()=>{
+ setInternalLinksParameter('in_app',1);
+ });
+ }
+ 
+ 
+<div id="g_id_onload"
+ data-client_id="47797240189-ap60m10cb3bgtcsh0fuep87gi13fmsro.apps.googleusercontent.com"
+ data-context="signin"
+ data-login_uri="https://www.worldhistory.org/google_oauth_2.php"
+ data-itp_support="true">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .c{fill:#fff;}.d{fill:#b52600;}.e{fill:#231f20;} 
+ 
+ 
+ 
+ 
+ 
+ 
+ &#x276F; 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $(".ci_type_filter_checkbox").change(function(e) {
+ var ci_types_list = [];
+ $(".ci_type_filter_checkbox").each(function() {
+ if (this.checked) {
+ ci_types_list.push(this.value);
+ }
+ });
+ var ci_types_string = ci_types_list.join(',');
+ console.log("CI types selected: " + ci_types_string);
+ $("#ci_types_filter").val(ci_types_string);
+ });
+ });
+ 
+ 
+ .media_search_type_filters {
+ clear: both;
+ position: relative;
+ margin-bottom: 1em;
+ }
+ .search_checkbox input[type=checkbox] {
+ position: relative;
+ top: -1px;
+ }
+ .half_column {
+ display: inline-block;
+ width: 300px;
+ }
+ 
+ 
+ 
+ Facebook 
+ 
+ 
+ 
+ 
+ 
+ Community 
+ Forum 
+ 
+ 
+ Membership 
+ No ads 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ History AI 
+ 
+ 
+ Encyclopedia 
+ 
+ Index 
+ Timeline 
+ Maps 
+ Our Books 
+ Book Reviews 
+ Translations 
+ Magazine 
+ 
+ 
+ 
+ Education 
+ 
+ Teaching Materials 
+ Link Database 
+ Quizzes 
+ Primary Sources 
+ Collections 
+ School Subscription 
+ 
+ 
+ 
+ Media 
+ 
+ Media Library 
+ History Lectures 
+ Audio Articles 
+ Podcast 
+ Youtube Channel 
+ 
+ 
+ 
+ Contribute 
+ 
+ Submissions 
+ Needed Content 
+ Style Guide 
+ Terms & Conditions 
+ Volunteer 
+ Community Forum 
+ 
+ 
+ 
+ Support Us 
+ 
+ Membership 
+ Donate 
+ Supporters 
+ In Memoriam 
+ Shop 
+ 
+ 
+ 
+ About 
+ 
+ About 
+ Our Team 
+ Blog 
+ Editorial Policy 
+ Annual Reports 
+ Contact 
+ 
+ 
+ 
+ Login 
+ 
+ Login 
+ Register 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Membership 
+ Donate 
+ Free Mobile App 
+ 
+ 
+ 
+ 
+ 
+ Chichen Itza 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ function darkMode() {
+ document.querySelector('html').classList.add('dark');
+ document.querySelector('#header_ahe_logo').innerHTML = ' ';
+ AHE.darkMode = true;
+ }
+ function lightMode() {
+ document.querySelector('html').classList.remove('dark');
+ document.querySelector('#header_ahe_logo').innerHTML = ' ';
+ AHE.darkMode = false;
+ }
+ if (localStorage.getItem('darkMode') == 'dark' || getUrlParameter('dark_mode')) {
+ darkMode();
+ if (getUrlParameter('in_app')) {
+ pageReady.then(()=>{
+ setInternalLinksParameter('dark_mode',1);
+ });
+ }
+ }
+ 
+ 
+ 
+ 
+ Contents 
+ 
+ 
+ 
+ 
+ .pre_article_buttons {
+ .outline_button {
+ .material-symbols-outlined.selected {
+ display: none;
+ }
+ }
+ .outline_button.selected {
+ .material-symbols-outlined.selected {
+ display: inline-block;
+ }
+ .material-symbols-outlined.not-selected {
+ display: none;
+ }
+ }
+ .outline_button .material-symbols-outlined {
+ display: inline-block;
+ font-size: 17px;
+ width: 17px;
+ height: 17px;
+ position: relative;
+ top: 4px;
+ left: -6px;
+ margin-right: -4px;
+ overflow: hidden;
+ }
+ .outline_button.selected .material-symbols-outlined {
+ font-variation-settings: 'FILL' 1;
+ }
+ }
+ 
+ bookmark_add bookmark_added Save Article 
+ 
+ AHE.ciSavedMessageHeadline = "Saved to Your Library";
+ AHE.ciSavedMessageBody = "You can now find this content on the My Library page in your account.";
+ 
+ library_add library_add_check Subscribe to Topic 
+ person_add person_check Subscribe to Author 
+ print Print 
+ picture_as_pdf PDF 
+ 
+ pageReady.then(()=>{
+ if (!AHE.media_layout.includes('desktop')) {
+ $('.pre_article_buttons .pdf_button').remove();
+ }
+ });
+ function printButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('print_button','clicked',AHE.canonicalPath);
+ window.print();
+ });
+ }
+ function pdfButtonClicked() {
+ pageReady.then(()=>{
+ ahe_dialogue('/template/files/print-to-pdf-dialogue.php?v='+AHE.lastDeploy,400,null,'PDF')
+ });
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ by Mark Cartwright 
+ 
+published on 26 September 2014 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $('.ci_info .ci_trans_icon img').on('click',()=>{
+ ahe_dialogue('#translation_header',300,null,"",()=>{
+ $('.ci_info .ci_trans_icon img').clone().appendTo('#ahe_dialogue_popup #ahe_dialogue_headline b');
+ });
+ });
+ });
+ 
+ 
+ 
+ 
+ -->
+ This text is available in other languages: 
+ French Portuguese Spanish 
+ 
+ 
+ 
+ .pre_article_buttons {
+ .outline_button {
+ .material-symbols-outlined.selected {
+ display: none;
+ }
+ }
+ .outline_button.selected {
+ .material-symbols-outlined.selected {
+ display: inline-block;
+ }
+ .material-symbols-outlined.not-selected {
+ display: none;
+ }
+ }
+ .outline_button .material-symbols-outlined {
+ display: inline-block;
+ font-size: 17px;
+ width: 17px;
+ height: 17px;
+ position: relative;
+ top: 4px;
+ left: -6px;
+ margin-right: -4px;
+ overflow: hidden;
+ }
+ .outline_button.selected .material-symbols-outlined {
+ font-variation-settings: 'FILL' 1;
+ }
+ }
+ 
+ bookmark_add bookmark_added Save Article 
+ 
+ AHE.ciSavedMessageHeadline = "Saved to Your Library";
+ AHE.ciSavedMessageBody = "You can now find this content on the My Library page in your account.";
+ 
+ library_add library_add_check Subscribe to Topic 
+ person_add person_check Subscribe to Author 
+ headphones Audio Version 
+ 
+ function audioButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('audio_button','clicked',AHE.canonicalPath);
+ let audioButton = $('.pre_article_buttons .outline_button.audio_button');
+ if (audioButton.hasClass('selected')) {
+ $('#audio-outer-wrapper').fadeOut();
+ } else {
+ $('#audio-outer-wrapper').fadeIn();
+ }
+ audioButton.toggleClass('selected');
+ });
+ }
+ 
+ print Print 
+ picture_as_pdf PDF 
+ 
+ pageReady.then(()=>{
+ if (!AHE.media_layout.includes('desktop')) {
+ $('.pre_article_buttons .pdf_button').remove();
+ }
+ });
+ function printButtonClicked() {
+ pageReady.then(()=>{
+ ga4Event('print_button','clicked',AHE.canonicalPath);
+ window.print();
+ });
+ }
+ function pdfButtonClicked() {
+ pageReady.then(()=>{
+ ahe_dialogue('/template/files/print-to-pdf-dialogue.php?v='+AHE.lastDeploy,400,null,'PDF')
+ });
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ #audio-outer-wrapper {
+ height: 130px;
+ width: 100%;
+ margin: 1em 0em;
+ }
+ #audio-frame-contents {
+ background-image: url("/template/images/loading-audio-3.png");
+ background-size: contain;
+ background-repeat: no-repeat;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ Chichen Itza 
+ Dennis Jarvis (CC BY-SA) 
+ 
+ 
+ 
+ Chichen Itza, located at the northern tip of the Yucatán Peninsula of modern Mexico, was a Maya city which was later significantly influenced by the Toltec civilization . Flourishing between c. 750 and 1200 CE, the site is rich in monumental architecture and sculpture which promote themes of militarism and displays imagery of jaguars, eagles, and feathered- serpents . Probably a capital city ruling over a confederacy of neighbouring states, Chichen Itza was one of the great Mesoamerican cities and remains today one of the most popular tourist sites in Mexico. Chichen Itza is listed by UNESCO as a World Heritage Site. 
+
+ Historical Overview 
+
+ The name Chichen Itza probably derives from a large sinkhole known as the Sacred Cenote or 'mouth of the well of the Itza' into which the Maya threw offerings of jade and gold , and as the presence of bones testifies, human sacrifices. The early history of the site is still not clear, but settlement was certain by the Classic period (c. 250-900 CE). With the collapse of Teotihuacan , migrants may have come to the site from varying parts of Mesoamerica, and it seems likely there was contact with the Itza, a Maya group. A second period of construction seems to coincide with influence from the Toltec civilization . That Chichen Itza was a thriving trade centre with a port at Isla Cerritos is evidenced by finds of goods from elsewhere in Mesoamerica, for example, turquoise from the north, gold disks from the south, and obsidian from the Isthmus of Tehuantepec. The cultivation of cacao is known, and the city may have controlled the lucrative salt beds on the nearby northern coast. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Dominating Chichen Itza is the huge Pyramid of Kukulcan , also known as the Castillo. 
+
+ The city has been traditionally divided into two distinct parts and periods, even if there is some overlap both in time and design, and together they cover some 16 square kilometres. The earliest, in the south, is native Maya dating to the Epiclassic period (c. 800-1000 CE) with buildings displaying the distinct 'Puuc' architectural style and Maya hieroglyphs. The plan is more spread out than other parts of the city and, constructed on a roughly north-south axis, may reflect the course of the Xtoloc Cenote water source. 
+ 
+ 
+ 
+ YouTube 
+ Follow us on YouTube! 
+ 
+ 
+ 
+
+ The second part of the city has been traditionally dated to 1000-1200 CE and is more mysterious, creating one of the most contentious debates in Mesoamerican archaeology . Built in the Florescent style and along a more ordered plan, it displays many hallmarks of the Toltec civilization, leading scholars to believe that they either conquered Chichen Itza as they expanded their empire from their capital Tula over 1,000 km away, or there was some sort of cultural and trade sharing between the two centres. Common features between the two cities found in architecture and relief sculpture include warrior columns, quetzal-feathered rattlesnakes, the clothing of subjects, chacmools (sacrificial basins in the form of a reclining person), atlantides (support columns in the form of standing males), the representation of certain animals, a tzompantli (sacrificial skull rack), Tlaloc (the rain god ) incense burners, and personal names represented by glyphs which are present at both sites but which are not Maya. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Map of Chichen Itza 
+ Holger Behr (Public Domain) 
+ 
+ 
+ 
+
+ Alternative to the two-period view, the Americas historian George Kubler divides the buildings of Chichen Itza into three distinct phases: prior to 800 CE, from 800 to 1050 CE, and 1050-1200 CE. Kubler adds that the latter stage saw the addition of ornate narrative reliefs to many of the buildings at the site. It has also been suggested that due to various styles of architecture pre-dating those found at the Toltec capital Tula, it may actually have been Chichen Itza which influenced the Toltec rather than the reverse. The exact relationship between the two cultures has yet to be ascertained for certain, and there are certainly other Mesoamerican (but non-Toltec) architectural and artistic features at Chichen Itza which are evidence of influence from other sites such as Xochicalco and El Tajin . 
+
+ Chichen Itza fell into a rapid decline from 1200 CE, and Mayapán became the new capital. However, unlike many other sites, Chichen Itza never disappeared from memory, and the city continued to be revered and esteemed as a place of ancestry and pilgrimage into the Postclassic period and up to the Spanish conquest , and even beyond. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ Architectural Highlights 
+
+ The earlier section of Chichen Itza displays many Classic Maya traits. The Temple of the Three Lintels, for example, has Chahk masks at each corner. Other structures include two small temples built on raised platforms, known as the Red House and the House of the Deer, and a pyramid known as the High Priest's Grave , named after the discovery of a tomb within it. There is also the 7th-century CE Red House with its bloodletting frieze, the Nunnery with its carvings of the rain god Chac, and the small temple known as the Iglesia. All are Classic period structures. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The Caracol, Chichen Itza 
+ Daniel Shwen (CC BY-SA) 
+ 
+ 
+ 
+
+ The Caracol 
+
+ The Caracol is one of the most impressive monuments at the site. It was constructed prior to 800 CE and was used as an astronomical observatory, especially of Venus , and perhaps was also a temple to Kukulcan in his guise as the god of the winds. A large flight of stairs on two levels leads to the circular tower structure which has windows not aligned with the steps giving the illusion the tower is turning. The interior vaulting may have been designed to represent a conch shell (an object associated with Kukulcan), and a spiral staircase gives access to the second floor. The vault is over 10 m high, the largest such Maya structure. The building as it is seen today was probably a result of remodelling to incorporate Toltec design features. 
+
+ Pyramid of Kukulcan 
+
+ Dominating Chichen Itza is the huge Pyramid of Kukulcan, also known as the Castillo (Castle), constructed before 1050 CE. The pyramid is 24 metres high, each side is 58-9 metres wide, and it has nine levels. On each side of the pyramid is a staircase which leads up to a single modest square structure. This summit building has two chambers and is decorated with jaguar relief panels and round shields. Each stairway climbing the pyramid has 91 steps, except the northern side which has 92, and so, adding all four together, one arrives at a significant 365. Seen from above, the cross created by the stairways imposed on top of the square pyramid base recalls the Maya sign for zero. At certain times of the year, for example on the autumnal equinox, triangular shadows from the different levels of the pyramid are cast onto the sides of the northern staircase, giving the illusion a gigantic snake is climbing the structure built in honour of the feathered-serpent god. The northern side also has large stone snakeheads to further remind the purpose of the building. Used for religious ceremonies, human sacrifices would also have been made on the top terrace. Inside the pyramid, another 9-level pyramid was built, this one with only a single staircase on the north side. Inside were a chacmool and a red jaguar throne inlaid with jade. This smaller pyramid was probably used for a royal burial , perhaps even of the great Toltec king Topiltzin Quetzalcoatl . 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Temple of the Warriors, Chichen Itza 
+ Wikipedia User: Pomakis (CC BY-SA) 
+ 
+ 
+ 
+
+ Temple of the Warriors 
+
+ Another huge structure at Chichen Itza is the Temple of the Warriors, a three-level pyramid with neighbouring colonnades on two sides creating a semi-enclosed court. It was built in the Early Post-Classic period, sometime between 800 and 1050 CE. The colonnade of carved warrior and female gift bearer columns in front of the pyramid would have once had a roof. The building at the top of the pyramid has a doorway framed with feathered-serpents and two chambers; one contained a chacmool and the other a throne. The structure shares many common features with the Toltec Pyramid B of Tula. Buried within the base of the temple is another, older structure known as the Temple of the Chacmool. The interior walls of the temple were decorated with wall paintings showing scenes of warriors with captives, a lake, and thatched houses, all with some attempt made at achieving perspective. Next to the Temple of the Warriors is a more ruined pyramid known as the Mercado which has a 36- column gallery in front of it, and a small ballcourt. 
+
+ 
+
+ Great Ballcourt 
+
+ The Great Ballcourt of Chichen Itza, measuring 146 m x 36 m, is the largest in Mesoamerica. It was constructed between 1050 and 1200 CE and is also unusual in that the sides of the court are vertical and not sloped as in most other courts. Temple platforms close off each end of the court. The lower parts of the walls and the ring on each wall are decorated with carvings of snakes. The dimensions of the court are so grand that it is difficult to envisage actual games being played here. The rings, for example, through which players had to direct the solid rubber ball, are placed at a height of 8 m. The relief carvings on the walls of the court remind us of the ritual function of ball games; for example, there is a gruesome scene of two seven-man teams facing each other and one team captain decapitating the losing captain of the opposition. It is a scene repeated on all six relief panels along the two benches of the ballcourt. 
+
+ Tzompantli 
+
+ Near the great ballcourt a large platform takes the form of a skull rack or tzompantli, and a second platform, the Platform of the Eagles, has relief carvings depicting jaguars and eagles eating human hearts. Both were built 1050-1200 CE, and they are further indicators that human sacrifice was a part of religious ceremonies at Chichen Itza. 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+ 
+ 
+ Did you like this definition? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ library_add library_add_check Subscribe to Topic 
+ Related Content 
+ Books 
+ Cite This Work 
+ License 
+ 
+ 
+ Editorial Review This human-authored article has been reviewed by our editorial team before publication to ensure accuracy, reliability and adherence to academic standards in accordance with our editorial policy . 
+ 
+ Remove Ads 
+ Advertisement 
+ 
+ 
+ 
+ 
+ 
+ Map 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .map_container.il {
+ border: none;
+ }
+ .map_container h3 {
+ text-align: center;
+ }
+ 
+ Bibliography 
+ 
+ 
+ Almere Read, K. Mesoamerican Mythology. Oxford University Press, 2002. 
+ 
+ 
+ Coe, M.D. Mexico. Thames &amp; Hudson, 2013. 
+ 
+ 
+ Kubler, G. The Art and Architecture of Ancient America, Third Edition. Yale University Press, 1984. 
+ 
+ 
+ Miller, M.E. The Art of Mesoamerica. Thames &amp; Hudson, 2012. 
+ 
+ 
+ Nichols, D.L. The Oxford Handbook of Mesoamerican Archaeology. Oxford University Press, 2012. 
+ 
+ 
+ Phillips, C. The Illustrated Encyclopedia of the Aztec &amp; Maya&amp; Central America - Including The Aztec.. Lorenz Books, 2007. 
+ 
+ 
+ 
+ World History Encyclopedia is an Amazon Associate and earns a commission on qualifying book purchases. 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $("ul.bibliography").sortList();
+ });
+ 
+ 
+ 
+ Subscribe to this author 
+ About the Author 
+ 
+ 
+ 
+ 
+ 
+ 
+ Mark Cartwright 
+ 
+ 
+ Mark is WHE’s Publishing Director and has an MA in Political Philosophy (University of York). He is a full-time researcher, writer, historian and editor. Special interests include art, architecture and discovering the ideas that all civilizations share. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Translations 
+ French Portuguese Spanish We want people all over the world to learn about history. Help us and translate this definition into another language! 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Content 
+ 
+ Filters: 
+ All &nbsp; 
+ Definitions 48 
+ Articles 24 
+ Images 19 
+ Videos 3 
+ Collections 4 
+ Teaching Materials 1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Kukulcan - The Feathered-Serpent God of Mesoamerica 
+ 
+ 
+ Kukulcan (pron. Koo-kool-kan) is the name of a feathered serpent... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Toltec Civilization 
+ 
+ 
+ The Toltec civilization flourished in ancient central Mexico between... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Maya Civilization 
+ 
+ 
+ The Maya are an indigenous people of Mexico and Central America... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Definition 
+ 
+ Tlahuizcalpantecuhtli 
+ 
+ 
+ Tlahuizcalpantecuhtli, 'Dawn Lord,' was a Mesoamerican god who... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Article 
+ 
+ The Mayan Pantheon: The Many Gods of the Maya 
+ 
+ 
+ The pantheon of the Maya is a vast collection of deities worshipped... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Article 
+ 
+ Visiting the Spirits of Chichen Itza 
+ 
+ 
+ Joshua J. Mark goes looking for adventure while visiting the Maya... 
+ 
+ 
+ 
+ 
+ 1 2 
+ 3 
+ 4 
+ 5 
+ 6 
+ 7 
+ 8 
+ 9 
+ 10 
+ Next &rsaquo; 
+ Last &raquo; 
+ 
+ 
+ 
+ 
+ 
+ 
+ var wrapper_selector_prefix = '#ci_related_wrapper ';
+ var pag = 1;
+ var cit = "0";
+ var cist = "";
+
+ function handle_related_pagination_click() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper .pagination a").off().one("click",function(e) {
+ e.preventDefault();
+ var newpage = $(this).attr("data-page");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=chichen+itza+chichen+itza+kukulcan+maya+architecture+maya+civilization+tlahuizcalpantecuhtli+toltec+civilization+unesco&caching=1&ci_id=1-11160&filter=%7B%22exclude_ci_ids%22%3A%221-11160%22%7D&cit=" + cit + "&lim=6&pag=" + newpage + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ if (document.getElementById('ci_related_type_list')) {
+ var eTop = $(wrapper_selector_prefix + '#ci_related_type_list').offset().top;
+ } else if (document.getElementById('ci_related_content_outer_wrapper')) {
+ var eTop = $(wrapper_selector_prefix + '#ci_related_content_outer_wrapper').offset().top;
+ }
+ if (eTop > 0) {
+ $(window).scrollTop(eTop);
+ }
+ updateBrowserURL(cit,newpage,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ }
+
+ function updateBrowserURL(cit,page,cist) {
+ let urlComponents = [];
+ let url = '';
+ if (cit) {
+ urlComponents.push('type:'+cit);
+ }
+ if (page) {
+ urlComponents.push('page:'+page);
+ }
+ if (cist) {
+ urlComponents.push('subtype:'+cist);
+ }
+ url = '#ci_related_filters=' + urlComponents.join('&');
+ window.location = url;
+ }
+
+ function applyBrowserURLFilters() {
+ if (window.location.hash) {
+ let filters = window.location.hash.match(/ci_related_filters=type:([0-9]+)&page:([0-9]+)(&subtype:([0-9]+))?/);
+ if (filters) {
+ let type = filters[1] ?? 0;
+ let page = filters[2] ?? 0;
+ let subtype = filters[4] ?? 0;
+ if (type || page || subtype) {
+ console.log('Applying filters!');
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=chichen+itza+chichen+itza+kukulcan+maya+architecture+maya+civilization+tlahuizcalpantecuhtli+toltec+civilization+unesco&caching=1&ci_id=1-11160&filter=%7B%22exclude_ci_ids%22%3A%221-11160%22%7D&cit=" + type + "&lim=6&pag=" + page + "&ci_subtype_ids=" + subtype,function() {
+ jsQueue(()=>{
+ // Change UI selection
+ $(wrapper_selector_prefix + ".ci_rel_type").removeClass("selected");
+ $(wrapper_selector_prefix + '.ci_type_'+type).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector").removeClass("selected");
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector[data-subtype-id=2]").addClass("selected");
+ });
+ jsQueue(()=>{
+ handle_related_pagination_click();
+ });
+ });
+ }
+ }
+ }
+ }
+
+ jsQueue(()=>{
+ applyBrowserURLFilters();
+ });
+
+ jsQueue(()=>{
+ handle_related_pagination_click();
+ $(wrapper_selector_prefix + ".ci_rel_type").click(function() {
+ cit = $(this).attr('data-ci-type-id');
+ $(wrapper_selector_prefix + "#ci_related_type_current_selection").html(null);
+ $(this).clone().appendTo("#ci_related_type_current_selection");
+ $(wrapper_selector_prefix + ".ci_rel_type").removeClass("selected");
+ $(this).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=chichen+itza+chichen+itza+kukulcan+maya+architecture+maya+civilization+tlahuizcalpantecuhtli+toltec+civilization+unesco&caching=1&ci_id=1-11160&filter=%7B%22exclude_ci_ids%22%3A%221-11160%22%7D&cit=" + cit + "&lim=6&pag=" + pag + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ updateBrowserURL(cit,pag,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ $(wrapper_selector_prefix + '.ci_subtype_selectors .outline_button.selector').click(function() {
+ cist = $(this).attr('data-subtype-id');
+ $(wrapper_selector_prefix + ".ci_subtype_selectors .outline_button.selector").removeClass("selected");
+ $(this).addClass("selected");
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,0.1,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").load("/ajax/ajax-search-new.php?q=chichen+itza+chichen+itza+kukulcan+maya+architecture+maya+civilization+tlahuizcalpantecuhtli+toltec+civilization+unesco&caching=1&ci_id=1-11160&filter=%7B%22exclude_ci_ids%22%3A%221-11160%22%7D&cit=" + cit + "&lim=6&pag=" + pag + "&ci_subtype_ids=" + cist,function() {
+ $(wrapper_selector_prefix + ".ci_related_content_wrapper").fadeTo(400,1);
+ updateBrowserURL(cit,pag,cist);
+ handle_related_pagination_click();
+ });
+ });
+ });
+ });
+ 
+ 
+ 
+ 
+ 
+ Free for the World, Supported by You 
+ 
+ World History Encyclopedia is a non-profit organization. Please support free history education for millions of learners worldwide for only $5 per month by becoming a member. Thank you!
+ 
+ 
+ World History Encyclopedia is a non-profit organization. Please support free history education for millions of learners worldwide for only $5 per month by becoming a member. Thank you!
+ 
+ Become a Member &nbsp;
+ Donate 
+ 
+ 
+ 
+ var membership_below_block_bg = '/template/images/membership-below-block-bg-princess.jpg';
+ pageReady.then(()=>{
+ if (AHE.ab == 'b') {
+ $('.membership_below_notice .member-button').attr('href',$('.membership_below_notice .member-button').attr('href').replace('below-content-a','below-content-b'));
+ $('.membership_below_notice .donate-button').attr('href',$('.membership_below_notice .donate-button').attr('href').replace('below_content_a','below_content_b'));
+ $('.membership_below_notice p.a').hide();
+ $('.membership_below_notice p.b').show();
+ // A/B Testing Code Below
+ // A/B Testing Code End
+ }
+ observedElementInView('.membership_below_notice',function() {
+ $('.membership_below_notice').attr("style","background-image: url('"+membership_below_block_bg+"');");
+ });
+ observedElementInView('.membership_below_notice',()=>{
+ ga4Event('membership-below-block-viewed','version-' + AHE.ab);
+ },0,true);
+ $('.membership_below_notice .member-button').click(function(e) {
+ e.preventDefault();
+ var targetUrl = this.href;
+ console.log("Link clicked: " + targetUrl);
+ window.setTimeout(function() {
+ console.log("Google Analytics timeout!");
+ top.window.location.href = targetUrl;
+ },2000);
+ ga4Event('membership-below-block-clicked','version-' + AHE.ab,targetUrl,()=>{
+ top.window.location.href = targetUrl;
+ });
+ });
+ $('.membership_below_notice .donate-button').click(function(e) {
+ e.preventDefault();
+ var targetUrl = this.href;
+ console.log("Link clicked: " + targetUrl);
+ window.setTimeout(function() {
+ console.log("Google Analytics timeout!");
+ top.window.location.href = targetUrl;
+ },2000);
+ ga4Event('membership-below-block-clicked','version-' + AHE.ab,targetUrl,()=>{
+ top.window.location.href = targetUrl;
+ });
+ });
+ $('.membership_below_notice .mem_monthly_price').html(getMembershipPriceMonthly());
+ });
+ 
+ 
+ .membership_below_notice p.b {
+ display: none;
+ }
+ @media (max-width: 768px) {
+ .membership-below-block-wrapper {
+ margin-left: -15px;
+ margin-right: -15px;
+ }
+ }
+ 
+ 	 
+ Add External Link 
+		 External Links 
+ 
+ 
+ 
+ 8 of the Most Awe-Inspiring Ancient Ruins of the World 
+ 
+ 
+ mymodernmet.com 
+ 		 
+	 
+ 
+ Cite This Work 
+ 
+ APA Style 
+ 
+ 
+ Cartwright, M. (2014, September 26). Chichen Itza. World History Encyclopedia . https://www.worldhistory.org/Chichen_Itza/ 
+ 
+ 
+ 
+ Chicago Style 
+ 
+ 
+ Cartwright, Mark. "Chichen Itza." World History Encyclopedia , September 26, 2014. https://www.worldhistory.org/Chichen_Itza/ . 
+ 
+ 
+ 
+ MLA Style 
+ 
+ 
+ Cartwright, Mark. "Chichen Itza." World History Encyclopedia , 26 Sep 2014, https://www.worldhistory.org/Chichen_Itza/ . 
+ 
+ 
+ 
+ 
+ License & Copyright 
+ 
+Submitted by Mark Cartwright , published on 26 September 2014. The copyright holder has published this content under the following license: Creative Commons Attribution-NonCommercial-ShareAlike . This license lets others remix, tweak, and build upon this content non-commercially, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included. Please note that content linked from this page may have different licensing terms. 
+ 
+ For commercial licensing enquiries, please contact our licensing agency Wright's Media. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+	 Timeline 
+ Add Event Visual Timeline 
+ 
+		 
+				 250&nbsp;CE - 950&nbsp;CE 
+				The Classic Maya Period which saw the height of the Maya Civilization in cities such as Chichen Itza , Palenque , Tikal , Copan and Uxmal .
+		 
+		 
+				 c. 750&nbsp;CE - c. 1200&nbsp;CE 
+				 Chichen Itza flourishes in Yucatan, Mexico.
+		 
+		 
+				 c. 800&nbsp;CE - c. 1000&nbsp;CE 
+				First monumental building phase at Chichen Itza .
+		 
+		 
+				 c. 1000&nbsp;CE - c. 1200&nbsp;CE 
+				Second monumental building phase at Chichen itza .
+		 
+		 
+				 c. 1200&nbsp;CE 
+				Mayapan replaces Chichen Itza as the regional capital.
+		 
+ 
+ 
+ 
+ 
+ 
+ Newsletter 
+ 
+ 
+ 
+ History delivered to you once a week: 
+ 
+ 
+ 
+ 
+ Are you a...? 
+ 
+ History Enthusiast 
+ Teacher 
+ Student 
+ Librarian 
+ Scholar 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ $('#mc_embed_signup input[name=tag-selector]').change(function() {
+ var tags = [$(this).val(),$('.default_tags').val()].join(',');
+ $('#mc_embed_signup input[name=tags]').val(tags);
+ console.log($('#mc_embed_signup input[name=tags]').val());
+ });
+ if (AHE.interestGroup) {
+ $('#mc_embed_signup input[name=tag-selector]').each(function() {
+ if ($(this).attr('data-slug') == AHE.interestGroup) {
+ $(this).prop('checked',true);
+ $(this).trigger('change');
+ }
+ });
+ }
+ });
+ 
+ 
+ 
+ &nbsp; 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Remove Ads 
+ 
+ 
+ World History Encyclopedia is a non-profit organization publishing free history content that has been carefully researched and reviewed.
+ If you liked this content, please consider donating at www.worldhistory.org/donate/ .
+ To remove this message from printouts, you can become a supporting member at www.worldhistory.org/membership/ .
+ Thank you for supporting our work!
+ 
+ 
+ 
+ 
+ 
+ 
+ Numerous educational institutions recommend us, including Oxford University .
+ We have been reviewed for educational use by Common Sense Education , Internet Scout (University of Wisconsin) , Merlot (California State University) , OER Commons , the School Library Journal and Teach Magazine .
+ Please note that some of these recommendations are listed under our former name, Ancient History Encyclopedia.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Our Mission 
+ Our mission is to engage people with cultural heritage and to improve history education worldwide.
+ 
+ 
+ Mobile App 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ About &bull; 
+ Contact &bull; 
+ Newsletter &bull; 
+ Feedback &bull; 
+ Blog &bull; 
+ Editorial Policy &bull; 
+ Privacy Policy &bull; 
+ Terms of Use &bull; 
+ Partners &bull; 
+ Supporters &bull; 
+ Sponsorship &bull; -->
+ Settings 
+ 
+ 
+ 
+ Facebook 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ World History Foundation is a 501(c)3 charity registered in the United States. 
+ World History Publishing is a non-profit organization registered in the United Kingdom. 
+ World History Foundation is a non-profit organization registered in Québec, Canada.
+ 
+ <!--
+ 
+ We care about our planet! We contribute a share of our revenue to remove carbon from the atmosphere.
+ 
+ -->
+ 
+ Some Rights Reserved (2009-2026) under Creative Commons Attribution-NonCommercial-ShareAlike license unless otherwise noted.
+ 
+ 
+ The World History Encyclopedia logo is a registered trademark .
+ 
+ 
+ 
+ 
+ 
+ Featured Partner 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jsQueue(()=>{
+ if (!getCookie('newsletter_subscriber')) {
+ !function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/c3168e59d8bfba7986977db46/104380b83e1f4901beac071f2.js");
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+ 
+ document.querySelectorAll('img, picture').forEach(function(imgItem) {
+ imgItem.addEventListener('error',function(e) {
+ AHE.imageErrors.push(this.src);
+ });
+ });
+ 
+ 
+{"@context":"https://schema.org","@graph":[{"@id":"https://www.worldhistory.org/image/3048/chichen-itza/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3048/chichen-itza/","caption":"The Castillo pyramid at the Maya (and possibly later Toltec) centre of Chichen Itza, Yucatan, Mexico. The pyramid was a temple built in honour of the Maya feathered-serpent god Kukulkan.","contentUrl":"https://www.worldhistory.org/uploads/images/3048.jpg","copyrightNotice":"Dennis Jarvis - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Person","name":"Dennis Jarvis"},"creditText":"Dennis Jarvis / Flickr","dateModified":"2026-07-27T08:24:22+0000","datePublished":"2014-09-18T11:10:34+0000","encodingFormat":"image/jpeg","headline":"Chichen Itza","height":2848,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"https://www.flickr.com/photos/archer10/4654577066/sizes/l/in/photolist-86iVAJ-84cE9E-852YZL-86fuWt-85eCXM-862EZW-84G57x-85BU7D-84YXoi-85QDM4-84imRC-8626oL-86iMEC-85v7Gv-85GpyT-84rtk3-85oJnn-86uXMD-85Ya7n-85QpaF-85XTDn-85Fp8o-84hXFq-84eSdM-84K81U-84FYPR-85CdA6-862FGu-85FmNw-84orDT-862tdj-85UmRJ-85DmYT-85jQHL-84NMLJ-84shXP-85QCT6-85hESU-85UkSW-84fj9i-85Qooa-85LkKT-84rrUf-84V4mb-84V62S-85TMLE-85Foc1-85FkYC-85GsJ7-85DkNt-85DjLD/"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Chichen_Itza/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3048/chichen-itza/","width":4288},{"@id":"https://www.worldhistory.org/image/3068/map-of-chichen-itza/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3068/map-of-chichen-itza/","caption":"A map of the principal monuments of the Maya-Toltec city Chichen Itza, Yucatan, Mexico, c. 750-1200 CE.","contentUrl":"https://www.worldhistory.org/uploads/images/3068.png","copyrightNotice":"Holger Behr - Public Domain - This item is in the public domain, and can be used, copied, and modified without any restrictions.","creator":{"@type":"Person","name":"Holger Behr"},"creditText":"Holger Behr / World History Encyclopedia","dateModified":"2026-07-27T08:24:22+0000","datePublished":"2014-09-24T07:40:41+0000","encodingFormat":"image/png","headline":"Map of Chichen Itza","height":520,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"http://commons.wikimedia.org/wiki/Category:Maps_of_Chich%C3%A9n_Itz%C3%A1#mediaviewer/File:Karta_ChichenItza.PNG"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Chichen_Itza/#webpage","license":"http://en.wikipedia.org/wiki/Public_domain","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3068/map-of-chichen-itza/","width":555},{"@id":"https://www.worldhistory.org/image/3071/the-caracol-chichen-itza/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3071/the-caracol-chichen-itza/","caption":"The Caracol or Observatory of Chichen Itza, Mexico. Constructed prior to 800 CE, this Maya building was used as an astronomical observatory, especially of Venus.","contentUrl":"https://www.worldhistory.org/uploads/images/3071.jpg","copyrightNotice":"Daniel Shwen - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Person","name":"Daniel Shwen"},"creditText":"Daniel Shwen / World History Encyclopedia","dateModified":"2026-07-27T08:24:22+0000","datePublished":"2014-09-24T09:31:05+0000","encodingFormat":"image/jpeg","headline":"The Caracol, Chichen Itza","height":423,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"http://en.wikipedia.org/wiki/Chichen_Itza#mediaviewer/File:Chichen_Itza_4.jpg"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Chichen_Itza/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3071/the-caracol-chichen-itza/","width":1024},{"@id":"https://www.worldhistory.org/image/3069/temple-of-the-warriors-chichen-itza/#imageobject","@type":"ImageObject","acquireLicensePage":"https://www.worldhistory.org/image/3069/temple-of-the-warriors-chichen-itza/","caption":"The Temple of the Warriors at the Maya-Toltec city of Chichen Itza, Mexico. Built between 800 and 1050 CE, the three-level pyramid is so called because of the colonnade of carved warrior and gift-bearer columns on its two sides.","contentUrl":"https://www.worldhistory.org/uploads/images/3069.jpg","copyrightNotice":"Wikipedia User: Pomakis - CC BY-SA - This license lets others remix, tweak, and build upon a work even for commercial reasons, as long as they credit the author and license their new creations under the identical terms. When republishing on the web a hyperlink back to the original content source URL must be included.","creator":{"@type":"Person","name":"Wikipedia User: Pomakis"},"creditText":"Wikipedia User: Pomakis / World History Encyclopedia","dateModified":"2026-07-27T08:24:22+0000","datePublished":"2014-09-24T07:51:46+0000","encodingFormat":"image/jpeg","headline":"Temple of the Warriors, Chichen Itza","height":535,"isAccessibleForFree":true,"isBasedOn":{"@type":"CreativeWork","url":"http://en.wikipedia.org/wiki/Chichen_Itza#mediaviewer/File:Templo_de_los_Guerreros.jpg"},"isFamilyFriendly":true,"isPartOf":"https://www.worldhistory.org/Chichen_Itza/#webpage","license":"https://creativecommons.org/licenses/by-sa/4.0","publisher":"https://www.worldhistory.org#organization","representativeOfPage":false,"url":"https://www.worldhistory.org/image/3069/temple-of-the-warriors-chichen-itza/","width":800}]}
+ 
+ 
+ 
+ !function(){"use strict";function e(e){const t=e.match(/((?=([a-z0-9._!#$%+^&*()[\] -]+))\2@[a-z0-9._-]+\.[a-z0-9._-]+)/gi);return t?t[0]:""}function t(t){return e(a(t.toLowerCase()))}function a(e){return e.replace(/\s/g,"")}async function n(e){const t={sha256Hash:"",sha1Hash:""};if(!("msCrypto"in window)&&"https:"===location.protocol&&"crypto"in window&&"TextEncoder"in window){const a=(new TextEncoder).encode(e),[n,c]=await Promise.all([s("SHA-256",a),s("SHA-1",a)]);t.sha256Hash=n,t.sha1Hash=c}return t}async function s(e,t){const a=await crypto.subtle.digest(e,t);return Array.from(new Uint8Array(a)).map(e=>("00"+e.toString(16)).slice(-2)).join("")}function c(e){let t=!0;return Object.keys(e).forEach(a=>{0===e[a].length&&(t=!1)}),t}function i(e,t,a){e.splice(t,1);const n="?"+e.join("&")+a.hash;history.replaceState(null,"",n)}var o={checkEmail:e,validateEmail:t,trimInput:a,hashEmail:n,hasHashes:c,removeEmailAndReplaceHistory:i,detectEmails:async function(){const e=new URL(window.location.href),a=Array.from(e.searchParams.entries()).map(e=>`${e[0]}=${e[1]}`);let s,o;const r=["adt_eih","sh_kit"];if(a.forEach((e,t)=>{const a=decodeURIComponent(e),[n,c]=a.split("=");if("adt_ei"===n&&(s={value:c,index:t,emsrc:"url"}),r.includes(n)){o={value:c,index:t,emsrc:"sh_kit"===n?"urlhck":"urlh"}}}),s)t(s.value)&&n(s.value).then(e=>{if(c(e)){const t={value:e,created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(t)),localStorage.setItem("adt_emsrc",s.emsrc)}});else if(o){const e={value:{sha256Hash:o.value,sha1Hash:""},created:Date.now()};localStorage.setItem("adt_ei",JSON.stringify(e)),localStorage.setItem("adt_emsrc",o.emsrc)}s&&i(a,s.index,e),o&&i(a,o.index,e)},cb:"adthrive"};const{detectEmails:r,cb:l}=o;r()}();
+ 
+ 
+ 
+ 
+ pageReady.then(()=>{
+ window.adthrive = window.adthrive || {};
+ window.adthrive.cmd = window.adthrive.cmd || [];
+ if (AHE.idHashSha256 && AHE.domain) {
+ window.adthrive.cmd.push(function () {
+ let idHash = AHE.idHashSha256;
+ if (AHE.idHashSha256Clean) {
+ idHash = AHE.idHashSha256Clean;
+ }
+ window.adthrive.identityApi({
+ source: AHE.domain,
+ sha256: idHash
+ }, ({ success, data }) => {
+ if (success) {
+ // Identity API success!
+ console.log(`Raptive Identity API success: ${data.message}`)
+ } else {
+ // Identity API error, check message
+ console.error(`Error calling Raptive identity API: ${data.message}`)
+ }
+ })
+ });
+ }
+ });
+ 
+ 
+ 
+ const localisedStrings = {"ciSavedMessageHeadline":"Saved to Your Library","ciSavedMessageBody":"You can now find this content on the My Library page in your account.","authorSubscribedMessageHeadline":"Subscribed to Author","authorSubscribedMessageBody":"You will now receive email notifications when new content is published by this author. You can manage your subscriptions on the Email Notifications page in your account.","topicSubscribedMessageHeadline":"Subscribed to Topic","topicSubscribedMessageBody":"You will now receive email notifications when new content is published on this topic. You can manage your subscriptions on the Email Notifications page in your account.","errorHeadline":"Error","errorMessageBody":"Unfortunately we ran into an error."}
+; 
+ 
+ 
