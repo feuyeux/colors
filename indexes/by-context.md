@@ -19,7 +19,7 @@
 - [古代美索不达米亚天青石的宗教与王权价值](../records/places/REC-000014.md)（`REC-000014`；调研中）
 - [古典印度梵语 varṇa：颜色与社会分类的语义交叠](../records/places/REC-000015.md)（`REC-000015`；已整理）
 - [古埃及法老时期颜色的宗教与政治象征](../records/places/REC-000002.md)（`REC-000002`；调研中）
-- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；调研中）
+- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
 - [朝鲜五方色（오방색）体系中的颜色认知](../records/places/REC-000018.md)（`REC-000018`；调研中）
 - [玛雅蓝（Maya Blue）与祭祀语境的关联](../records/peoples/REC-000013.md)（`REC-000013`；调研中）
 
@@ -30,19 +30,19 @@
 - [中国先秦至汉代五色体系中的颜色认知](../records/places/REC-000001.md)（`REC-000001`；已整理）
 - [古代美索不达米亚天青石的宗教与王权价值](../records/places/REC-000014.md)（`REC-000014`；调研中）
 - [古埃及法老时期颜色的宗教与政治象征](../records/places/REC-000002.md)（`REC-000002`；调研中）
-- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；调研中）
+- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；已整理）
 - [唐宋官服品色制中颜色等级的演化](../records/evolution/REC-000017.md)（`REC-000017`；已整理）
-- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；调研中）
+- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
 - [日本律令位阶色与平安襲色目中的颜色认知](../records/places/REC-000006.md)（`REC-000006`；调研中）
 
 ## 服饰
 
 - [中世纪至近代早期西欧黑色社会评价的演化](../records/evolution/REC-000009.md)（`REC-000009`；调研中）
 - [中国先秦至汉代五色体系中的颜色认知](../records/places/REC-000001.md)（`REC-000001`；已整理）
-- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；调研中）
+- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；已整理）
 - [唐宋官服品色制中颜色等级的演化](../records/evolution/REC-000017.md)（`REC-000017`；已整理）
 - [安第斯胭脂虫红纺织材料](../records/peoples/REC-000016.md)（`REC-000016`；已整理）
-- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；调研中）
+- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
 - [日本律令位阶色与平安襲色目中的颜色认知](../records/places/REC-000006.md)（`REC-000006`；调研中）
 - [朝鲜五方色（오방색）体系中的颜色认知](../records/places/REC-000018.md)（`REC-000018`；调研中）
 - [约鲁巴人靛蓝染织（àdìrẹ）中的颜色文化线索](../records/peoples/REC-000008.md)（`REC-000008`；调研中）

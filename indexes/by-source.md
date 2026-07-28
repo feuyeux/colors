@@ -34,13 +34,6 @@ Michel Pastoureau；验证状态：待核验。
 
 - [中世纪至近代早期西欧黑色社会评价的演化](../records/evolution/REC-000009.md)（`REC-000009`；调研中）
 
-## Blue: The History of a Color (`SRC-000004`)
-
-Michel Pastoureau；验证状态：待核验。
-
-- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；调研中）
-- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；调研中）
-
 ## Blue: The History of a Color (`SRC-000005`)
 
 Michel Pastoureau；验证状态：待核验。
@@ -58,6 +51,12 @@ Elena Phipps；验证状态：已整理。
 Mark Bradley；验证状态：待核验。
 
 - [古希腊荷马史诗颜色词的语义特征争论](../records/places/REC-000007.md)（`REC-000007`；调研中）
+
+## Constantine VII（World History Encyclopedia 条目） (`SRC-000021`)
+
+Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
+
+- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
 
 ## Symbol and Magic in Egyptian Art (`SRC-000002`)
 
@@ -77,6 +76,13 @@ Diana Magaloni Kerpel；验证状态：待核验。
 Adolf Kaegi（译）；验证状态：已整理。
 
 - [古典印度梵语 varṇa：颜色与社会分类的语义交叠](../records/places/REC-000015.md)（`REC-000015`；已整理）
+
+## Tyrian Purple（World History Encyclopedia 条目） (`SRC-000020`)
+
+Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
+
+- [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；已整理）
+- [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
 
 ## Ὀδύσσεια（Odyssey）与 Ἰλιάς（Iliad）希腊语原文 (`SRC-000019`)
 
