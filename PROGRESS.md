@@ -32,7 +32,7 @@
 || 分歧登记 DSP | 2 |
 || 核验笔记 | 23 |
 
-**读者报告交付**：v1 总览报告（6 对象）、v2 总览报告（14 对象）、对象短报告集（19 条记录 / 17 对象）、方法与证据附录、东亚区域专题、南亚区域专题、伊斯兰区域专题、前伊斯兰波斯区域专题、安第斯区域专题均已交付。详细交付清单与版本说明见 [reports/README.md](reports/README.md)；交付规格见 [report-deliverables.md](planning/report-deliverables.md)。
+**读者报告交付**：v1 总览报告（6 对象）、v2 总览报告（14 对象）、对象短报告集（19 条记录 / 17 对象）、方法与证据附录、9 篇区域专题（东亚 / 南亚 / 伊斯兰 / 前伊斯兰波斯 / 安第斯 / 地中海与近东 / 美洲 / 非洲 / 欧洲）均已交付。详细交付清单与版本说明见 [reports/README.md](reports/README.md)；交付规格见 [report-deliverables.md](planning/report-deliverables.md)。
 
 覆盖的文明或地域按大区如下：
 
