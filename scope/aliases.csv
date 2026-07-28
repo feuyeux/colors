@@ -1,0 +1,4 @@
+alias_id,object_id,name,language,script,name_type,valid_period,usage_context,source_ids,is_current_self_name
+ALIAS-000001,OBJ-000001,华夏,汉语,汉字,自称,先秦至汉代,先秦文献中对中原文化共同体的自称，常与中国并用；本资料库以此为历史语境标注，不作为当前主要称谓,,false
+ALIAS-000002,OBJ-000002,Kemet,古埃及语,古埃及语（学界转写）,自称,法老时期,古埃及人对本土的自称，意为黑地，指尼罗河泛滥后的黑色沃土，是本记录颜色象征分析的重要背景,SRC-000002,false
+ALIAS-000003,OBJ-000007,Yorùbá,约鲁巴语,拉丁字母（约鲁巴正字法）,自称,近现代至今,约鲁巴人对自身族群的自称，本资料库以此为当前主要称谓,,true
