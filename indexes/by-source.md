@@ -22,6 +22,12 @@ Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 
 - [阿兹特克（墨西加）抄本中的颜料与用色](../records/peoples/REC-000019.md)（`REC-000019`；已整理）
 
+## Basic Color Terms from Chinese: Semantic Analysis, Comparison with Hungarian, Effects from SLA (`SRC-000041`)
+
+Xie, Jing；验证状态：已整理。
+
+- [匈牙利语 piros/vörös 红色基本颜色词地位争议](../records/peoples/REC-000027.md)（`REC-000027`；已整理）
+
 ## Black (`SRC-000030`)
 
 Wikipedia contributors；验证状态：已整理。
@@ -34,17 +40,41 @@ Elena Phipps；验证状态：已整理。
 
 - [安第斯胭脂虫红纺织材料](../records/peoples/REC-000016.md)（`REC-000016`；已整理）
 
+## Color categories: Evidence for the cultural relativity hypothesis (`SRC-000039`)
+
+Roberson, D.; Davidoff, J.; Davies, I.R.L.; Shapiro, L.R.；验证状态：已整理。
+
+- [希姆巴语（Himba）颜色范畴与跨文化颜色认知实验](../records/peoples/REC-000025.md)（`REC-000025`；已整理）
+
 ## Color in Ancient Egypt（World History Encyclopedia 条目） (`SRC-000023`)
 
 Joshua J. Mark（World History Encyclopedia）；验证状态：已整理。
 
 - [古埃及法老时期颜色的宗教与政治象征](../records/places/REC-000002.md)（`REC-000002`；已整理）
 
+## Colour terms in Turkish, Estonian and Russian: How many basic blue terms are there? (`SRC-000040`)
+
+Rätsep, Kaidi；验证状态：已整理。
+
+- [土耳其语 mavi/lacivert 蓝色语义关系争议](../records/peoples/REC-000026.md)（`REC-000026`；已整理）
+
 ## Constantine VII（World History Encyclopedia 条目） (`SRC-000021`)
 
 Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 
 - [拜占庭帝王紫的宗教与政治象征](../records/places/REC-000010.md)（`REC-000010`；已整理）
+
+## Dual naming as a mechanism to recognize multiple identities; Casablanca or Ad-Dār al-Bayḍā (`SRC-000043`)
+
+Alaslimi, A.; Gercsák, G.；验证状态：已整理。
+
+- [卡萨布兰卡（الدار البيضاء）"白房子"地名词源链](../records/places/REC-000029.md)（`REC-000029`；已整理）
+
+## Eirik the Red's Saga（Eiríks saga rauða 英译本） (`SRC-000045`)
+
+Eiríkr rauði 相关萨迦传统；John Sephton（英译）；验证状态：已整理。
+
+- [格陵兰（Greenland / Grœnland）"绿地"命名动机](../records/places/REC-000031.md)（`REC-000031`；已整理）
 
 ## Maya Religion（World History Encyclopedia 条目） (`SRC-000027`)
 
@@ -69,6 +99,24 @@ Pliny the Elder（老普林尼，公元 23/24-79 年）；英译者 John Bostock
 Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 
 - [日本律令位阶色与平安襲色目中的颜色认知](../records/places/REC-000006.md)（`REC-000006`；已整理）
+
+## Russian blues reveal effects of language on color discrimination (`SRC-000038`)
+
+Winawer, J.; Witthoft, N.; Frank, M.C.; Wu, L.; Wade, A.R.; Boroditsky, L.；验证状态：已整理。
+
+- [俄语 синий/голубой 蓝色义务性范畴分裂](../records/peoples/REC-000024.md)（`REC-000024`；已整理）
+
+## The Historical Development of Basic Color Terms in Old Norse-Icelandic (`SRC-000042`)
+
+Crawford, Jackson；验证状态：已整理。
+
+- [古诺尔斯语基本颜色词系统与 blár 译法争议](../records/peoples/REC-000028.md)（`REC-000028`；已整理）
+
+## The Origin of Certain Place Names in the United States (Second Edition) (`SRC-000044`)
+
+Gannett, Henry (U.S. Geological Survey)；验证状态：已整理。
+
+- [科罗拉多（Colorado）"绯红/血红"地名词源](../records/places/REC-000030.md)（`REC-000030`；已整理）
 
 ## The Rig Veda (`SRC-000015`)
 

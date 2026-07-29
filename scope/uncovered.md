@@ -68,6 +68,17 @@
 4. **本节为第三批低置信登记**——第三批的可立项部分（如本批可立项的对象）已在 M1/M2 阶段推进并通过 0 错 0 警质量门禁；第三批不立项部分以此表登记其阻塞原因与后续行动。
 5. archive.org/KCI 及其他受限全文渠道按季度来源可达性复测执行；达到全文、精确定位和逐条核验三项条件前，不得升级来源状态。
 
+## 第四批：语言类型学与地名词源扩展（2026-07-29）未立项候选登记
+
+按用户反馈扩展"颜色词的语言类型学"与"颜色如何变成地名"两条研究轴线（对应新增 OBJ-000021—000028、REC-000024—000031）。以下候选经过至少三种检索角度核实后仍未能找到满足"已整理"标准（全文可达、可逐页/逐段核对）的来源，如实登记阻塞原因，不以传闻或摘要代替逐页证据。
+
+| 候选对象 | 候选类型 | 阻塞原因 | 已尝试的检索角度 | 后续行动 |
+|---|---|---|---|---|
+| 日语"青"历史性分裂（古代兼蓝绿→现代青/绿分离） | 语言类型学 | 唯一命中的专题论文 Huisman, van Hout & Majid (2021) *Stability and change in the colour lexicon of the Japonic languages* 在 Radboud University 机构知识库（repository.ubn.ru.nl）被标注"Full Text unavailable due to embargo... until further notice"；OpenAlex 元数据误标 is_oa=true，实测确认为闭锁全文 | (1) OpenAlex 直接检索并核实 best_oa_location；(2) core.ac.uk 镶合全文检索（命中5个镜像链接，均返回 404 BlobNotFound 或 Cloudflare 301 拦截）；(3) 改换关键词搜索"Japanese ao blue green grue"等未命中其他可替代开放全文 | 待该论文全文解除禁运或找到其他开放全文渠道后再核验；也可另寻聚焦"青"历史演变的其他可达学术来源 |
+| 黑山 Montenegro / Crna Gora（"黑山"）地名词源 | 地名词源 | 未命中任何直接讨论该地名词源学考证的可达学术来源；相近命中（如"On the Names of States"论文）经下载核实全文不含 Montenegro 相关段落 | (1) OpenAlex 关键词检索"Montenegro Crna Gora toponym name origin"等多种表述；(2) 下载并全文核实候选论文（Cambridge Core 开放 PDF）确认不含相关内容；(3) core.ac.uk 全文检索"Montenegro toponymy"未命中相关学术源；(4) dbpedia.org 数据端点仅提供 infobox 结构化数据，不含词源叙述性内容，且该数据本质衍生自 Wikipedia，不满足本资料库对权威来源的要求 | 待找到专门讨论巴尔干地名学或南斯拉夫语言学的可达开放来源后再核验 |
+| 格陵兰命名动机的学术地名学讨论（现代考证是否支持萨迦"招募移民"说） | 地名词源（补充） | 萨迦一手文本本身可达并已建档为 REC-000031，但讨论该说法历史真实性的现代地名学二手学术来源未能找到可达全文 | (1) OpenAlex 多种关键词组合（"Greenland naming Erik the Red historicity"“saga narrative motif naming land good name”等）；(2) core.ac.uk 检索；(3) World History Encyclopedia 条目查找（/Greenland/、/Erik_the_Red/ 等路径均未命中相关段落或返回403） | 待找到可达的地名学或维京研究专题论文后补充或并列存证 |
+| 象牙海岸 Côte d'Ivoire | 地名词源（范畴排除） | 经重新评估，该地名源自殖民时期法国商人对当地象牙贸易物产的命名（"象牙的海岸"），是**物产地名**而非**颜色词地名**；与卡萨布兰卡（颜色词直译）、科罗拉多（颜色形容词转指地物）、格陵兰（颜色词构成地名核心）的生成逻辑不同类，不适合并入本轴线 | 范畴审查（非可达性检索问题） | 明确排除，不再纳入本轴线候选；如需收录，应归入"物产/贸易地名"这一不同的研究范畴 |
+
 ## 维护说明
 
 1. 已分配 ID 的对象仍在 `objects.csv` 记录具体 `research_gaps`；本页记录跨对象或尚不能可靠分配 ID 的缺口。
