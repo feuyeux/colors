@@ -48,3 +48,30 @@
 ## 四、复测方法
 
 环境或网络策略变化后，重跑 Pod 内：`curl -sS -m 15 -I <url>` 逐一复测本表第一节域名；`archive.org`、`KCI` 恢复可达后，再逐来源取全文页码并按统一核验规则升级。
+
+## 五、环境差异：CLI macOS 实测补充（2026-07-28）
+
+本节记录本机 CLI macOS 环境的实测结果，与第 1 节 Pod 环境实测存在差异。
+
+| 域名 | 原报告（Pod 环境） | CLI macOS 实测 | 对核验工作的含义 |
+|---|---|---|---|
+| `ctext.org` | ✅ HTTP 200 | ✅ HTTP 200 | 两环境一致 |
+| `worldhistory.org` | （未列） | ✅ HTTP 200 | 仅 CLI macOS 实测 |
+| `perseus.tufts.edu` | ✅ 301 | ✅ 301 | 两环境一致 |
+| `api.quran.com` | ✅ HTTP 200 | ✅ HTTP 200 | 两环境一致 |
+| `www.avesta.org` | ✅ HTTP 200 | ✅ HTTP 200 | 两环境一致 |
+| **`archive.org`** | ❌ 超时/HTTP 000 | ⚠️ HTTP 200（目录页）；馆藏受控借阅书显示"No suitable files to display" | CLI macOS 目录可达但受控借阅书仍不可借；本机 fetch 直连 raw github 建议 |
+| **`KCI`** | ❌ 反爬阻断页 | ⚠️ HTTP 200（落地页）；urlInfo 为空（PDF 不可得） | CLI macOS 落地页可达但 PDF 仍受限；可见 [v2-source-replacement-survey.md](./v2-source-replacement-survey.md) §一 |
+| `en.wikipedia.org` | ❌ 被封 | ✅ HTTP 200 | 仅 CLI macOS 实测；SRC-000009/028/029/030 已在 CLI macOS 下经 web_extract 取得正文 |
+| **`zh.wikisource.org`** | ❌ HTTP 000 | ⚠️ HTTP 200（页面 + 正文） | CLI macOS 实测可达；SRC-000033/034 已在本机 web_extract 下取得正文；笔记 reliability_notes 须明示核验环境差异 |
+| `openlibrary.org` / `googleapis.com/books` | ❌ HTTP 000 | （未测） | 同 Pod |
+| `babel.hathitrust.org` / `zh.wikisource.org`（原报告） | ❌ HTTP 000 | （与 wikisource 实测差异已说明） | 见上 |
+
+**关键结论**：
+
+1. **archive.org 的受控借阅书在两环境下均不可借**——目录页可达不等于全文可取。
+2. **KCI 落地页在 CLI macOS 下可访问但 PDF 仍不可得**——书目与摘要级元数据可获取。
+3. **zh.wikisource.org 与 en.wikipedia.org 在 CLI macOS 下可达，在 Pod 环境下不可达**——这是**两环境的真实差异**，不是数据本身错。
+4. 凡使用 SRC-000033/034/028/029/030 等依赖此差异的来源时，**笔记 reliability_notes 必须明示"该核验在 CLI macOS 环境（web_extract）下取得正文"**；Pod 环境复核需另行实测或换用其他渠道。
+
+详见 [v2-source-replacement-survey.md](./v2-source-replacement-survey.md) §一（已记录 en.wikipedia.org 在本机可达的早期差异）。

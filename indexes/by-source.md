@@ -134,7 +134,7 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 
 ## 《清史稿》卷 103-106《舆服志》 (`SRC-000034`)
 
-赵尔巽等（《清史稿》撰者）；验证状态：已整理。
+赵尔巽等（《清史稿》撰者）；验证状态：待核验。
 
 - [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理）
 
@@ -144,3 +144,4 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 
 - [中国五色体系从先秦到汉代的演化](../records/evolution/REC-000003.md)（`REC-000003`；已整理）
 - [中国先秦至汉代五色体系中的颜色认知](../records/places/REC-000001.md)（`REC-000001`；已整理）
+- [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理）
