@@ -82,6 +82,12 @@ Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
 
 - [中世纪西欧蓝色的宗教与纹章地位上升](../records/places/REC-000005.md)（`REC-000005`；已整理）
 
+## Torah（摩西五经）与 Nevi'im（先知书）的希伯来语+英语对照本（在线版本） (`SRC-000036`)
+
+Mechon Mamre（以色列圣经文本数字工程）；验证状态：已整理。
+
+- [古代以色列会幕与身份标识中的三色传统（tekhelet/argaman/tola'at shani）](../records/peoples/REC-000022.md)（`REC-000022`；已整理）
+
 ## Tyrian Purple（World History Encyclopedia 条目） (`SRC-000020`)
 
 Mark Cartwright（World History Encyclopedia）；验证状态：已整理。

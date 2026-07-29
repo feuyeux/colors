@@ -57,6 +57,14 @@
 - [玛雅蓝（Maya Blue）与祭祀语境的关联](../records/peoples/REC-000013.md)（`REC-000013`；已整理）
 - [阿兹特克（墨西加）抄本中的颜料与用色](../records/peoples/REC-000019.md)（`REC-000019`；已整理）
 
+## 宗教仪式（会幕建造与祭礼）
+
+- [古代以色列会幕与身份标识中的三色传统（tekhelet/argaman/tola'at shani）](../records/peoples/REC-000022.md)（`REC-000022`；已整理）
+
+## 日常生活（tzitzit 蓝线作为身份标识）
+
+- [古代以色列会幕与身份标识中的三色传统（tekhelet/argaman/tola'at shani）](../records/peoples/REC-000022.md)（`REC-000022`；已整理）
+
 ## 日常生活（颜料市场与造假）
 
 - [古罗马的矿物颜料与色名层级（Pliny 卷 33-35）](../records/places/REC-000021.md)（`REC-000021`；已整理）

@@ -8,6 +8,10 @@
 
 - [古埃及法老时期颜色的宗教与政治象征](../records/places/REC-000002.md)（`REC-000002`；已整理；当地颜色概念）
 
+## tekhelet/argaman/tola'at shani 三色
+
+- [古代以色列会幕与身份标识中的三色传统（tekhelet/argaman/tola'at shani）](../records/peoples/REC-000022.md)（`REC-000022`；已整理；当地颜色概念）
+
 ## tlapalli（颜色与颜料）
 
 - [阿兹特克（墨西加）抄本中的颜料与用色](../records/peoples/REC-000019.md)（`REC-000019`；已整理；当地颜色概念）
