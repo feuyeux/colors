@@ -6,6 +6,8 @@
 > - *«Un pálido terror los invadió» (τοὺς δὲ χλωρὸν δέος ᾕρει) — Homero, la Ilíada*
 > - *«Debo comprar el ultramar más caro para el manto de la Virgen en el cuadro de Rafael, más caro que el oro, y habrá que esperar a que lleguen los barcos de tierras lejanas.» — cláusula que se repite una y otra vez en los contratos de pintura del Renacimiento*
 
+![](guide.png)
+
 ## Prefacio: ¿por qué Homero llamó al mar «color de vino»?
 
 Una noche del siglo VIII a. C., un bardo ciego cantó la deriva de Odiseo. Una y otra vez usó una sola palabra para el mar que se tragó al héroe: *oînops*, «el mar color de vino». Durante tres mil años, innumerables lectores se han detenido aquí, perplejos: el Mediterráneo es azul profundo, o verde esmeralda, o gris... pero nunca color de vino. ¿Acaso Homero era ciego a los colores?

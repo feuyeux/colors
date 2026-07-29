@@ -6,6 +6,8 @@
 > - *"Un terrore verdastro li assalì" (τοὺς δὲ χλωρὸν δέος ᾕρει) — Omero, Iliade*
 > - *"Devo comprare il più costoso blu oltremare per la veste della Vergine nel dipinto di Raffaello, più caro dell'oro, e bisognerà attendere che le navi arrivino da lontano." — clausola che ricorre più volte nei contratti di pittura rinascimentali*
 
+![](guide.png)
+
 ## Prefazione: perché Omero chiamava il mare "colore del vino"?
 
 Una notte dell'VIII secolo a.C., un cantore cieco intonò il canto delle peregrinazioni di Odisseo. Ripeteva insistentemente una parola per descrivere il mare che aveva inghiottito l'eroe — *oînops*, "il mare colore del vino" (wine-dark sea). Da tremila anni, innumerevoli lettori si sono fermati qui, perplessi: il Mediterraneo è blu profondo, o verde smeraldo, o grigio — mai color vino. Omero era forse daltonico?

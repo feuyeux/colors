@@ -6,6 +6,8 @@
 > - *"Pale terror seized them" (τοὺς δὲ χλωρὸν δέος ᾕρει) — Homer, the Iliad*
 > - *"I must buy the most expensive ultramarine for the Virgin's robe in Raphael's painting, dearer than gold, and it will have to wait for the ships to arrive from afar." — a clause that recurs again and again in Renaissance painting contracts*
 
+![](guide.png)
+
 ## Preface: Why Did Homer Call the Sea "Wine-Dark"?
 
 One night in the eighth century BCE, a blind bard sang of Odysseus adrift. Again and again he used a single word for the sea that swallowed the hero — *oînops*, "the wine-dark sea." For three thousand years, countless readers have paused here, baffled: the Mediterranean is deep blue, or emerald green, or grey — but never wine-red. Was Homer colorblind?

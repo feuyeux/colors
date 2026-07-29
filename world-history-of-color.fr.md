@@ -6,6 +6,8 @@
 > - *« Une terreur blême les saisit » (τοὺς δὲ χλωρὸν δέος ᾕρει) — Homère, l'Iliade*
 > - *« Je dois acheter le plus cher outremer pour la robe de la Vierge dans le tableau de Raphaël, plus cher que l'or, et il faudra attendre l'arrivée des navires venus de loin. » — clause qui revient sans cesse dans les contrats de peinture de la Renaissance*
 
+![](guide.png)
+
 ## Préface : pourquoi Homère appelait-il la mer « couleur de vin » ?
 
 Une nuit du VIIIe siècle avant notre ère, un aède aveugle chantait la dérive d'Ulysse. Il revenait sans cesse à un seul mot pour désigner la mer qui engloutissait le héros — *oînops*, « la mer couleur de vin ». Depuis trois mille ans, d'innombrables lecteurs s'arrêtent ici, perplexes : la Méditerranée est bleu profond, ou vert émeraude, ou grise — jamais rouge vin. Homère était-il aveugle aux couleurs ?
