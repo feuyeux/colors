@@ -151,3 +151,9 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 - [中国五色体系从先秦到汉代的演化](../records/evolution/REC-000003.md)（`REC-000003`；已整理）
 - [中国先秦至汉代五色体系中的颜色认知](../records/places/REC-000001.md)（`REC-000001`；已整理）
 - [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理）
+
+## 《诗经》与《楚辞》原文（在线版本） (`SRC-000037`)
+
+Chinese Text Project（中国哲学书电子化计划；Donald Sturgeon 主持）；验证状态：已整理。
+
+- [《诗经》《楚辞》中的色名与诗歌语境](../records/places/REC-000023.md)（`REC-000023`；已整理）

@@ -2,7 +2,7 @@
 
 本目录保存来源元数据的规范清单及可选阅读笔记，不保存或自动抓取版权受限全文。
 
-当前状态：已有 22 个已整理来源，包括可定位的古典一手文本、开放获取专题论文、韩国古典综合数据库、公开扫描研究、Perseids CTS、World History Encyclopedia 条目与固定版本 Wikipedia 条目；另有 10 个版权受限专著或期刊来源待核验。完整状态以 `sources.csv` 为准。
+当前状态：已有 26 个已整理来源，包括可定位的古典一手文本、开放获取专题论文、韩国古典综合数据库、公开扫描研究、Perseids CTS、World History Encyclopedia 条目与固定版本 Wikipedia 条目；另有 11 个版权受限专著或期刊来源待核验。完整状态以 `sources.csv` 为准。
 
 `sources.csv` 是来源元数据的唯一事实源，固定记录 `source_id`、作者或机构、标题、出版日期、载体、页码或其他定位、URL、访问日期、来源类别、验证状态、可信度说明和缺失项。在线来源填写 URL 时必须填写访问日期；`missing_fields` 非空时，`verification_status` 必须为“待核验”。未知书目信息不得静默留空，应列入缺失项。
 

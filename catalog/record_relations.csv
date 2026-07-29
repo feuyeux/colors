@@ -143,3 +143,10 @@ REC-000022,color,REC-000022#tekhelet-argaman-tolaat,tekhelet/argaman/tola'at sha
 REC-000022,context,宗教仪式,宗教仪式（会幕建造与祭礼）,
 REC-000022,context,日常生活,日常生活（tzitzit 蓝线作为身份标识）,
 REC-000022,source,SRC-000036,Mechon-Mamre 希伯来圣经希英对照本,
+REC-000023,place,OBJ-000001,中国（先秦至汉代传统五色体系语境）,与 REC-000001 同对象；本记录只处理《诗经》《楚辞》的诗歌文本用例
+REC-000023,period,PER-000001,周代（西周至战国）,《诗经》周代诗歌与《楚辞》战国楚辞的传世文本语境
+REC-000023,color,REC-000023#shi-chu-ci-seming,《诗经》《楚辞》色名（苍/绿/黄/青/白）,非一一对应；仅作跨文化辅助检索
+REC-000023,context,艺术,艺术（诗歌与修辞）,
+REC-000023,context,服饰,服饰（诗歌与神灵形象中的衣裳）,
+REC-000023,context,宗教仪式,宗教仪式（《九歌·东君》祭歌/神灵叙述）,
+REC-000023,source,SRC-000037,Chinese Text Project《诗经》《楚辞》原文,
