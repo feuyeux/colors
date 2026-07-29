@@ -37,6 +37,10 @@
 
 - [日本律令位阶色与平安襲色目中的颜色认知](../records/places/REC-000006.md)（`REC-000006`；已整理；当地颜色概念）
 
+## 古罗马色名（melinum/白、Attic sil/黄、Pontic sinopis/红、atramentum/黑、cinnabaris/朱红、purpurissum/紫、indicum/靛蓝、cæruleum/蓝、ceruse/铅白、orpiment/雌黄、appianum/赭土等）
+
+- [古罗马的矿物颜料与色名层级（Pliny 卷 33-35）](../records/places/REC-000021.md)（`REC-000021`；已整理；当地颜色概念）
+
 ## 品色（官服分级颜色）
 
 - [唐宋官服品色制中颜色等级的演化](../records/evolution/REC-000017.md)（`REC-000017`；已整理；当地颜色概念；唐宋官服品色制）
@@ -52,6 +56,10 @@
 ## 推罗紫（purpura）
 
 - [古罗马推罗紫的地位与权力象征](../records/places/REC-000004.md)（`REC-000004`；已整理；当地颜色概念）
+
+## 明清官服品色（绯/青/绿及补子纹样、禁色）
+
+- [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理；当地颜色概念）
 
 ## 火与光（ātar）
 

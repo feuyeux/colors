@@ -58,6 +58,12 @@ Margaret Olugbemisola Areo；Razaq Olatunde Rom Kalilu；验证状态：已整�
 
 - [约鲁巴人靛蓝染织（àdìrẹ）中的颜色文化线索](../records/peoples/REC-000008.md)（`REC-000008`；已整理）
 
+## Pliny, Natural History（《博物志》）Book XXXIII, XXXIV, XXXV (`SRC-000035`)
+
+Pliny the Elder（老普林尼，公元 23/24-79 年）；英译者 John Bostock & H.T. Riley（1855）；验证状态：已整理。
+
+- [古罗马的矿物颜料与色名层级（Pliny 卷 33-35）](../records/places/REC-000021.md)（`REC-000021`；已整理）
+
 ## Prince Shotoku（World History Encyclopedia 条目） (`SRC-000025`)
 
 Mark Cartwright（World History Encyclopedia）；验证状态：已整理。
@@ -119,6 +125,18 @@ Homer（荷马）；Perseus Digital Library / Perseids CTS（希腊语底本 per
 欧阳修；宋祁等（《新唐书》）；脱脱等（《宋史》）；验证状态：已整理。
 
 - [唐宋官服品色制中颜色等级的演化](../records/evolution/REC-000017.md)（`REC-000017`；已整理）
+
+## 《明史》卷 65-68《舆服志》 (`SRC-000033`)
+
+张廷玉等（《明史》撰者）；验证状态：已整理。
+
+- [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理）
+
+## 《清史稿》卷 103-106《舆服志》 (`SRC-000034`)
+
+赵尔巽等（《清史稿》撰者）；验证状态：已整理。
+
+- [中国明清官服品色制的演化](../records/evolution/REC-000020.md)（`REC-000020`；已整理）
 
 ## 《续汉书·舆服志》（《后汉书》志所本） (`SRC-000003`)
 
