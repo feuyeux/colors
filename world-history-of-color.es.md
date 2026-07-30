@@ -28,7 +28,7 @@ Antes de partir, conservemos la llave que nos dejó Homero: **una palabra de col
 
 ---
 
-## I. Una referencia multilingüe de nombres de colores
+## I. Guía multilingüe de nombres de colores
 
 ### 1.1 La rueda de color RGB: colores básicos
 

@@ -28,7 +28,7 @@ Prima di partire, teniamo a mente la chiave che Omero ci ha lasciato: **una paro
 
 ---
 
-## I. Un riferimento multilingue dei nomi dei colori
+## I. Guida multilingue ai nomi dei colori
 
 ### 1.1 La ruota dei colori RGB — colori di base
 
@@ -335,7 +335,7 @@ Il colore diventa così uno specchio — a riflettersi non è lo spettro, ma chi
 | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
-> La tabella sopra elenca le colonne delle principali lingue per comodità di consultazione; l'insieme multilingue completo (compreso l'IPA per francese/italiano/russo/greco/giapponese/coreano/arabo/hindi) per i 9 colori nero/blu/verde/ciano/viola/rosso/oro/giallo/bianco si trova nella [Sezione 1.1](#11-la-ruota-dei-colori-rgb--colori-di-base).
+> La tabella sopra elenca le colonne delle principali lingue per comodità di consultazione; l'insieme multilingue completo (compreso l'IPA per francese/italiano/russo/greco/giapponese/coreano/arabo/hindi) per i 9 colori nero/blu/verde/ciano/viola/rosso/oro/giallo/bianco si trova nella [Sezione 1.1](#11-la-ruota-dei-colori-rgb-colori-di-base).
 
 ### Appendice 2: la ruota dei 24 colori (angolo / HEX / nomi multilingue)
 

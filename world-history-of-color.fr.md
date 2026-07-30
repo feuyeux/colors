@@ -56,7 +56,7 @@ Avant de partir, retenons la clé que nous laisse Homère : **un mot de couleur 
 | <font color="#000000" style="background-color:#FFFF00">#FFFF00</font> | [黃色](https://zh.wikipedia.org/wiki/黃色)<br>/xwɑŋ˧˥ sə˥¹/ | [Yellow](https://en.wikipedia.org/wiki/Yellow)<br>/ˈjɛloʊ/ | [Jaune](https://fr.wikipedia.org/wiki/Jaune)<br>/ʒon/ | [Amarillo](https://es.wikipedia.org/wiki/Amarillo)<br>/amaˈɾi.ʎo/ | [Giallo](https://it.wikipedia.org/wiki/Giallo)<br>/ˈdʒal.lo/ | [Жёлтый цвет](https://ru.wikipedia.org/wiki/Жёлтый_цвет)<br>/ˈʐoltɨj tsvet/ | [Κίτρινο](https://el.wikipedia.org/wiki/Κίτρινο)<br>/ˈci.tri.no/ | [黄色](https://ja.wikipedia.org/wiki/黄色)<br>/ki.iɾo/ | 노란색<br>/no.ɾan.sɛk̚/ | أصفر<br>/ʔaṣ.far/ | पीला |
 | <font color="#000000" style="background-color:#FFFFFF">#FFFFFF</font> | [白色](https://zh.wikipedia.org/wiki/白色)<br>/paɪ̯˧˥ sə˥¹/ | [White](https://en.wikipedia.org/wiki/White)<br>/waɪt/ | [Blanc](https://fr.wikipedia.org/wiki/Blanc)<br>/blɑ̃/ | [Blanco](https://es.wikipedia.org/wiki/Blanco)<br>/ˈblaŋ.ko/ | [Bianco](https://it.wikipedia.org/wiki/Bianco)<br>/ˈbjaŋ.ko/ | [Белый цвет](https://ru.wikipedia.org/wiki/Белый_цвет)<br>/ˈbʲelɨj tsvet/ | [Λευκό](https://el.wikipedia.org/wiki/Λευκό)<br>/lefˈko/ | [白](https://ja.wikipedia.org/wiki/白)<br>/ɕiɾo/ | 흰색<br>/çɥin.sɛk̚/ | أبيض<br>/ʔab.jaḍ/ | सफ़ेद |
 
-> La roue chromatique complète à 24 teintes (orange, sarcelle, bleu ciel, indigo, magenta, rose, et autres teintes intermédiaires), avec noms multilingues et transcriptions API, figure dans l'[annexe](#annexe--tableaux-multilingues-etendus-des-noms-de-couleurs) en fin de document.
+> La roue chromatique complète à 24 teintes (orange, sarcelle, bleu ciel, indigo, magenta, rose, et autres teintes intermédiaires), avec noms multilingues et transcriptions API, figure dans l'[annexe](#annexe-tableaux-multilingues-étendus-des-noms-de-couleurs) en fin de document.
 
 ---
 
@@ -335,7 +335,7 @@ La couleur devient ainsi un miroir — qui ne réfléchit pas le spectre, mais c
 | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
-> Le tableau ci-dessus liste les principales colonnes linguistiques pour la commodité de la consultation ; l'ensemble multilingue complet (incluant les transcriptions API en français/italien/russe/grec/japonais/coréen/arabe/hindi) pour les 9 couleurs noir/bleu/vert/cyan/pourpre/rouge/or/jaune/blanc figure à la [section 1.1](#11-la-roue-chromatique-rgb--couleurs-de-base).
+> Le tableau ci-dessus liste les principales colonnes linguistiques pour la commodité de la consultation ; l'ensemble multilingue complet (incluant les transcriptions API en français/italien/russe/grec/japonais/coréen/arabe/hindi) pour les 9 couleurs noir/bleu/vert/cyan/pourpre/rouge/or/jaune/blanc figure à la [section 1.1](#11-la-roue-chromatique-rgb-couleurs-de-base).
 
 ### Annexe 2 : la roue chromatique à 24 teintes (angle / HEX / noms multilingues)
 

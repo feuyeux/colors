@@ -335,7 +335,7 @@ Color thus becomes a mirror — reflecting back not the spectrum, but the one lo
 | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
-> The above table lists the main language columns for convenience; the complete multilingual set (including French/Italian/Russian/Greek/Japanese/Korean/Arabic/Hindi IPA) for the 9 colors black/blue/green/cyan/purple/red/gold/yellow/white can be found in [Section 1.1](#11-the-rgb-color-wheel--basic-colors).
+> The above table lists the main language columns for convenience; the complete multilingual set (including French/Italian/Russian/Greek/Japanese/Korean/Arabic/Hindi IPA) for the 9 colors black/blue/green/cyan/purple/red/gold/yellow/white can be found in [Section 1.1](#11-the-rgb-color-wheel-basic-colors).
 
 ### Appendix 2: The 24-Hue Color Wheel (Angle / HEX / Multilingual Names)
 
