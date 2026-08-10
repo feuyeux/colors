@@ -138,11 +138,11 @@ En la era moderna, el índigo desató verdadero derramamiento de sangre. Era un 
 
 El otro gran giro del azul también llegó por accidente. Hacia 1704, un comerciante de pigmentos en Berlín, mientras preparaba un pigmento rojo, mezcló un álcali contaminado con sangre animal —y obtuvo inesperadamente un azul profundo: el «azul de Prusia», el primer pigmento azul sintético estable de la era moderna. Barato, duradero y de tono profundo, conquistó el mundo con rapidez: desde las paletas de los pintores europeos hasta el *ukiyo-e* japonés —la gran ola encrespada en *La gran ola de Kanagawa*, de Hokusai, está pintada con azul de Prusia importado.
 
-Quizá la unión más elegante entre el azul y la humanidad sea la porcelana azul y blanca de China. Los hornos de Jingdezhen, durante la dinastía Yuan, pintaban con un pigmento a base de cobalto conocido como «azul sumali» sobre cuerpos de porcelana blanca lisa, cubierta con un esmalte transparente y cocida una sola vez a alta temperatura, produciendo un fondo blanco lustroso con flores azules. Curiosamente, el mejor mineral de cobalto tuvo que importarse en cierto momento desde Persia —así que un jarrón chino azul y blanco podía tener un cuerpo y un pincelado de porcelana blanca orientales, pero un pigmento azul de minas de cobalto de Asia Occidental; una vez cocido, viajaba de vuelta por las rutas marítimas hacia Oriente Medio y Europa, convirtiéndose en un lujo codiciado en el mundo entero. El azul, una vez más, demuestra ser un color que siempre ha fundido en un mismo crisol los minerales, las técnicas y los gustos de distintas civilizaciones, a través de montañas y mares.
+Quizá la unión más elegante entre el azul y la humanidad sea la porcelana azul y blanca de China. Los hornos de Jingdezhen, durante la dinastía Yuan, pintaban con un pigmento importado a base de cobalto (llamado «azul sumali» en las fuentes Ming) sobre cuerpos de porcelana blanca lisa, cubierta con un esmalte transparente y cocida una sola vez a alta temperatura, produciendo un fondo blanco lustroso con flores azules. Curiosamente, el mejor mineral de cobalto tuvo que importarse en cierto momento desde Persia —así que un jarrón chino azul y blanco podía tener un cuerpo y un pincelado de porcelana blanca orientales, pero un pigmento azul de minas de cobalto de Asia Occidental; una vez cocido, viajaba de vuelta por las rutas marítimas hacia Oriente Medio y Europa, convirtiéndose en un lujo codiciado en el mundo entero. El azul, una vez más, demuestra ser un color que siempre ha fundido en un mismo crisol los minerales, las técnicas y los gustos de distintas civilizaciones, a través de montañas y mares.
 
 **El azul como dios y como fe**
 
-El azul también fue elevado repetidamente al altar. Los mayas de Mesoamérica mezclaron un azul inusualmente duradero —hoy llamado «azul maya», que se cree combina índigo con arcilla de paligorskita— para pintar al dios de la lluvia, y también para pintar a quienes serían arrojados al cenote sagrado como sacrificio; el azul allí es el color de la comunión con lo divino y del sacrificio. Los antiguos israelitas, por su parte, llevaban el azul sobre el cuerpo: Números les manda atar «un hilo azul» (*pethil tekhelet*) a los flecos de sus prendas, como marca de identidad para que las generaciones no olvidaran los mandamientos —de qué criatura marina provenía exactamente este azul *tekhelet* sigue siendo, entre los rabinos posteriores, un caso disputado y sin resolver hasta hoy, aunque la mayoría apunta al múrex. En chino, *qīng* es una palabra amplia que abarca el azul y el verde, difícil de fijar; las *Nueve canciones · El señor del Este*, en el *Chuci*, dicen «vestido con un manto de nubes azul verdosas, una falda de arcoíris blanco» —*qīng* es allí el color inmenso del manto de un dios celeste—, un ejemplo perfecto de cómo *qīng* resiste ser capturado por ningún nombre de color moderno.
+El azul también fue elevado repetidamente al altar. Los mayas de Mesoamérica mezclaron un azul inusualmente duradero —hoy llamado «azul maya», que se cree combina índigo con arcilla de paligorskita— para pintar al dios de la lluvia, y también para pintar a quienes serían arrojados al cenote sagrado como sacrificio; el azul allí es el color de la comunión con lo divino y del sacrificio. Los aztecas (mexicas), en la misma Mesoamérica, cubrían códices y esculturas de colores densos, donde el color mismo identificaba a la deidad: Tláloc, también dios de la lluvia, suele representarse con el cuerpo azul y colmillos rojos. Los antiguos israelitas, por su parte, llevaban el azul sobre el cuerpo: Números les manda atar «un hilo azul» (*pethil tekhelet*) a los flecos de sus prendas, como marca de identidad para que las generaciones no olvidaran los mandamientos —de qué criatura marina provenía exactamente este azul *tekhelet* sigue siendo, entre los rabinos posteriores, un caso disputado y sin resolver hasta hoy, aunque la mayoría apunta al múrex. En chino, *qīng* es una palabra amplia que abarca el azul y el verde, difícil de fijar; las *Nueve canciones · El señor del Este*, en el *Chuci*, dicen «vestido con un manto de nubes azul verdosas, una falda de arcoíris blanco» —*qīng* es allí el color inmenso del manto de un dios celeste—, un ejemplo perfecto de cómo *qīng* resiste ser capturado por ningún nombre de color moderno.
 
 ### Verde · Green — El color del paraíso, y también el del veneno <span style="background-color:#00FF00">&nbsp;&nbsp;&nbsp;</span>
 
@@ -224,7 +224,7 @@ En 10.376 y 15.4 se usa para describir a «alguien cuyo rostro ha palidecido de 
 
 > «Apeles, Eción, Melancio y Nicómaco, los más ilustres de los pintores, pintaron sus obras inmortales usando solo cuatro colores: el blanco a partir de tierra de Melos, el amarillo a partir de sil ático, el rojo a partir de sinopia póntica, y el negro a partir de atramentum —y, sin embargo, una sola de sus pinturas se ha vendido, largo tiempo después, por una suma capaz de comprar ciudades enteras.» (It was with four colours only... melinum for the white, Attic sil for the yellow, Pontic sinopis for the red, and atramentum for the black...)
 
-El capítulo siguiente, el 31, enumera además una serie de pigmentos que «no deben aplicarse húmedos, sino que requieren una base seca para adherirse» —purpurissum, índico, cerúleo, melino, oropimente, appianum y blanco de plomo— e incluso dedica una sección a exponer la adulteración de pigmentos de la época. Este inventario ofrece una ventana poco común: nos muestra que cada color discutido más arriba fue, en manos de los antiguos, ante todo **algo que había que extraer laboriosamente de minerales, tierra, insectos o caracoles, y cuidarse de las falsificaciones**. La jerarquía de los colores es, en cierta medida, una proyección de cuán escasas eran sus materias primas —diez mil caracoles múrex para un gramo de púrpura, cuatro tierras y piedras sosteniendo toda la pintura clásica: esta es, quizás, la nota material más llana a la idea de que «el color es cultura». (Una advertencia: el capítulo de Plinio mezcla numerosos términos griegos con traducciones latinas, y hay que distinguir cuidadosamente entre «nombre latino original», «traducción inglesa» y «composición química moderna»; ni debe confundirse su capítulo sobre la púrpura con la discusión anterior de la púrpura de Tiro —aquella era una síntesis moderna, esta una fuente primaria clásica.)
+El capítulo 31, inmediatamente anterior, enumera una serie de pigmentos que «no deben aplicarse húmedos, sino que requieren una base seca para adherirse» —purpurissum, índico, cerúleo, melino, oropimente, appianum y blanco de plomo— e incluso dedica una sección a exponer la adulteración de pigmentos de la época. Este inventario ofrece una ventana poco común: nos muestra que cada color discutido más arriba fue, en manos de los antiguos, ante todo **algo que había que extraer laboriosamente de minerales, tierra, insectos o caracoles, y cuidarse de las falsificaciones**. La jerarquía de los colores es, en cierta medida, una proyección de cuán escasas eran sus materias primas —diez mil caracoles múrex para un gramo de púrpura, cuatro tierras y piedras sosteniendo toda la pintura clásica: esta es, quizás, la nota material más llana a la idea de que «el color es cultura». (Una advertencia: el capítulo de Plinio mezcla numerosos términos griegos con traducciones latinas, y hay que distinguir cuidadosamente entre «nombre latino original», «traducción inglesa» y «composición química moderna»; ni debe confundirse su capítulo sobre la púrpura con la discusión anterior de la púrpura de Tiro —aquella era una síntesis moderna, esta una fuente primaria clásica.)
 
 ---
 
@@ -272,7 +272,7 @@ El mismo pueblo aparece con frecuencia bajo múltiples colores a lo largo de est
 | China (*Libro de las odas*, *Chuci*) | Azul verdoso · Blanco (gris-blanco) · Verde |
 | Japón (colores de rango *ritsuryō*) | Púrpura (*murasaki*, color de más alto rango) |
 | Corea (cinco direcciones de color) | Azul verdoso · Blanco · Rojo · Negro · Amarillo |
-| Antiguo Egipto | Negro (*kem*) · Oro |
+| Antiguo Egipto | Negro (*kem*) · Oro · Azul (azul egipcio) |
 | Antigua Grecia | Semántica de las palabras de color (mar color de vino / *khlōrós*) |
 | Antigua Roma | Púrpura (púrpura de Tiro) · Pigmentos y nombres de color |
 | Bizancio | Púrpura (púrpura imperial) |
@@ -280,6 +280,7 @@ El mismo pueblo aparece con frecuencia bajo múltiples colores a lo largo de est
 | Mesopotamia | Azul (lapislázuli) |
 | Antiguo Israel | Azul (*tekhelet*) · Púrpura (*argamán*) · Escarlata (*tola'at shani*) |
 | India clásica | *Varṇa* (doble sentido de color/rango) |
+| India y Bengala modernas | Azul (cultivo del índigo y revuelta del índigo) |
 | Mundo islámico medieval | Verde |
 | Europa occidental medieval | Azul · Negro |
 | Yoruba de África Occidental | Índigo (*àdìrẹ*) |
@@ -319,18 +320,18 @@ El color se convierte así en un espejo, que no refleja el espectro, sino a quie
 
 ## Apéndice: tablas multilingües de nombres de colores ampliadas
 
-### Apéndice 1: nombres de color RGB (tabla completa de 18 colores)
+### Apéndice 1: nombres de color RGB (9 colores complementarios; 18 junto con §1.1)
 
 | HEX | 汉语 (chino) | English | Français | Español | Italiano | Русский | 日本語 | 한국어 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Cæruleum | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
-| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde cian | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
+| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Céruléen | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
+| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde primavera | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
 | <font style="background-color:#800000;color:#fff">#800000</font> | 栗色 | Wine | Bordeaux | Vino | Vinaccia | Бордовый | マルーン | 적갈색 |
 | <font style="background-color:#808080;color:#000">#808080</font> | 灰色 | Grey | Gris | Gris | Grigio | Серый | 灰色 | 회색 |
 | <font style="background-color:#99FF4D;color:#000">#99FF4D</font> | 黄绿色 | Lime | Lime | Lima | Lime | Лайм | ライムグリーン | 라임색 |
 | <font style="background-color:#A52A2A;color:#fff">#A52A2A</font> | 棕色/褐色 | Brown | Brun | Marrón | Bruno | Коричневый | 茶色 | 갈색 |
 | <font style="background-color:#FE00FF;color:#fff">#FE00FF</font> | 品红色 | Magenta | Magenta | Magenta | Magenta | Фуксия | マゼンタ | 마젠타 |
-| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
+| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fuchsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
 > La tabla anterior enumera las columnas de los idiomas principales por comodidad de consulta; el conjunto multilingüe completo (incluido el IPA en francés/italiano/ruso/griego/japonés/coreano/árabe/hindi) de los 9 colores negro/azul/verde/cian/púrpura/rojo/oro/amarillo/blanco se encuentra en la [sección 1.1](#11-la-rueda-de-color-rgb-colores-básicos).
@@ -364,5 +365,5 @@ El color se convierte así en un espejo, que no refleja el espectro, sino a quie
 | 330° | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰红 | Rose | Rose | Rosa | Розовый | 薔薇色 | 장미색 |
 | 345° | <font style="background-color:#FF0040;color:#fff">#FF0040</font> | 绯红色 | Crimson | Cramoisi | Carmesí | Малиновый | クリムゾン | 진홍색 |
 
-> Las pronunciaciones IPA completas en 12 idiomas para cada matiz de la rueda cromática siguen la tabla de referencia original proporcionada por el usuario; esta tabla enumera el ángulo, el HEX y los nombres de color de los idiomas principales para facilitar la consulta dentro del archivo.
+> Las pronunciaciones IPA completas en 12 idiomas para cada matiz de la rueda cromática siguen la tabla de referencia original utilizada en la sección 1.1; esta tabla enumera el ángulo, el HEX y los nombres de color de los idiomas principales para facilitar la consulta dentro del archivo.
 </content>

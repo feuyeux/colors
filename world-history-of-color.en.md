@@ -28,7 +28,7 @@ Before we set out, let us keep the key Homer left us: **a local color word almos
 
 ## I. A Multilingual Reference of Color Names
 
-### 1.1 The RGB Color Wheel — Basic Colors
+### 1.1 The RGB Color Wheel: Basic Colors
 
 <table>
 <tr><td style="background-color:#000000;color:#fff;width:120px;text-align:center">Color Wheel</td>
@@ -138,11 +138,11 @@ In the modern era, indigo stirred up real bloodshed. It was a traditional crop o
 
 Blue's other great turning point likewise came by accident. Around 1704, a pigment merchant in Berlin, while preparing a red pigment, mixed in an alkali contaminated with animal blood — and unexpectedly obtained a deep blue: "Prussian blue," the first stable synthetic blue pigment in the modern era. Cheap, durable, and deep in tone, it swept the world quickly: from the palettes of European painters to Japanese ukiyo-e — the churning great wave in Hokusai's *The Great Wave off Kanagawa* is painted in imported Prussian blue.
 
-Perhaps blue's most elegant union with humanity is Chinese blue-and-white porcelain. Yuan-dynasty kilns at Jingdezhen painted cobalt-bearing "Sumali blue" pigment onto plain white porcelain bodies, glazed over transparently, and fired once at high heat, producing a lustrous white ground with blue florals. Interestingly, the finest cobalt ore once had to be imported from Persia — so a Chinese blue-and-white vase might bear an Eastern white-porcelain body and brushwork, yet blue pigment from West Asian cobalt mines; once fired, it traveled the sea routes back out to the Middle East and Europe, becoming a luxury coveted the world over. Blue, once more, proves itself a color that has always melted the ores, crafts, and tastes of different civilizations into one crucible across mountains and seas.
+Perhaps blue's most elegant union with humanity is Chinese blue-and-white porcelain. Yuan-dynasty kilns at Jingdezhen painted plain white porcelain bodies with an imported cobalt-bearing pigment (called "Sumali blue" in Ming-dynasty sources), glazed over transparently, and fired once at high heat, producing a lustrous white ground with blue florals. Interestingly, the finest cobalt ore once had to be imported from Persia — so a Chinese blue-and-white vase might bear an Eastern white-porcelain body and brushwork, yet blue pigment from West Asian cobalt mines; once fired, it traveled the sea routes back out to the Middle East and Europe, becoming a luxury coveted the world over. Blue, once more, proves itself a color that has always melted the ores, crafts, and tastes of different civilizations into one crucible across mountains and seas.
 
 **Blue as God and Faith**
 
-Blue has also repeatedly been raised to the altar. The Maya of Mesoamerica mixed an unusually durable blue — now called "Maya Blue," believed to combine indigo with palygorskite clay — to paint the rain god, and also to paint those who would be cast into the sacred cenote as sacrifice; blue here is the color of communion with the divine and of sacrifice. The ancient Israelites, meanwhile, wore blue on their bodies: Numbers commands them to tie "a blue thread" (*pethil tekhelet*) to the tassels of their garments, a marker of identity so that generations would not forget the commandments — precisely which sea creature this *tekhelet* blue came from remains disputed among later rabbis, most pointing to the murex, an unresolved question to this day. In Chinese, *qīng* is a broad word spanning blue and green, elusive to pin down; the *Nine Songs · Lord of the East* in the *Chuci* reads "wearing a robe of blue-green clouds, a skirt of white rainbow" — *qīng* there is the boundless robe-color of a sky god — a perfect example of how *qīng* resists capture by any single modern color name.
+Blue has also repeatedly been raised to the altar. The Maya of Mesoamerica mixed an unusually durable blue — now called "Maya Blue," believed to combine indigo with palygorskite clay — to paint the rain god, and also to paint those who would be cast into the sacred cenote as sacrifice; blue here is the color of communion with the divine and of sacrifice. The Aztecs (Mexica) of the same Mesoamerican world spread dense color across codices and sculpture, where color itself identified the deity — Tlaloc, a rain god as well, is commonly shown with a blue body and red fangs. The ancient Israelites, meanwhile, wore blue on their bodies: Numbers commands them to tie "a blue thread" (*pethil tekhelet*) to the tassels of their garments, a marker of identity so that generations would not forget the commandments — precisely which sea creature this *tekhelet* blue came from remains disputed among later rabbis, most pointing to the murex, an unresolved question to this day. In Chinese, *qīng* is a broad word spanning blue and green, elusive to pin down; the *Nine Songs · Lord of the East* in the *Chuci* reads "wearing a robe of blue-green clouds, a skirt of white rainbow" — *qīng* there is the boundless robe-color of a sky god — a perfect example of how *qīng* resists capture by any single modern color name.
 
 ### Green — The Color of Paradise, and the Color of Poison <span style="background-color:#00FF00">&nbsp;&nbsp;&nbsp;</span>
 
@@ -224,7 +224,7 @@ Having toured the hues, three questions remain: What is a color word actually sa
 
 > "Apelles, Aetion, Melanthius, and Nicomachus, the most illustrious of painters, painted their immortal works using only four colours: white from Melian earth, yellow from Attic sil, red from Pontic sinopis, and black from atramentum — and yet a single one of their paintings has long sold for a sum that could buy entire cities."
 
-The following chapter, 31, further lists a string of pigments that "must not be applied wet, but require a dry ground to adhere" — purpurissum, indicum, cæruleum, melinum, orpiment, appianum, and white lead — and even devotes a section to exposing the pigment adulteration of the day. This inventory offers a rare window: it shows us that every color discussed above was, in the hands of the ancients, first and foremost **something that had to be laboriously extracted from ore, earth, insect, or snail — and guarded against counterfeiting.** The hierarchy of colors is, in some measure, a projection of how scarce their raw materials were — ten thousand murex snails for one gram of purple, four earths and stones underpinning the whole of classical painting: this, perhaps, is the plainest material footnote to "color is culture." (A caveat: Pliny's chapter mixes a great many Greek terms with Latin translations, and one must distinguish carefully among "original Latin name," "English translation," and "modern chemical composition"; nor should his chapter on purple be conflated with the earlier discussion of Tyrian purple above — that was a modern synthesis, this a classical primary source.)
+Chapter 31, immediately preceding it, lists a string of pigments that "must not be applied wet, but require a dry ground to adhere" — purpurissum, indicum, cæruleum, melinum, orpiment, appianum, and white lead — and even devotes a section to exposing the pigment adulteration of the day. This inventory offers a rare window: it shows us that every color discussed above was, in the hands of the ancients, first and foremost **something that had to be laboriously extracted from ore, earth, insect, or snail — and guarded against counterfeiting.** The hierarchy of colors is, in some measure, a projection of how scarce their raw materials were — ten thousand murex snails for one gram of purple, four earths and stones underpinning the whole of classical painting: this, perhaps, is the plainest material footnote to "color is culture." (A caveat: Pliny's chapter mixes a great many Greek terms with Latin translations, and one must distinguish carefully among "original Latin name," "English translation," and "modern chemical composition"; nor should his chapter on purple be conflated with the earlier discussion of Tyrian purple above — that was a modern synthesis, this a classical primary source.)
 
 ---
 
@@ -272,7 +272,7 @@ The same people often appear under multiple colors throughout this essay. The ta
 | China (*Book of Songs*, *Chuci*) | Blue-green · White (grey-white) · Green |
 | Japan (Ritsuryō rank colors) | Purple (*murasaki*, top rank color) |
 | Korea (five directional colors) | Blue-green · White · Red · Black · Yellow |
-| Ancient Egypt | Black (*kem*) · Gold |
+| Ancient Egypt | Black (*kem*) · Gold · Blue (Egyptian blue) |
 | Ancient Greece | Semantics of color words (wine-dark sea / *khlōrós*) |
 | Ancient Rome | Purple (Tyrian purple) · Pigments and color names |
 | Byzantium | Purple (imperial purple) |
@@ -280,6 +280,7 @@ The same people often appear under multiple colors throughout this essay. The ta
 | Mesopotamia | Blue (lapis lazuli) |
 | Ancient Israel | Blue (*tekhelet*) · Purple (*argaman*) · Scarlet (*tola'at shani*) |
 | Classical India | *Varṇa* (dual meaning of color/rank) |
+| Modern India and Bengal | Blue (indigo cultivation and the Indigo Revolt) |
 | Medieval Islamic world | Green |
 | Medieval Western Europe | Blue · Black |
 | West African Yoruba | Indigo (*àdìrẹ*) |
@@ -319,21 +320,21 @@ Color thus becomes a mirror — reflecting back not the spectrum, but the one lo
 
 ## Appendix: Extended Multilingual Color-Name Tables
 
-### Appendix 1: RGB Color Names (Full 18-Color Table)
+### Appendix 1: RGB Color Names (9 Additional Colors; 18 Together With §1.1)
 
 | HEX | 汉语 (Chinese) | English | Français | Español | Italiano | Русский | 日本語 | 한국어 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Cæruleum | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
-| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde cian | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
+| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Céruléen | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
+| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde primavera | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
 | <font style="background-color:#800000;color:#fff">#800000</font> | 栗色 | Wine | Bordeaux | Vino | Vinaccia | Бордовый | マルーン | 적갈색 |
 | <font style="background-color:#808080;color:#000">#808080</font> | 灰色 | Grey | Gris | Gris | Grigio | Серый | 灰色 | 회색 |
 | <font style="background-color:#99FF4D;color:#000">#99FF4D</font> | 黄绿色 | Lime | Lime | Lima | Lime | Лайм | ライムグリーン | 라임색 |
 | <font style="background-color:#A52A2A;color:#fff">#A52A2A</font> | 棕色/褐色 | Brown | Brun | Marrón | Bruno | Коричневый | 茶色 | 갈색 |
 | <font style="background-color:#FE00FF;color:#fff">#FE00FF</font> | 品红色 | Magenta | Magenta | Magenta | Magenta | Фуксия | マゼンタ | 마젠타 |
-| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
+| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fuchsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
-> The above table lists the main language columns for convenience; the complete multilingual set (including French/Italian/Russian/Greek/Japanese/Korean/Arabic/Hindi IPA) for the 9 colors black/blue/green/cyan/purple/red/gold/yellow/white can be found in [Section 1.1](#11-the-rgb-color-wheel--basic-colors).
+> The above table lists the main language columns for convenience; the complete multilingual set (including French/Italian/Russian/Greek/Japanese/Korean/Arabic/Hindi IPA) for the 9 colors black/blue/green/cyan/purple/red/gold/yellow/white can be found in [Section 1.1](#11-the-rgb-color-wheel-basic-colors).
 
 ### Appendix 2: The 24-Hue Color Wheel (Angle / HEX / Multilingual Names)
 
@@ -364,5 +365,5 @@ Color thus becomes a mirror — reflecting back not the spectrum, but the one lo
 | 330° | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰红 | Rose | Rose | Rosa | Розовый | 薔薇色 | 장미색 |
 | 345° | <font style="background-color:#FF0040;color:#fff">#FF0040</font> | 绯红色 | Crimson | Cramoisi | Carmesí | Малиновый | クリムゾン | 진홍색 |
 
-> The complete 12-language IPA pronunciations for each hue on the color wheel follow the original reference table supplied by the user; this table lists angle, HEX, and the main-language color names for convenient in-archive lookup.
+> The complete 12-language IPA pronunciations for each hue on the color wheel follow the original reference table used in Section 1.1; this table lists angle, HEX, and the main-language color names for convenient in-archive lookup.
 </content>
