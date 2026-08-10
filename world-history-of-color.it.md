@@ -6,8 +6,6 @@
 > - *"Un terrore verdastro li assalì" (τοὺς δὲ χλωρὸν δέος ᾕρει) — Omero, Iliade*
 > - *"Devo comprare il più costoso blu oltremare per la veste della Vergine nel dipinto di Raffaello, più caro dell'oro, e bisognerà attendere che le navi arrivino da lontano." — clausola che ricorre più volte nei contratti di pittura rinascimentali*
 
-![](guide.png)
-
 ## Prefazione: perché Omero chiamava il mare "colore del vino"?
 
 Una notte dell'VIII secolo a.C., un cantore cieco intonò il canto delle peregrinazioni di Odisseo. Ripeteva insistentemente una parola per descrivere il mare che aveva inghiottito l'eroe — *oînops*, "il mare colore del vino" (wine-dark sea). Da tremila anni, innumerevoli lettori si sono fermati qui, perplessi: il Mediterraneo è blu profondo, o verde smeraldo, o grigio — mai color vino. Omero era forse daltonico?
@@ -28,9 +26,9 @@ Prima di partire, teniamo a mente la chiave che Omero ci ha lasciato: **una paro
 
 ---
 
-## I. Guida multilingue ai nomi dei colori
+## I. Un riferimento multilingue dei nomi dei colori
 
-### 1.1 La ruota dei colori RGB — colori di base
+### 1.1 La ruota dei colori RGB: colori di base
 
 <table>
 <tr><td style="background-color:#000000;color:#fff;width:120px;text-align:center">Ruota dei colori</td>
@@ -140,11 +138,11 @@ In epoca moderna, l'indaco suscitò un autentico bagno di sangue. Era una coltur
 
 L'altra grande svolta del blu venne anch'essa per caso. Verso il 1704, un commerciante di pigmenti berlinese, mentre preparava un pigmento rosso, mescolò per errore un alcali contaminato da sangue animale — e ottenne inaspettatamente un blu profondo: il "blu di Prussia" (Prussian blue), il primo pigmento blu sintetico stabile dell'era moderna. Economico, durevole e intenso, si diffuse rapidamente in tutto il mondo: dalle tavolozze dei pittori europei all'ukiyo-e giapponese — la grande onda che si arriccia in *La grande onda di Kanagawa* di Hokusai è dipinta con blu di Prussia importato.
 
-Forse l'unione più elegante del blu con l'umanità è la porcellana bianco-blu cinese. Le fornaci Yuan a Jingdezhen dipingevano il pigmento "blu sumali" a base di cobalto su corpi di porcellana bianca pura, ricoperti di smalto trasparente e cotti una sola volta ad alta temperatura, producendo uno sfondo bianco lucente con fiori blu. È interessante notare che il miglior minerale di cobalto un tempo doveva essere importato dalla Persia — così un vaso di porcellana bianco-blu cinese poteva avere un corpo e una pennellata di porcellana bianca orientale, ma un colore blu proveniente da miniere di cobalto dell'Asia occidentale; una volta cotto, tornava a viaggiare per le rotte marittime verso il Medio Oriente e l'Europa, diventando un lusso invidiato in tutto il mondo. Il blu, ancora una volta, dimostra di essere un colore che ha sempre fuso in un unico crogiolo minerali, tecniche e gusti di civiltà diverse attraverso monti e mari.
+Forse l'unione più elegante del blu con l'umanità è la porcellana bianco-blu cinese. Le fornaci Yuan a Jingdezhen dipingevano corpi di porcellana bianca pura con un pigmento importato a base di cobalto (che le fonti Ming chiamano "blu sumali"), ricoperti di smalto trasparente e cotti una sola volta ad alta temperatura, producendo uno sfondo bianco lucente con fiori blu. È interessante notare che il miglior minerale di cobalto un tempo doveva essere importato dalla Persia — così un vaso di porcellana bianco-blu cinese poteva avere un corpo e una pennellata di porcellana bianca orientale, ma un colore blu proveniente da miniere di cobalto dell'Asia occidentale; una volta cotto, tornava a viaggiare per le rotte marittime verso il Medio Oriente e l'Europa, diventando un lusso invidiato in tutto il mondo. Il blu, ancora una volta, dimostra di essere un colore che ha sempre fuso in un unico crogiolo minerali, tecniche e gusti di civiltà diverse attraverso monti e mari.
 
 **Il blu come dio e come fede**
 
-Il blu è stato anche più volte innalzato sull'altare. I Maya della Mesoamerica mescolavano un blu straordinariamente duraturo — oggi chiamato "blu Maya", ritenuto una combinazione di indaco e argilla palygorskite — per dipingere il dio della pioggia, e anche per dipingere coloro che sarebbero stati gettati nel *cenote* sacro come sacrificio; il blu qui è il colore della comunione con il divino e del sacrificio. Gli antichi Israeliti, invece, portavano il blu sul corpo: i Numeri comandano loro di legare "un filo blu" (*pethil tekhelet*) alle frange delle loro vesti, come marchio identitario affinché le generazioni non dimenticassero i comandamenti — quale creatura marina fornisse esattamente questo blu *tekhelet* resta oggetto di disputa tra i rabbini successivi, la maggior parte dei quali indica il murice, una questione ancora insoluta oggi. In cinese, *qīng* è una parola ampia che attraversa il blu e il verde, difficile da fissare; le *Nove Canzoni · Signore dell'Est* nel *Chuci* recitano "una veste di nuvole azzurro-verdi, una gonna di arcobaleno bianco" — *qīng* è qui la veste sconfinata di un dio del cielo — un esempio perfetto di come *qīng* resista alla catalogazione in un qualsiasi singolo nome di colore moderno.
+Il blu è stato anche più volte innalzato sull'altare. I Maya della Mesoamerica mescolavano un blu straordinariamente duraturo — oggi chiamato "blu Maya", ritenuto una combinazione di indaco e argilla palygorskite — per dipingere il dio della pioggia, e anche per dipingere coloro che sarebbero stati gettati nel *cenote* sacro come sacrificio; il blu qui è il colore della comunione con il divino e del sacrificio. Gli Aztechi (Mexica), nella stessa area mesoamericana, stendevano colori densi su codici e sculture, dove il colore stesso identificava la divinità: Tlaloc, anch'egli dio della pioggia, è spesso raffigurato con il corpo blu e le zanne rosse. Gli antichi Israeliti, invece, portavano il blu sul corpo: i Numeri comandano loro di legare "un filo blu" (*pethil tekhelet*) alle frange delle loro vesti, come marchio identitario affinché le generazioni non dimenticassero i comandamenti — quale creatura marina fornisse esattamente questo blu *tekhelet* resta oggetto di disputa tra i rabbini successivi, la maggior parte dei quali indica il murice, una questione ancora insoluta oggi. In cinese, *qīng* è una parola ampia che attraversa il blu e il verde, difficile da fissare; le *Nove Canzoni · Signore dell'Est* nel *Chuci* recitano "una veste di nuvole azzurro-verdi, una gonna di arcobaleno bianco" — *qīng* è qui la veste sconfinata di un dio del cielo — un esempio perfetto di come *qīng* resista alla catalogazione in un qualsiasi singolo nome di colore moderno.
 
 ### Verde · Green — Il colore del paradiso, e il colore del veleno <span style="background-color:#00FF00">&nbsp;&nbsp;&nbsp;</span>
 
@@ -226,7 +224,7 @@ Terminato il giro delle tinte, restano tre domande: cosa sta davvero dicendo una
 
 > "Apelle, Ezione, Melanzio e Nicomaco, i più illustri tra i pittori, dipinsero le loro opere immortali usando solo quattro colori: il bianco da terra melia, il giallo da sil attico, il rosso da sinopide pontica, il nero da atramentum — e tuttavia uno solo dei loro dipinti è stato a lungo venduto per una somma che avrebbe potuto comprare intere città." (It was with four colours only... melinum for the white, Attic sil for the yellow, Pontic sinopis for the red, and atramentum for the black...)
 
-Il capitolo seguente, il 31, elenca inoltre una serie di pigmenti che "non vanno applicati bagnati, ma richiedono un fondo asciutto per aderire" — purpurissum, indicum, cæruleum, melinum, orpimento, appianum e biacca di piombo — e dedica addirittura una sezione a smascherare l'adulterazione dei pigmenti all'epoca. Questo inventario offre una finestra rara: ci mostra che ogni colore discusso sopra era, nelle mani degli antichi, prima di tutto **qualcosa che doveva essere laboriosamente estratto da minerale, terra, insetto o chiocciola — e protetto dalla contraffazione.** La gerarchia dei colori è, in una certa misura, una proiezione della scarsità delle loro materie prime — diecimila murici per un grammo di viola, quattro terre e pietre a sostenere l'intera pittura classica: questa è forse la nota materiale più elementare di "il colore è cultura". (Un avvertimento: il capitolo di Plinio mescola numerosi termini greci con traduzioni latine, e occorre distinguere attentamente tra "nome latino originale", "traduzione inglese" e "composizione chimica moderna"; il suo capitolo sulla porpora, inoltre, non deve essere confuso con la discussione precedente sulla porpora di Tiro — quella era una sintesi moderna, questa una fonte primaria classica.)
+Il capitolo 31, immediatamente precedente, elenca una serie di pigmenti che "non vanno applicati bagnati, ma richiedono un fondo asciutto per aderire" — purpurissum, indicum, cæruleum, melinum, orpimento, appianum e biacca di piombo — e dedica addirittura una sezione a smascherare l'adulterazione dei pigmenti all'epoca. Questo inventario offre una finestra rara: ci mostra che ogni colore discusso sopra era, nelle mani degli antichi, prima di tutto **qualcosa che doveva essere laboriosamente estratto da minerale, terra, insetto o chiocciola — e protetto dalla contraffazione.** La gerarchia dei colori è, in una certa misura, una proiezione della scarsità delle loro materie prime — diecimila murici per un grammo di viola, quattro terre e pietre a sostenere l'intera pittura classica: questa è forse la nota materiale più elementare di "il colore è cultura". (Un avvertimento: il capitolo di Plinio mescola numerosi termini greci con traduzioni latine, e occorre distinguere attentamente tra "nome latino originale", "traduzione inglese" e "composizione chimica moderna"; il suo capitolo sulla porpora, inoltre, non deve essere confuso con la discussione precedente sulla porpora di Tiro — quella era una sintesi moderna, questa una fonte primaria classica.)
 
 ---
 
@@ -274,7 +272,7 @@ Lo stesso popolo compare spesso sotto più colori in questo saggio. La tabella s
 | Cina (*Classico delle Odi*, *Chuci*) | Azzurro-verde · Bianco (grigio-bianco) · Verde |
 | Giappone (colori di rango Ritsuryō) | Viola (*murasaki*, colore di rango più alto) |
 | Corea (cinque colori direzionali) | Azzurro-verde · Bianco · Rosso · Nero · Giallo |
-| Antico Egitto | Nero (*kem*) · Oro |
+| Antico Egitto | Nero (*kem*) · Oro · Blu (blu egizio) |
 | Antica Grecia | Semantica delle parole di colore (mare colore del vino / *khlōrós*) |
 | Antica Roma | Viola (porpora di Tiro) · Pigmenti e nomi di colore |
 | Bisanzio | Viola (porpora imperiale) |
@@ -282,6 +280,7 @@ Lo stesso popolo compare spesso sotto più colori in questo saggio. La tabella s
 | Mesopotamia | Blu (lapislazzuli) |
 | Antico Israele | Blu (*tekhelet*) · Viola (*argaman*) · Scarlatto (*tola'at shani*) |
 | India classica | *Varṇa* (doppio significato colore/rango) |
+| India e Bengala moderni | Blu (coltivazione dell'indaco e rivolta dell'indaco) |
 | Mondo islamico medievale | Verde |
 | Europa occidentale medievale | Blu · Nero |
 | Yoruba dell'Africa occidentale | Indaco (*àdìrẹ*) |
@@ -321,18 +320,18 @@ Il colore diventa così uno specchio — a riflettersi non è lo spettro, ma chi
 
 ## Appendice: tavole multilingue estese dei nomi dei colori
 
-### Appendice 1: nomi dei colori RGB (tavola completa a 18 colori)
+### Appendice 1: nomi dei colori RGB (9 colori aggiuntivi; 18 insieme al §1.1)
 
 | HEX | 汉语 (Cinese) | English | Français | Español | Italiano | Русский | 日本語 | 한국어 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Cæruleum | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
-| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde cian | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
+| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Céruléen | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
+| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde primavera | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
 | <font style="background-color:#800000;color:#fff">#800000</font> | 栗色 | Wine | Bordeaux | Vino | Vinaccia | Бордовый | マルーン | 적갈색 |
 | <font style="background-color:#808080;color:#000">#808080</font> | 灰色 | Grey | Gris | Gris | Grigio | Серый | 灰色 | 회색 |
 | <font style="background-color:#99FF4D;color:#000">#99FF4D</font> | 黄绿色 | Lime | Lime | Lima | Lime | Лайм | ライムグリーン | 라임색 |
 | <font style="background-color:#A52A2A;color:#fff">#A52A2A</font> | 棕色/褐色 | Brown | Brun | Marrón | Bruno | Коричневый | 茶色 | 갈색 |
 | <font style="background-color:#FE00FF;color:#fff">#FE00FF</font> | 品红色 | Magenta | Magenta | Magenta | Magenta | Фуксия | マゼンタ | 마젠타 |
-| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
+| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fuchsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
 > La tabella sopra elenca le colonne delle principali lingue per comodità di consultazione; l'insieme multilingue completo (compreso l'IPA per francese/italiano/russo/greco/giapponese/coreano/arabo/hindi) per i 9 colori nero/blu/verde/ciano/viola/rosso/oro/giallo/bianco si trova nella [Sezione 1.1](#11-la-ruota-dei-colori-rgb-colori-di-base).
@@ -366,5 +365,5 @@ Il colore diventa così uno specchio — a riflettersi non è lo spettro, ma chi
 | 330° | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰红 | Rose | Rose | Rosa | Розовый | 薔薇色 | 장미색 |
 | 345° | <font style="background-color:#FF0040;color:#fff">#FF0040</font> | 绯红色 | Crimson | Cramoisi | Carmesí | Малиновый | クリムゾン | 진홍색 |
 
-> Le pronunce IPA complete in 12 lingue per ciascuna tinta della ruota dei colori seguono la tavola di riferimento originale fornita dall'utente; questa tabella elenca angolo, HEX e i nomi dei colori nelle principali lingue per una consultazione comoda all'interno dell'archivio.
+> Le pronunce IPA complete in 12 lingue per ciascuna tinta della ruota dei colori seguono la tavola di riferimento originale usata nella sezione 1.1; questa tabella elenca angolo, HEX e i nomi dei colori nelle principali lingue per una consultazione comoda all'interno dell'archivio.
 </content>

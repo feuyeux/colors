@@ -6,8 +6,6 @@
 > - *« Une terreur blême les saisit » (τοὺς δὲ χλωρὸν δέος ᾕρει) — Homère, l'Iliade*
 > - *« Je dois acheter le plus cher outremer pour la robe de la Vierge dans le tableau de Raphaël, plus cher que l'or, et il faudra attendre l'arrivée des navires venus de loin. » — clause qui revient sans cesse dans les contrats de peinture de la Renaissance*
 
-![](guide.png)
-
 ## Préface : pourquoi Homère appelait-il la mer « couleur de vin » ?
 
 Une nuit du VIIIe siècle avant notre ère, un aède aveugle chantait la dérive d'Ulysse. Il revenait sans cesse à un seul mot pour désigner la mer qui engloutissait le héros — *oînops*, « la mer couleur de vin ». Depuis trois mille ans, d'innombrables lecteurs s'arrêtent ici, perplexes : la Méditerranée est bleu profond, ou vert émeraude, ou grise — jamais rouge vin. Homère était-il aveugle aux couleurs ?
@@ -30,7 +28,7 @@ Avant de partir, retenons la clé que nous laisse Homère : **un mot de couleur 
 
 ## I. Un répertoire multilingue des noms de couleurs
 
-### 1.1 La roue chromatique RGB — couleurs de base
+### 1.1 La roue chromatique RGB et ses couleurs de base
 
 <table>
 <tr><td style="background-color:#000000;color:#fff;width:120px;text-align:center">Roue chromatique</td>
@@ -56,7 +54,7 @@ Avant de partir, retenons la clé que nous laisse Homère : **un mot de couleur 
 | <font color="#000000" style="background-color:#FFFF00">#FFFF00</font> | [黃色](https://zh.wikipedia.org/wiki/黃色)<br>/xwɑŋ˧˥ sə˥¹/ | [Yellow](https://en.wikipedia.org/wiki/Yellow)<br>/ˈjɛloʊ/ | [Jaune](https://fr.wikipedia.org/wiki/Jaune)<br>/ʒon/ | [Amarillo](https://es.wikipedia.org/wiki/Amarillo)<br>/amaˈɾi.ʎo/ | [Giallo](https://it.wikipedia.org/wiki/Giallo)<br>/ˈdʒal.lo/ | [Жёлтый цвет](https://ru.wikipedia.org/wiki/Жёлтый_цвет)<br>/ˈʐoltɨj tsvet/ | [Κίτρινο](https://el.wikipedia.org/wiki/Κίτρινο)<br>/ˈci.tri.no/ | [黄色](https://ja.wikipedia.org/wiki/黄色)<br>/ki.iɾo/ | 노란색<br>/no.ɾan.sɛk̚/ | أصفر<br>/ʔaṣ.far/ | पीला |
 | <font color="#000000" style="background-color:#FFFFFF">#FFFFFF</font> | [白色](https://zh.wikipedia.org/wiki/白色)<br>/paɪ̯˧˥ sə˥¹/ | [White](https://en.wikipedia.org/wiki/White)<br>/waɪt/ | [Blanc](https://fr.wikipedia.org/wiki/Blanc)<br>/blɑ̃/ | [Blanco](https://es.wikipedia.org/wiki/Blanco)<br>/ˈblaŋ.ko/ | [Bianco](https://it.wikipedia.org/wiki/Bianco)<br>/ˈbjaŋ.ko/ | [Белый цвет](https://ru.wikipedia.org/wiki/Белый_цвет)<br>/ˈbʲelɨj tsvet/ | [Λευκό](https://el.wikipedia.org/wiki/Λευκό)<br>/lefˈko/ | [白](https://ja.wikipedia.org/wiki/白)<br>/ɕiɾo/ | 흰색<br>/çɥin.sɛk̚/ | أبيض<br>/ʔab.jaḍ/ | सफ़ेद |
 
-> La roue chromatique complète à 24 teintes (orange, sarcelle, bleu ciel, indigo, magenta, rose, et autres teintes intermédiaires), avec noms multilingues et transcriptions API, figure dans l'[annexe](#annexe-tableaux-multilingues-étendus-des-noms-de-couleurs) en fin de document.
+> La roue chromatique complète à 24 teintes (orange, sarcelle, bleu ciel, indigo, magenta, rose, et autres teintes intermédiaires), avec noms multilingues et transcriptions API, figure dans l'[annexe](#annexe-des-tableaux-multilingues-étendus-des-noms-de-couleurs) en fin de document.
 
 ---
 
@@ -140,11 +138,11 @@ Au-delà des minéraux, le bleu peut aussi être extrait des plantes. Les feuill
 
 L'autre grand tournant du bleu vint lui aussi d'un accident. Vers 1704, un marchand de pigments de Berlin, en préparant un pigment rouge, mélangea par erreur un alcali contaminé par du sang animal — et obtint de façon inattendue un bleu profond : le « bleu de Prusse », le premier pigment bleu synthétique stable de l'ère moderne. Bon marché, durable et intense, il conquit rapidement le monde : de la palette des peintres européens à l'*ukiyo-e* japonais — la grande vague déferlante de *La Grande Vague de Kanagawa* de Hokusai est peinte au bleu de Prusse importé.
 
-Peut-être l'union la plus élégante entre le bleu et l'humanité est-elle la porcelaine bleu et blanc chinoise. Les fours de Jingdezhen, sous les Yuan, peignaient sur des corps de porcelaine blanche crue un pigment cobaltifère, le « bleu su-ma-li », recouvert d'une glaçure transparente et cuit une seule fois à haute température, produisant un fond blanc lustré aux fleurs bleues. Il est intéressant de noter que le meilleur minerai de cobalt devait, à un moment, être importé de Perse — si bien qu'un vase de porcelaine bleu et blanc chinois pouvait porter un corps de porcelaine blanche et une facture pictorielle orientales, mais un pigment bleu venu des mines de cobalt d'Asie occidentale ; une fois cuit, il repartait par les routes maritimes vers le Moyen-Orient et l'Europe, devenant un produit de luxe envié du monde entier. Le bleu prouve ainsi, une fois encore, qu'il a toujours été une couleur fondant, par-delà monts et mers, dans un même creuset les minerais, les techniques et les goûts de civilisations différentes.
+Peut-être l'union la plus élégante entre le bleu et l'humanité est-elle la porcelaine bleu et blanc chinoise. Les fours de Jingdezhen, sous les Yuan, peignaient sur des corps de porcelaine blanche crue un pigment cobaltifère importé (que les sources Ming nomment « bleu su-ma-li »), recouvert d'une glaçure transparente et cuit une seule fois à haute température, produisant un fond blanc lustré aux fleurs bleues. Il est intéressant de noter que le meilleur minerai de cobalt devait, à un moment, être importé de Perse — si bien qu'un vase de porcelaine bleu et blanc chinois pouvait porter un corps de porcelaine blanche et une facture pictorielle orientales, mais un pigment bleu venu des mines de cobalt d'Asie occidentale ; une fois cuit, il repartait par les routes maritimes vers le Moyen-Orient et l'Europe, devenant un produit de luxe envié du monde entier. Le bleu prouve ainsi, une fois encore, qu'il a toujours été une couleur fondant, par-delà monts et mers, dans un même creuset les minerais, les techniques et les goûts de civilisations différentes.
 
 **Le bleu comme dieu et comme foi**
 
-Le bleu fut aussi, à plusieurs reprises, élevé sur l'autel. Les Mayas de Méso-Amérique composèrent un bleu d'une durabilité exceptionnelle — aujourd'hui appelé « bleu maya », que l'on croit issu de la combinaison de l'indigo et de l'argile palygorskite — pour peindre le dieu de la pluie, mais aussi ceux qui seraient jetés dans le puits sacré (*cenote*) en sacrifice ; le bleu y est la couleur de la communion avec le divin et du sacrifice. Les anciens Israélites, quant à eux, portaient le bleu sur leur corps : le livre des Nombres leur ordonne d'attacher « un fil bleu » (*pethil tekhelet*) aux franges de leurs vêtements, marque d'identité destinée à rappeler les commandements aux générations futures — de quelle créature marine provenait exactement ce bleu *tekhelet* reste, chez les rabbins ultérieurs, une question disputée, la plupart désignant le murex, sans que le dossier soit clos à ce jour. En chinois, *qīng* est un mot large qui traverse le bleu et le vert, insaisissable ; les « Neuf Chants · Le Seigneur de l'Est » du *Chuci* disent « vêtu d'une robe de nuages bleu-vert, d'une jupe d'arc-en-ciel blanc » — *qīng* y est la couleur infinie de la robe d'un dieu du ciel — un exemple parfait de la façon dont *qīng* échappe à toute capture par un nom de couleur moderne unique.
+Le bleu fut aussi, à plusieurs reprises, élevé sur l'autel. Les Mayas de Méso-Amérique composèrent un bleu d'une durabilité exceptionnelle — aujourd'hui appelé « bleu maya », que l'on croit issu de la combinaison de l'indigo et de l'argile palygorskite — pour peindre le dieu de la pluie, mais aussi ceux qui seraient jetés dans le puits sacré (*cenote*) en sacrifice ; le bleu y est la couleur de la communion avec le divin et du sacrifice. Les Aztèques (Mexicas), dans la même aire mésoaméricaine, couvraient codex et sculptures de couleurs denses, où la couleur elle-même identifiait la divinité — Tlaloc, dieu de la pluie lui aussi, est souvent représenté avec un corps bleu et des crocs rouges. Les anciens Israélites, quant à eux, portaient le bleu sur leur corps : le livre des Nombres leur ordonne d'attacher « un fil bleu » (*pethil tekhelet*) aux franges de leurs vêtements, marque d'identité destinée à rappeler les commandements aux générations futures — de quelle créature marine provenait exactement ce bleu *tekhelet* reste, chez les rabbins ultérieurs, une question disputée, la plupart désignant le murex, sans que le dossier soit clos à ce jour. En chinois, *qīng* est un mot large qui traverse le bleu et le vert, insaisissable ; les « Neuf Chants · Le Seigneur de l'Est » du *Chuci* disent « vêtu d'une robe de nuages bleu-vert, d'une jupe d'arc-en-ciel blanc » — *qīng* y est la couleur infinie de la robe d'un dieu du ciel — un exemple parfait de la façon dont *qīng* échappe à toute capture par un nom de couleur moderne unique.
 
 ### Vert — La couleur du paradis, et celle du poison <span style="background-color:#00FF00">&nbsp;&nbsp;&nbsp;</span>
 
@@ -226,7 +224,7 @@ Aux vers 10.376 et 15.4, il décrit « celui dont le visage a blêmi de peur » 
 
 > « Apelle, Aétion, Mélanthios et Nicomaque, les plus illustres des peintres, ont peint leurs œuvres immortelles en n'utilisant que quatre couleurs : le blanc tiré du *melinum* (une terre blanche), le jaune du *sil* attique, le rouge du *sinopis* du Pont, et le noir de l'*atramentum* ; et pourtant l'une de leurs peintures s'est longtemps vendue pour une somme qui aurait pu acheter des villes entières. » (It was with four colours only… melinum for the white, Attic sil for the yellow, Pontic sinopis for the red, and atramentum for the black…)
 
-Le chapitre suivant, le 31, énumère en outre une série de pigments qui « ne doivent pas s'appliquer humides, mais exigent un fond sec pour adhérer » — *purpurissum*, *indicum*, *cæruleum*, *melinum*, l'orpiment, l'*appianum* et le blanc de plomb — et consacre même une section à dénoncer la falsification des pigments de l'époque. Cet inventaire ouvre une fenêtre rare : il nous montre que chacune des couleurs évoquées plus haut fut, entre les mains des anciens, d'abord et avant tout **quelque chose qu'il fallait extraire, laborieusement, du minerai, de la terre, de l'insecte ou du coquillage — et dont il fallait se garder de la contrefaçon**. La hiérarchie des couleurs est, dans une certaine mesure, la projection de la rareté de leurs matières premières — dix mille coquillages de murex pour un gramme de pourpre, quatre terres et pierres soutenant toute la peinture classique : voilà peut-être la note matérielle la plus simple à « la couleur, c'est la culture ». (Mise en garde : le chapitre de Pline mêle un grand nombre de termes grecs à des traductions latines, et il faut distinguer soigneusement « nom latin original », « traduction anglaise » et « composition chimique moderne » ; son chapitre sur le pourpre ne doit pas non plus être confondu avec la discussion précédente sur le pourpre de Tyr — celle-là est une synthèse moderne, celui-ci une source primaire classique.)
+Le chapitre 31, immédiatement précédent, énumère une série de pigments qui « ne doivent pas s'appliquer humides, mais exigent un fond sec pour adhérer » — *purpurissum*, *indicum*, *cæruleum*, *melinum*, l'orpiment, l'*appianum* et le blanc de plomb — et consacre même une section à dénoncer la falsification des pigments de l'époque. Cet inventaire ouvre une fenêtre rare : il nous montre que chacune des couleurs évoquées plus haut fut, entre les mains des anciens, d'abord et avant tout **quelque chose qu'il fallait extraire, laborieusement, du minerai, de la terre, de l'insecte ou du coquillage — et dont il fallait se garder de la contrefaçon**. La hiérarchie des couleurs est, dans une certaine mesure, la projection de la rareté de leurs matières premières — dix mille coquillages de murex pour un gramme de pourpre, quatre terres et pierres soutenant toute la peinture classique : voilà peut-être la note matérielle la plus simple à « la couleur, c'est la culture ». (Mise en garde : le chapitre de Pline mêle un grand nombre de termes grecs à des traductions latines, et il faut distinguer soigneusement « nom latin original », « traduction anglaise » et « composition chimique moderne » ; son chapitre sur le pourpre ne doit pas non plus être confondu avec la discussion précédente sur le pourpre de Tyr — celle-là est une synthèse moderne, celui-ci une source primaire classique.)
 
 ---
 
@@ -274,7 +272,7 @@ Un même peuple apparaît souvent sous plusieurs couleurs au fil de cet essai. L
 | Chine (*Classique des poèmes*, *Chuci*) | Bleu-vert · Blanc (gris-blanc) · Vert |
 | Japon (couleurs de rang ritsuryō) | Pourpre (*murasaki*, couleur de rang suprême) |
 | Corée (cinq couleurs directionnelles) | Bleu-vert · Blanc · Rouge · Noir · Jaune |
-| Égypte antique | Noir (*kem*) · Or |
+| Égypte antique | Noir (*kem*) · Or · Bleu (bleu égyptien) |
 | Grèce antique | Sémantique des mots de couleur (mer couleur de vin / *khlōrós*) |
 | Rome antique | Pourpre (pourpre de Tyr) · Pigments et noms de couleurs |
 | Byzance | Pourpre (pourpre impérial) |
@@ -282,6 +280,7 @@ Un même peuple apparaît souvent sous plusieurs couleurs au fil de cet essai. L
 | Mésopotamie | Bleu (lapis-lazuli) |
 | Israël antique | Bleu (*tekhelet*) · Pourpre (*argaman*) · Écarlate (*tola'at shani*) |
 | Inde classique | *Varṇa* (double sens couleur/rang) |
+| Inde et Bengale modernes | Bleu (culture de l'indigo et révolte de l'indigo) |
 | Monde islamique médiéval | Vert |
 | Europe occidentale médiévale | Bleu · Noir |
 | Yoruba d'Afrique de l'Ouest | Indigo (*àdìrẹ*) |
@@ -319,23 +318,23 @@ La couleur devient ainsi un miroir — qui ne réfléchit pas le spectre, mais c
 
 ---
 
-## Annexe : tableaux multilingues étendus des noms de couleurs
+## Annexe des tableaux multilingues étendus des noms de couleurs
 
-### Annexe 1 : noms de couleurs RGB (tableau complet à 18 couleurs)
+### Annexe 1 : noms de couleurs RGB (9 couleurs complémentaires ; 18 avec le §1.1)
 
 | HEX | 汉语 (Chinois) | English | Français | Español | Italiano | Русский | 日本語 | 한국어 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Cæruleum | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
-| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde cian | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
+| <font style="background-color:#007FFF;color:#fff">#007FFF</font> | 天蓝色 | Cerulean | Céruléen | Cerúleo | Ceruleo | Голубой | セルリアンブルー | 세루리안 |
+| <font style="background-color:#7FFFD4;color:#000">#7FFFD4</font> | 春绿色 | Spring green | Vert printemps | Verde primavera | Verde primavera | Весенне-зелёный | 春緑色 | 춘록색 |
 | <font style="background-color:#800000;color:#fff">#800000</font> | 栗色 | Wine | Bordeaux | Vino | Vinaccia | Бордовый | マルーン | 적갈색 |
 | <font style="background-color:#808080;color:#000">#808080</font> | 灰色 | Grey | Gris | Gris | Grigio | Серый | 灰色 | 회색 |
 | <font style="background-color:#99FF4D;color:#000">#99FF4D</font> | 黄绿色 | Lime | Lime | Lima | Lime | Лайм | ライムグリーン | 라임색 |
 | <font style="background-color:#A52A2A;color:#fff">#A52A2A</font> | 棕色/褐色 | Brown | Brun | Marrón | Bruno | Коричневый | 茶色 | 갈색 |
 | <font style="background-color:#FE00FF;color:#fff">#FE00FF</font> | 品红色 | Magenta | Magenta | Magenta | Magenta | Фуксия | マゼンタ | 마젠타 |
-| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fucsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
+| <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰色 | Rose | Fuchsia | Fucsia | Fucsia | Розовый | 薔薇色 | 장미색 |
 | <font style="background-color:#FFA500;color:#000">#FFA500</font> | 橙色 | Orange | Orange | Naranja | Arancione | Оранжевый | オレンジ色 | 주황색 |
 
-> Le tableau ci-dessus liste les principales colonnes linguistiques pour la commodité de la consultation ; l'ensemble multilingue complet (incluant les transcriptions API en français/italien/russe/grec/japonais/coréen/arabe/hindi) pour les 9 couleurs noir/bleu/vert/cyan/pourpre/rouge/or/jaune/blanc figure à la [section 1.1](#11-la-roue-chromatique-rgb-couleurs-de-base).
+> Le tableau ci-dessus liste les principales colonnes linguistiques pour la commodité de la consultation ; l'ensemble multilingue complet (incluant les transcriptions API en français/italien/russe/grec/japonais/coréen/arabe/hindi) pour les 9 couleurs noir/bleu/vert/cyan/pourpre/rouge/or/jaune/blanc figure à la [section 1.1](#11-la-roue-chromatique-rgb-et-ses-couleurs-de-base).
 
 ### Annexe 2 : la roue chromatique à 24 teintes (angle / HEX / noms multilingues)
 
@@ -366,4 +365,4 @@ La couleur devient ainsi un miroir — qui ne réfléchit pas le spectre, mais c
 | 330° | <font style="background-color:#FF0080;color:#fff">#FF0080</font> | 玫瑰红 | Rose | Rose | Rosa | Розовый | 薔薇色 | 장미색 |
 | 345° | <font style="background-color:#FF0040;color:#fff">#FF0040</font> | 绯红色 | Crimson | Cramoisi | Carmesí | Малиновый | クリムゾン | 진홍색 |
 
-> Les transcriptions API complètes en 12 langues pour chaque teinte de la roue chromatique suivent le tableau de référence original fourni par l'utilisateur ; ce tableau liste l'angle, le code HEX et les noms de couleurs dans les principales langues, pour une consultation aisée dans l'archive.
+> Les transcriptions API complètes en 12 langues pour chaque teinte de la roue chromatique suivent le tableau de référence original utilisé à la section 1.1 ; ce tableau liste l'angle, le code HEX et les noms de couleurs dans les principales langues, pour une consultation aisée dans l'archive.
